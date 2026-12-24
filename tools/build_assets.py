@@ -257,6 +257,57 @@ def find(body, shine):
     return img
 
 
+def litter():
+    """Rotting needles and leaves."""
+    img = speckled("litter", BROWN, [(DARK, 0.2), (ORANGE, 0.12)])
+    for x, y in ((2, 3), (9, 1), (5, 8), (11, 7), (1, 12), (8, 13)):
+        for i in range(4):
+            put(img, x + i, y + i // 2, GREEN)
+    return img
+
+
+def note():
+    img = blank(T, T, DARK)
+    for y in range(2, 14):
+        for x in range(4, 12):
+            img[y][x] = CREAM
+    for y in (4, 6, 8, 10):
+        for x in range(5, 11 if y < 10 else 8):
+            img[y][x] = BLUE
+    return img
+
+
+def fuel_can():
+    img = blank(T, T, DARK)
+    for y in range(4, 14):
+        for x in range(4, 12):
+            img[y][x] = RED
+    for x in range(5, 9):
+        img[2][x] = RED
+    img[3][5] = img[3][8] = img[3][10] = RED
+    for i in range(4):
+        img[7 + i][6 + i] = img[7 + i][9 - i] = CREAM
+    return img
+
+
+def vacuum():
+    """The Dust Devil: a drum of stolen dirt with angry eyes and a big mouth on the left."""
+    img = blank(32, 32)
+    disc(img, 19, 16, 13, lambda dx, dy, d: INK if d > 0.9 else (CREAM if dy < -0.55 else (SAND if dy > 0.35 else GREY)))
+    disc(img, 5, 18, 5.5, lambda dx, dy, d: INK if d < 0.6 or d > 0.88 else RED)
+    for ex in (13, 21):
+        for y in range(9, 14):
+            for x in range(ex, ex + 5):
+                img[y][x] = CREAM
+        img[11][ex + 1] = img[12][ex + 1] = img[11][ex] = img[12][ex] = INK
+    for i in range(6):
+        img[7 + i // 2][12 + i] = INK
+        img[9 - i // 2][21 + i] = INK
+    for x in range(12, 27):
+        img[22][x] = INK
+    return img
+
+
 def geode():
     img = blank(T, T, DARK)
     disc(img, 8, 8, 7, lambda dx, dy, d: GREY if d > 0.75 else (CREAM if d > 0.55 else (SKY if (dx * dy) > 0 else BLUE)))
@@ -330,8 +381,8 @@ def png(path, img, scale=1):
 
 
 # ---------------------------------------------------------------- levels
-LEGEND = {".": "transparency16", "#": "topsoil", "g": "grass"}
-WALLS = "#g"
+LEGEND = {".": "transparency16", "#": "topsoil", "g": "grass", "r": "rock"}
+WALLS = "#gr"
 
 
 def parse_level(path):
@@ -353,6 +404,7 @@ def main():
     art = load_art()
     images = dict(art)
     images["barn"] = barn()
+    images["vacuum"] = vacuum()
     images["titleLogo"] = title_logo()
     images["titleSub"] = title_sub()
 
@@ -362,8 +414,10 @@ def main():
         "topsoil": speckled("topsoil", DARK, [(BROWN, 0.12), (INK, 0.06)]),
         "sand": speckled("sand", SAND, [(CREAM, 0.2), (GREY, 0.06)]),
         "clay": clay(), "gley": gley(), "stony": stony(), "rock": rock(),
-        "compost": find(GREEN, GOLD), "potash": find(ORANGE, SKIN),
+        "humus": find(GREEN, GOLD), "feldspar": find(ORANGE, SKIN),
         "lime": find(CREAM, SAND), "phosphate": find(GLEY, SKY), "geode": geode(),
+        "litter": litter(), "rusty": speckled("rusty", ORANGE, [(BROWN, 0.3), (CLAY, 0.15)]),
+        "note": note(), "fuelCan": fuel_can(),
     }
 
     level_files = sorted((TOOLS / "levels").glob("*.txt"))
@@ -468,8 +522,8 @@ def main():
                         s[oy + y][ox + x] = img[y][x]
         return s
 
-    sprites = [img for n, img in all_images.items() if max(size(img)) <= 16]
-    png(PREVIEW / "sprites.png", sheet(sprites, 8, 16, GREEN), 6)
+    sprites = [img for n, img in all_images.items() if max(size(img)) <= 32]
+    png(PREVIEW / "sprites.png", sheet(sprites, 5, 32, GREEN), 6)
     png(PREVIEW / "tiles.png", sheet(list(tiles.values()), 10, 16), 5)
     menu = blank(160, 120, SKY)
     for name in ("titleLogo", "titleSub"):

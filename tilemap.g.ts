@@ -19,18 +19,36 @@ namespace myTiles {
     //% fixedInstance jres blockIdentity=images._tile
     export const rock = image.ofBuffer(hex``);
     //% fixedInstance jres blockIdentity=images._tile
-    export const compost = image.ofBuffer(hex``);
+    export const humus = image.ofBuffer(hex``);
     //% fixedInstance jres blockIdentity=images._tile
-    export const potash = image.ofBuffer(hex``);
+    export const feldspar = image.ofBuffer(hex``);
     //% fixedInstance jres blockIdentity=images._tile
     export const lime = image.ofBuffer(hex``);
     //% fixedInstance jres blockIdentity=images._tile
     export const phosphate = image.ofBuffer(hex``);
     //% fixedInstance jres blockIdentity=images._tile
     export const geode = image.ofBuffer(hex``);
+    //% fixedInstance jres blockIdentity=images._tile
+    export const litter = image.ofBuffer(hex``);
+    //% fixedInstance jres blockIdentity=images._tile
+    export const rusty = image.ofBuffer(hex``);
+    //% fixedInstance jres blockIdentity=images._tile
+    export const note = image.ofBuffer(hex``);
+    //% fixedInstance jres blockIdentity=images._tile
+    export const fuelCan = image.ofBuffer(hex``);
 
     helpers._registerFactory("tilemap", function(name: string) {
         switch(helpers.stringTrim(name)) {
+            case "arena":return tiles.createTilemap(hex`0a0008000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000101010101010101010101010101010101010101`, img`
+. . . . . . . . . .
+. . . . . . . . . .
+. . . . . . . . . .
+. . . . . . . . . .
+. . . . . . . . . .
+. . . . . . . . . .
+2 2 2 2 2 2 2 2 2 2
+2 2 2 2 2 2 2 2 2 2
+`, [myTiles.transparency16, myTiles.rock], TileScale.Sixteen);
             case "menu":return tiles.createTilemap(hex`0a0008000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000101010101010101010102020202020202020202`, img`
 . . . . . . . . . .
 . . . . . . . . . .
@@ -106,11 +124,15 @@ namespace myTiles {
             case "gley":return gley;
             case "stony":return stony;
             case "rock":return rock;
-            case "compost":return compost;
-            case "potash":return potash;
+            case "humus":return humus;
+            case "feldspar":return feldspar;
             case "lime":return lime;
             case "phosphate":return phosphate;
             case "geode":return geode;
+            case "litter":return litter;
+            case "rusty":return rusty;
+            case "note":return note;
+            case "fuelCan":return fuelCan;
         }
         return null;
     })

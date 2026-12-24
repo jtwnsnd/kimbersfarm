@@ -2,12 +2,11 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-## Status
+## What this is
 
-**Kimber vs. the Dust Baron** is a digging game (drill, sell, upgrade, go deeper) for a player who
-knows real soil science, so soil facts must be correct. Only the digging prototype exists: one prairie
-site, finds, fuel, barn and shop. Still to come: more sites and hazards, soil judging contests, story and
-saved progress, the boss, and an endless Dust Storm mode.
+**Kimber vs. the Dust Baron**: a digging game with soil judging contests, a boss and an endless mode, for a
+player who knows real soil science. The README has the rules. **Every soil fact in `NOTES`, `CLUES`,
+`ANSWERS` and `SOIL_NAMES` was checked against USDA or university sources. Check any new one before adding it.**
 
 `retro-arcade-console-guide.md` covers building for the **ELECFREAKS Retro Arcade** console (STM32F401,
 MakeCode hardware `hw---stm32f401`, 160x120 screen, 16 colours). **Read it before writing game code.**
@@ -21,10 +20,17 @@ MakeCode hardware `hw---stm32f401`, 160x120 screen, 16 colours). **Read it befor
   this: it flickers between frames and keeps restarting the dig.
 - `soilTiles`, `SOIL_WORK`, `SOIL_NAMES` and `SOIL_VALUES` are parallel lists indexed by soil number.
   Finds are tiles too, with a value above 0.
-- The `site` map is blank walls. `paintSoil()` and `pickSoil()` fill it with random layers.
-- Menus and story boxes open only from the `forever` loop, through `towPending`, `shopPending` and
-  `pausePending`. Never open one from a timer or a button event: MakeCode queues presses while a button
-  event is busy, so the A that closes a menu would open it again.
+- `mode` is `"site"`, `"boss"` or `"storm"`. `site` is where she is, `siteReached` how far the story got.
+- The `site` map is blank walls. `paintSoil()` and `pickSoil()` fill it from `SITE_SOILS` and `SITE_ROWS`,
+  4 entries per site, chosen by `recipe` (the site number, or random in the storm).
+- `updateDangers` (150 ms timer) handles falling sand, swelling clay and moles from short queues
+  (`fallTimes`, `swellTimes`, ...). It never scans the whole map.
+- `CLUES` has 8 questions per site. `ANSWERS` has 3 per question, the right one first, 12 letters at most.
+- The storm uses its own gear. `leaveStorm()` puts the story gear back, so call it before saving anything.
+- Menus and story boxes open only from the `forever` loop, through the `...Pending` flags. Never open one
+  from a timer or a button event: MakeCode queues presses while a button event is busy, so the A that closes
+  a menu would open it again.
+- After moving the camera, wait a frame (`pause`) before opening a story box, or the camera stays put.
 - Bubble text wraps at about 16 characters, counting the `> <` markers, so keep menu lines short.
 
 ## Sibling projects to copy from
@@ -52,7 +58,7 @@ node tools/check_blocks.js   # checks main.ts still converts to Blocks; lists gr
 - Never hand-edit `images.g.*` or `tilemap.g.*`. Rerun `build_assets.py` after changing art, maps or
   tile-drawing code, or after using a new image or tile name in `main.ts`.
 - After changing `main.ts`, run `check_blocks.js` and copy `built/main.decompiled.blocks` to `main.blocks`.
-- Expected grey blocks: 21.
+- Expected grey blocks: 56 (mostly `settings`, `print` and `fillRect` lines, brightness, volume and the motor pin).
 - There are no unit tests or linter. The two check scripts are the checks; run both after
   every change.
 - After adding a dependency to `pxt.json`, run the `pxt install --hw stm32f401` one-liner from guide

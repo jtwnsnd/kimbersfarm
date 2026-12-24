@@ -1,6 +1,6 @@
 {
     "name": "Kimber vs the Dust Baron",
-    "version": "0.1.0",
+    "version": "1.0.0",
     "description": "Drill through real soil layers and take back the world's topsoil!",
     "dependencies": {
         "device": "*"

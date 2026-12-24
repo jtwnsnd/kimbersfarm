@@ -31,6 +31,8 @@ MakeCode hardware `hw---stm32f401`, 160x120 screen, 16 colours). **Read it befor
   from a timer or a button event: MakeCode queues presses while a button event is busy, so the A that closes
   a menu would open it again.
 - After moving the camera, wait a frame (`pause`) before opening a story box, or the camera stays put.
+- `talker` lines that should stay up go through `sayUntilCleared()`. A plain `sayText(line)` inherits the time
+  limit of the line before it and can vanish at once.
 - Bubble text wraps at about 16 characters, counting the `> <` markers, so keep menu lines short.
 
 ## Sibling projects to copy from
@@ -58,9 +60,9 @@ node tools/check_blocks.js   # checks main.ts still converts to Blocks; lists gr
 - Never hand-edit `images.g.*` or `tilemap.g.*`. Rerun `build_assets.py` after changing art, maps or
   tile-drawing code, or after using a new image or tile name in `main.ts`.
 - After changing `main.ts`, run `check_blocks.js` and copy `built/main.decompiled.blocks` to `main.blocks`.
-- Expected grey blocks: 56 (mostly `settings`, `print` and `fillRect` lines, brightness, volume and the motor pin).
-- There are no unit tests or linter. The two check scripts are the checks; run both after
-  every change.
+- Expected grey blocks: 54 (mostly `settings`, `print` and `fillRect` lines, brightness, volume and the motor pin).
+- There are no unit tests or linter. Run both check scripts after every change. They don't play the game: a
+  clean conversion doesn't mean the Blocks version behaves like `main.ts`.
 - After adding a dependency to `pxt.json`, run the `pxt install --hw stm32f401` one-liner from guide
   section 2 before measuring. It rewrites `pxt.json`, so back that file up and restore it afterwards.
 - To flash, put the console in download mode (reset until a USB drive appears) and copy
@@ -79,6 +81,9 @@ node tools/check_blocks.js   # checks main.ts still converts to Blocks; lists gr
   event handlers, no ternaries, no classes, `0 - x` instead of `-x`, and a unique name for every loop
   variable in the file. `settings.*`, brightness, `music.volume()` and `pins.*` always show up grey, so
   keep them in a few small functions.
+- **Blocks variables are all shared, and `let x = 0` inside a function is dropped in the conversion** (also
+  `false`, `""`, `null` and `[]`), so the old value carries over to the next call. Declare such variables at the
+  top of `main.ts` and set them with a plain `x = 0`. `check_blocks.js` fails if one slips in.
 - **`controller.menu.onEvent` disables MakeCode's system menu**, so the game must then offer its own
   volume and brightness controls. Save them as `#volume` (0-255) and `#brightness` (10-100), which
   MakeCode loads at start-up.

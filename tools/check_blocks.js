@@ -7,12 +7,40 @@ const proj = process.cwd();
 const targetdir = path.join(proj, "node_modules", "pxt-arcade");
 const cli = require(path.join(proj, "node_modules", "pxt-core", "built", "pxt.js"));
 
+// Blocks silently drops a variable that starts at 0, false, "", null or [] inside a
+// function, and shares it between calls, so its old value carries over. Find those.
+function lostResets(program) {
+    const file = program.getSourceFile("main.ts");
+    const lines = [];
+    const visit = (node, inside) => {
+        if (inside && node.kind === ts.SyntaxKind.VariableStatement) {
+            for (const d of node.declarationList.declarations) {
+                const start = d.initializer ? d.initializer.getText() : "";
+                if (["", "0", "false", '""', "''", "null", "[]"].includes(start)) {
+                    lines.push((file.getLineAndCharacterOfPosition(d.getStart()).line + 1) + ": " + d.getText());
+                }
+            }
+        }
+        ts.forEachChild(node, child => visit(child, inside || ts.isFunctionLike(node)));
+    };
+    visit(file, false);
+    return lines;
+}
+
 const origCompile = pxtc.compile;
 pxtc.compile = function (opts) {
     const res = origCompile.apply(this, arguments);
     try {
         const o = Object.assign({}, opts, { ast: true });
-        const dec = pxtc.decompile(pxtc.getTSProgram(o), o, "main.ts");
+        const program = pxtc.getTSProgram(o);
+        const lost = lostResets(program);
+        if (lost.length) {
+            console.log("RESETS LOST IN BLOCKS: declare these at the top of main.ts and set them with a plain 'x = 0'\n  " + lost.join("\n  "));
+            process.on("exit", () => { process.exitCode = 1; });
+        } else {
+            console.log("RESETS OK");
+        }
+        const dec = pxtc.decompile(program, o, "main.ts");
         const xml = dec.outfiles && dec.outfiles["main.blocks"];
         if (!dec.success || !xml) {
             console.log("DECOMPILE FAILED", JSON.stringify(dec.diagnostics, null, 2));

@@ -145,6 +145,25 @@ let rigPictures: Image[] = []
 let molePictures: Image[] = []
 let rivalPictures: Image[] = []
 
+// Set at the start of the functions that use them. They live up here because Blocks
+// drops a "let x = 0" inside a function, and the old value would carry over.
+let items: Sprite[] = []
+let items2: Sprite[] = []
+let selected2 = 0
+let done = false
+let step = 0
+let names: string[] = []
+let wobble = 0
+let found = 0
+let burn = 0
+let words = ""
+let smell = ""
+let cursor = 0
+let judging = false
+let myScore = 0
+let rivalScore = 0
+let pose = 0
+
 // =========================================================
 //  SAVING
 // =========================================================
@@ -268,7 +287,7 @@ function chooseOption (options: string[], top: number): number {
 // in seconds (0 = none). Returns -3 when time runs out.
 function chooseFrom (options: string[], top: number, start: number, seconds: number): number {
     waitForRelease()
-    let items: Sprite[] = []
+    items = []
     for (let index = 0; index <= options.length - 1; index++) {
         let item = sprites.create(image.create(1, 1), SpriteKind.MenuItem)
         item.setFlag(SpriteFlag.RelativeToCamera, true)
@@ -326,7 +345,7 @@ function chooseFrom (options: string[], top: number, start: number, seconds: num
 // #volume and #brightness are MakeCode's own names: it loads them again at start-up.
 function settingsMenu (top: number) {
     waitForRelease()
-    let items2: Sprite[] = []
+    items2 = []
     for (let index3 = 0; index3 <= 3; index3++) {
         let item2 = sprites.create(image.create(1, 1), SpriteKind.MenuItem)
         item2.setFlag(SpriteFlag.RelativeToCamera, true)
@@ -336,8 +355,8 @@ function settingsMenu (top: number) {
     }
     let soundLevel = Math.round(music.volume() / 32)
     let lightLevel = Math.round(screen.brightness() / 10)
-    let selected2 = 0
-    let done = false
+    selected2 = 0
+    done = false
     let changed = true
     while (!(done)) {
         if (changed) {
@@ -354,7 +373,7 @@ function settingsMenu (top: number) {
                 }
             }
         }
-        let step = 0
+        step = 0
         if (controller.left.isPressed()) {
             step = -1
         } else if (controller.right.isPressed()) {
@@ -449,7 +468,7 @@ function mainMenu () {
 function chooseSite (): number {
     let picked2 = 1
     if (siteReached > 1) {
-        let names: string[] = []
+        names = []
         for (let index6 = 0; index6 <= siteReached - 1; index6++) {
             names.push(SITE_NAMES[index6])
         }
@@ -570,6 +589,12 @@ function say (line: string) {
     game.showLongText(line, DialogLayout.Bottom)
 }
 
+// Speech that stays until it's replaced. It needs a (long) time limit: without one,
+// MakeCode applies the time limit of the line before and hides this one at once.
+function sayUntilCleared (line: string) {
+    talker.sayText(line, 3600000, false)
+}
+
 // Somebody talks, with their picture above the words
 function speak (picture: Image, line: string) {
     portrait.setImage(picture)
@@ -671,7 +696,7 @@ function park (x: number) {
 // Paint the layers onto the blank map. The edges between layers wander up
 // and down a little, like they do in a real soil pit.
 function paintSoil () {
-    let wobble = 0
+    wobble = 0
     let firstRow = GROUND_ROW + 1
     if (mode == "storm") {
         firstRow = GROUND_ROW
@@ -758,7 +783,7 @@ function buryNotes () {
 
 // The number of the soil at a spot (see the lists at the top)
 function soilAt (spot: tiles.Location): number {
-    let found = 0
+    found = 0
     for (let index5 = 0; index5 <= soilTiles.length - 1; index5++) {
         if (tiles.tileAtLocationEquals(spot, soilTiles[index5])) {
             found = index5
@@ -795,7 +820,7 @@ function updateRig () {
     // Work out what the rig touches from its position. MakeCode's isHittingTile
     // flickers from one frame to the next, which kept starting the digging over.
     let grounded = rig.bottom >= row2 * 16 + 15
-    let burn = 0
+    burn = 0
     digDirection = 0
     rig.vx = 0
     if (controller.left.isPressed()) {
@@ -985,7 +1010,7 @@ controller.A.onEvent(ControllerButtonEvent.Pressed, function () {
             shopPending = true
         } else {
             let below = tiles.getTileLocation(Math.floor(rig.x / 16), Math.floor(rig.y / 16) + 1)
-            let words = ""
+            words = ""
             if (tiles.tileAtLocationIsWall(below)) {
                 words = SOIL_NAMES[soilAt(below)] + ". "
             }
@@ -995,7 +1020,7 @@ controller.A.onEvent(ControllerButtonEvent.Pressed, function () {
 })
 
 function sniffNote (): string {
-    let smell = ""
+    smell = ""
     if (noteRows.length > 0) {
         let across = noteColumns[0] - Math.floor(rig.x / 16)
         let deeper = noteRows[0] - Math.floor(rig.y / 16)
@@ -1185,8 +1210,8 @@ function upgradeLine (name: string, level: number, price: number): string {
 function shop () {
     freezePlay()
     let shopping = true
-    let cursor = 0
-    let judging = false
+    cursor = 0
+    judging = false
     while (shopping) {
         let levels = [bitLevel, tankLevel, hopperLevel]
         let prices = [BIT_PRICE * (bitLevel + 1) * (bitLevel + 1), TANK_PRICE * (tankLevel + 1) * (tankLevel + 1), HOPPER_PRICE * (hopperLevel + 1) * (hopperLevel + 1)]
@@ -1198,9 +1223,9 @@ function shop () {
             shopping = false
         } else if (pick == 3) {
             if (site == 4) {
-                talker.sayText("No contest here. Dig to the bottom!")
+                sayUntilCleared("No contest here. Dig to the bottom!")
             } else if (notesHere() == 0) {
-                talker.sayText("Dig up a field note first!")
+                sayUntilCleared("Dig up a field note first!")
             } else {
                 shopping = false
                 judging = true
@@ -1220,9 +1245,9 @@ function shop () {
             music.play(music.melodyPlayable(music.powerUp), music.PlaybackMode.InBackground)
         } else {
             if (levels[pick] >= Math.min(3, site)) {
-                talker.sayText("Not sold here. Try the next site.")
+                sayUntilCleared("Not sold here. Try the next site.")
             } else {
-                talker.sayText("Not enough money!")
+                sayUntilCleared("Not enough money!")
             }
             music.play(music.melodyPlayable(music.buzzer), music.PlaybackMode.InBackground)
         }
@@ -1241,11 +1266,11 @@ function contest () {
     storyScreen()
     hud.setFlag(SpriteFlag.Invisible, false)
     let rivalName = RIVALS[site - 1]
-    let mine = 0
-    let theirs = 0
+    myScore = 0
+    rivalScore = 0
     let notesLeft = notesHere()
     playSong("C5 E5 G5 E5 C5 E5 G5 E5 B4 D5 G5 D5 B4 D5 G5 D5 ", 160)
-    drawContest(rivalName, mine, theirs)
+    drawContest(rivalName, myScore, rivalScore)
     speak(rivalPictures[site - 1], BRAGS[site - 1])
     say("5 rounds, " + CONTEST_SECONDS + " seconds each. USE A NOTE rules out a wrong answer.")
     let first = randint(0, 7)
@@ -1259,8 +1284,8 @@ function contest () {
         if (notesLeft > 0) {
             options2.push("USE A NOTE")
         }
-        drawContest(rivalName, mine, theirs)
-        talker.sayText(CLUES[question])
+        drawContest(rivalName, myScore, rivalScore)
+        sayUntilCleared(CLUES[question])
         let answer = chooseFrom(options2, 28, 0, CONTEST_SECONDS)
         if (answer == 3) {
             // cross out a wrong answer, and no more notes this round
@@ -1273,7 +1298,7 @@ function contest () {
         }
         let result = "NOPE! It's "
         if (answer == right) {
-            mine += 1
+            myScore += 1
             result = "RIGHT! It's "
             music.play(music.melodyPlayable(music.baDing), music.PlaybackMode.InBackground)
             shake(80)
@@ -1282,16 +1307,16 @@ function contest () {
         }
         result = result + ANSWERS[question * 3] + ". "
         if (Math.percentChance(RIVAL_SKILL[site - 1])) {
-            theirs += 1
+            rivalScore += 1
             result = result + rivalName + " got it."
         } else {
             result = result + rivalName + " missed it."
         }
         talker.sayText("")
-        drawContest(rivalName, mine, theirs)
+        drawContest(rivalName, myScore, rivalScore)
         speak(rivalPictures[site - 1], result)
     }
-    endContest(mine, theirs)
+    endContest(myScore, rivalScore)
 }
 
 function drawContest (rivalName: string, mine: number, theirs: number) {
@@ -1487,7 +1512,7 @@ function stratumCleared () {
     jingle("C5 E5 G5 C6 ", 300)
     let prize = -1
     while (prize < 0) {
-        talker.sayText("LAYER " + stratum + " CLEARED! Pick one:")
+        sayUntilCleared("LAYER " + stratum + " CLEARED! Pick one:")
         prize = chooseOption(["BETTER BIT", "BIGGER TANK", "EXTRA HEART"], 34)
     }
     if (prize == 0) {
@@ -1642,7 +1667,7 @@ game.onUpdateInterval(150, function () {
 
 // The rig's picture sits on top of its invisible body and rattles while digging
 game.onUpdate(function () {
-    let pose = 0
+    pose = 0
     if (digDirection == 1) {
         pose = 2
     } else if (!(facingRight)) {

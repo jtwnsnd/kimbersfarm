@@ -1,0 +1,40 @@
+{
+    "name": "Kimber vs the Dust Baron",
+    "version": "0.1.0",
+    "description": "Drill through real soil layers and take back the world's topsoil!",
+    "dependencies": {
+        "device": "*"
+    },
+    "files": [
+        "main.blocks",
+        "main.ts",
+        "README.md",
+        "images.g.jres",
+        "images.g.ts",
+        "tilemap.g.jres",
+        "tilemap.g.ts"
+    ],
+    "testFiles": [],
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "blocksprj",
+    "palette": [
+        "#000000",
+        "#FFF4DC",
+        "#D8442B",
+        "#8FCBEA",
+        "#2F5FB3",
+        "#3B2A22",
+        "#6E4A2E",
+        "#B5532E",
+        "#D9C7A0",
+        "#5FA443",
+        "#FFC83D",
+        "#FFD3AE",
+        "#E88B3A",
+        "#9A9A98",
+        "#6C8088",
+        "#1D1720"
+    ]
+}

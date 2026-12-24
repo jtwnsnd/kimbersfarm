@@ -1,0 +1,81 @@
+# CLAUDE.md
+
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+
+## Status
+
+**Kimber vs. the Dust Baron** is a digging game (drill, sell, upgrade, go deeper) for a player who
+knows real soil science, so soil facts must be correct. Only the digging prototype exists: one prairie
+site, finds, fuel, barn and shop. Still to come: more sites and hazards, soil judging contests, story and
+saved progress, the boss, and an endless Dust Storm mode.
+
+`retro-arcade-console-guide.md` covers building for the **ELECFREAKS Retro Arcade** console (STM32F401,
+MakeCode hardware `hw---stm32f401`, 160x120 screen, 16 colours). **Read it before writing game code.**
+
+## How main.ts is put together
+
+- `playing` gates all gameplay. Menus call `freezePlay()` and then `resumePlay()`.
+- `rig` is an invisible 12x14 body that does the collisions. `rigLook` shows her picture, and `talker`
+  (fixed near the bottom of the screen) says every line. Text on an invisible sprite doesn't show.
+- `updateRig` (50 ms timer) works out contact from the rig's position. Don't use `isHittingTile` for
+  this: it flickers between frames and keeps restarting the dig.
+- `soilTiles`, `SOIL_WORK`, `SOIL_NAMES` and `SOIL_VALUES` are parallel lists indexed by soil number.
+  Finds are tiles too, with a value above 0.
+- The `site` map is blank walls. `paintSoil()` and `pickSoil()` fill it with random layers.
+- Story boxes can't open from a timer, so `updateRig` sets `towPending` and a `forever` loop handles it.
+- Bubble text wraps at about 16 characters, counting the `> <` markers, so keep menu lines short.
+
+## Sibling projects to copy from
+
+Two finished games for the same console sit next to this folder:
+
+- `../piperquest`: a platformer, the game the guide was written from.
+- `../nekoqueenjuniper`: a newer top-down game. Its `CLAUDE.md` records lessons that came after the guide
+  (hitboxes, blocking calls in timers, download size). Read it too.
+
+Both have the same layout: `main.ts` and `main.blocks`, generated `images.g.*` and `tilemap.g.*`, and a
+`tools/` folder. `check_size.js` and `check_blocks.js` are identical in both and can be copied unchanged.
+`tools/build_assets.py` (art and levels from text files) differs per game and needs adapting.
+
+## Commands
+
+```
+PUPPETEER_SKIP_DOWNLOAD=1 npm install   # Bash syntax; puppeteer's Chrome download fails and isn't needed
+py tools/build_assets.py     # tools/art.txt + tools/levels/*.txt -> images.g.*, tilemap.g.*, palette, tools/preview/*.png
+node tools/check_size.js     # console build: room left, biggest pieces -> built/sizes.txt, built/binary.uf2
+node tools/check_blocks.js   # checks main.ts still converts to Blocks; lists grey blocks
+```
+
+- `built/` must exist before running the check scripts. Don't run them at the same time: both write there.
+- Never hand-edit `images.g.*` or `tilemap.g.*`. Rerun `build_assets.py` after changing art, maps or
+  tile-drawing code, or after using a new image or tile name in `main.ts`.
+- After changing `main.ts`, run `check_blocks.js` and copy `built/main.decompiled.blocks` to `main.blocks`.
+- Expected grey blocks: 21.
+- There are no unit tests or linter. The two check scripts are the checks; run both after
+  every change.
+- After adding a dependency to `pxt.json`, run the `pxt install --hw stm32f401` one-liner from guide
+  section 2 before measuring. It rewrites `pxt.json`, so back that file up and restore it afterwards.
+- To flash, put the console in download mode (reset until a USB drive appears) and copy
+  `built/binary.uf2` onto it.
+
+## Hard constraints
+
+- **Size budget is about 45 KB.** The browser simulator has no limit, so a game that runs there can
+  still not fit. Measure early and often. The big costs are full-screen images (~10 KB each),
+  extensions (`controller` alone is ~3 KB), large maps, long strings and repeated code. Make sprite
+  variants in code (`flipX`, `replace`) instead of storing them.
+- **`check_size.js` is more optimistic than MakeCode's Download.** The live editor built Neko Queen
+  Juniper about 18 KB bigger than the local build. Either leave that much room or flash the local
+  `built/binary.uf2` instead of using Download.
+- **Keep code convertible to Blocks** if it will be opened in the Blocks editor: no early `return` in
+  event handlers, no ternaries, no classes, `0 - x` instead of `-x`, and a unique name for every loop
+  variable in the file. `settings.*`, brightness, `music.volume()` and `pins.*` always show up grey, so
+  keep them in a few small functions.
+- **`controller.menu.onEvent` disables MakeCode's system menu**, so the game must then offer its own
+  volume and brightness controls. Save them as `#volume` (0-255) and `#brightness` (10-100), which
+  MakeCode loads at start-up.
+- **Saved `settings` are wiped when a game with a different name runs**, except keys starting with `#`.
+- **Vibration:** `pins.pinByCfg(DAL.CFG_PIN_VIBRATION)` returns null in the simulator, so null-check it.
+  Turn the motor off before every `game.gameOver(...)`, because that screen stops the timers.
+- **MakeCode keeps its own copy of an imported project.** After pushing to GitHub, pull in MakeCode
+  before clicking Download, or the console gets the old build.

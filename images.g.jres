@@ -1,0 +1,32 @@
+{
+    "rigSide": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAPD///8PACIioqqq3/8gIiKkqqr/DyCyu6T/r///ILK/pK+v3/8gsrukr6//DyCyv6T/r///ACIApKqq3/8AAACgqqr/DwAAAPD/////AAAAAN3dDwAAAAAA3d0NAAAAAADQ3QAAAAAAANDdAAAAAAAAAA0AAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "rigSide"
+    },
+    "rigDown": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA////AAAgIiKqqv0AACK7S6qq3w0AIvtL+q/f3QAiu0v6qt/dDSL7S/qq393dIrtL+q/f3Q0gIiKqqt/dAAAAAKqq3w0AAAAA///9AAAAAAAAAP8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "rigDown"
+    },
+    "barn": {
+        "data": "hwQQABAAAAAAAAAREREREQAAECIiIiIiAAAhIiIiIiIAECIiIiIiIgAhIiIRERERECIiIhH///EhIiIi8fEf/yIiIiLxH/H/IiIiIvEf8f8hIiIi8fEf/xAiIiIR///xACEiIhEREREAECIiIiIiIgAAISIiIiIiAAAQIiIiIiIAAAAREREREQ==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "barn"
+    },
+    "titleLogo": {
+        "data": "hwQmAAoAAAD/////DwAAAM/MIiIPAAAA///y/w8AAADwzy//AAAAAP/8//IPAAAAz//wLw8AAAD/DwD/DwAAAM8PAC8PAAAAz///Lw8AAADPzCIiDwAAAM///y8PAAAAzw8ALw8AAAD/////DwAAAM/MIiIPAAAA//z//w8AAADwz/IAAAAAAP/8//8PAAAAz8wiIg8AAAD/////DwAAAM/MIiIPAAAAz//yLw8AAADP//IvDwAAAM//8i8PAAAA/8wv8g8AAAD/////DwAAAM/MIiIPAAAAz//yLw8AAADP//IvDwAAAM//8i8PAAAAz///Lw8AAAD/////DwAAAM/MIiIPAAAAz//y/w8AAADP/yL/AAAAAM//8vIPAAAA/8z/Lw8AAADw/w//DwAAAAAAAAAAAAAA",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "titleLogo"
+    },
+    "titleSub": {
+        "data": "hwRQAAoAAAD///8PAAAAAB8RiP8AAAAA////+A8AAAAAAPCPDwAAAP////gPAAAAHxGI/wAAAAD/////DwAAAP8R/48PAAAAH//4jw8AAAAf//iPDwAAAB//+I8PAAAAH/+P+A8AAAD/D///AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/////DwAAAB8RiIgPAAAAH///jw8AAAAfDwCPDwAAAB///48PAAAA/xGI+A8AAAD/////AAAAAB8RiPgPAAAA////jw8AAAAAAACPDwAAAP///48PAAAAHxGI+A8AAAD/////DwAAAP8R/48PAAAAH//4jw8AAAAf//iPDwAAAB//+I8PAAAAH/+P+A8AAAD/D///AAAAAB8PAAAAAAAAH////w8AAAAfEYiIDwAAAB////8PAAAAHw8AAAAAAAD/DwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/////DwAAAB8RiIgPAAAAH//4jw8AAAAf//iPDwAAAB//+I8PAAAA/xGP+A8AAADw////DwAAAP8RiIgPAAAAH//4/w8AAAAf//gAAAAAAB//+P8PAAAA/xGIiA8AAAD/////DwAAAB8RiIgPAAAAH//4/w8AAAAf/4j/AAAAAB//+PgPAAAA/xH/jw8AAADw////DwAAAP8RiPgPAAAAH///jw8AAAAfDwCPDwAAAB///48PAAAA/xGI+A8AAAD/////DwAAAB8RiIgPAAAA//H//w8AAADwH/8AAAAAAP//+P8PAAAAHxGIiA8AAAD/////DwAAAAAAAAAAAAAA",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "titleSub"
+    },
+    "*": {
+        "mimeType": "image/x-mkcd-f4",
+        "dataEncoding": "base64",
+        "namespace": "myImages"
+    }
+}

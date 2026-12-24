@@ -84,6 +84,8 @@ node tools/check_blocks.js   # checks main.ts still converts to Blocks; lists gr
 - **Blocks variables are all shared, and `let x = 0` inside a function is dropped in the conversion** (also
   `false`, `""`, `null` and `[]`), so the old value carries over to the next call. Declare such variables at the
   top of `main.ts` and set them with a plain `x = 0`. `check_blocks.js` fails if one slips in.
+- **Blocks ignores capitals in variable names**: `hearts` and `HEARTS` become one variable. Give every variable
+  and parameter a name that differs by more than capitals. `check_blocks.js` fails on a clash.
 - **`controller.menu.onEvent` disables MakeCode's system menu**, so the game must then offer its own
   volume and brightness controls. Save them as `#volume` (0-255) and `#brightness` (10-100), which
   MakeCode loads at start-up.

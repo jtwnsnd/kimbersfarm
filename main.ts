@@ -19,7 +19,7 @@ let START_TANK = 700
 let TANK_STEP = 300
 let START_HOPPER = 8
 let HOPPER_STEP = 6
-let HEARTS = 3
+let FULL_HEARTS = 3
 let BIT_PRICE = 120
 let TANK_PRICE = 90
 let HOPPER_PRICE = 75
@@ -258,14 +258,14 @@ function motorOff () {
 //  MUSIC
 // =========================================================
 // A quick tune played over the music
-function jingle (notes: string, tempo: number) {
-    music.play(music.stringPlayable(notes, tempo), music.PlaybackMode.InBackground)
+function jingle (tune: string, tempo: number) {
+    music.play(music.stringPlayable(tune, tempo), music.PlaybackMode.InBackground)
 }
 
 // A song that repeats until the next one starts
-function playSong (notes: string, tempo: number) {
+function playSong (tune: string, tempo: number) {
     music.stopAllSounds()
-    music.play(music.stringPlayable(notes, tempo), music.PlaybackMode.LoopingInBackground)
+    music.play(music.stringPlayable(tune, tempo), music.PlaybackMode.LoopingInBackground)
 }
 
 // =========================================================
@@ -663,8 +663,8 @@ function startSite (withIntro: boolean) {
     spawnMoles(2 + site)
     haul = 0
     haulValue = 0
-    hearts = HEARTS
-    maxHearts = HEARTS
+    hearts = FULL_HEARTS
+    maxHearts = FULL_HEARTS
     atBarn = false
     park(104)
     showRig(true)
@@ -1180,7 +1180,7 @@ function updateBarn () {
     let near = Math.abs(rig.x - barn.x) < 24 && rig.y < GROUND_ROW * 16
     if (near && !(atBarn)) {
         fuel = tankSize()
-        hearts = HEARTS
+        hearts = FULL_HEARTS
         if (haul > 0) {
             money += haulValue
             saveProgress()
@@ -1359,8 +1359,8 @@ function startBoss () {
     scene.setBackgroundColor(5)
     tiles.setCurrentTilemap(tilemap`arena`)
     scene.centerCameraAt(80, 60)
-    hearts = HEARTS
-    maxHearts = HEARTS
+    hearts = FULL_HEARTS
+    maxHearts = FULL_HEARTS
     rig.setPosition(24, 88)
     facingRight = true
     vacuum = sprites.create(assets.image`vacuum`, SpriteKind.Vacuum)
@@ -1454,8 +1454,8 @@ function startStorm () {
     tankLevel = 0
     stratum = 0
     stormPoints = 0
-    hearts = HEARTS
-    maxHearts = HEARTS
+    hearts = FULL_HEARTS
+    maxHearts = FULL_HEARTS
     stormSpeed = 10
     game.splash("DUST STORM", "Best score: " + best)
     playSong("A4 C5 E5 C5 A4 C5 E5 C5 G4 B4 E5 B4 G4 B4 E5 B4 ", 165)
@@ -1566,7 +1566,7 @@ function runEnded () {
         }
         haul = Math.floor(haul / 2)
         haulValue = Math.floor(haulValue / 2)
-        hearts = HEARTS
+        hearts = FULL_HEARTS
         // to the barn, where the ground can't be dug, so she can't fall back down her shaft
         atBarn = false
         park(56)

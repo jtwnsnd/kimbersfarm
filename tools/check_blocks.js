@@ -27,6 +27,25 @@ function lostResets(program) {
     return lines;
 }
 
+// Blocks ignores capitals in variable names, so "hearts" and "HEARTS" become one variable.
+function sameButForCapitals(program) {
+    const names = {};
+    const clashes = new Set();
+    const visit = node => {
+        // sprite kinds have their own type in Blocks, so they never merge with variables
+        if (ts.isModuleDeclaration(node)) return;
+        if ((ts.isVariableDeclaration(node) || ts.isParameter(node)) && ts.isIdentifier(node.name)) {
+            const name = node.name.text;
+            const key = name.toLowerCase();
+            if (names[key] && names[key] !== name) clashes.add(names[key] + " / " + name);
+            names[key] = names[key] || name;
+        }
+        ts.forEachChild(node, visit);
+    };
+    visit(program.getSourceFile("main.ts"));
+    return [...clashes];
+}
+
 const origCompile = pxtc.compile;
 pxtc.compile = function (opts) {
     const res = origCompile.apply(this, arguments);
@@ -39,6 +58,13 @@ pxtc.compile = function (opts) {
             process.on("exit", () => { process.exitCode = 1; });
         } else {
             console.log("RESETS OK");
+        }
+        const clashes = sameButForCapitals(program);
+        if (clashes.length) {
+            console.log("NAMES MERGED IN BLOCKS: rename one of each pair\n  " + clashes.join("\n  "));
+            process.on("exit", () => { process.exitCode = 1; });
+        } else {
+            console.log("NAMES OK");
         }
         const dec = pxtc.decompile(program, o, "main.ts");
         const xml = dec.outfiles && dec.outfiles["main.blocks"];

@@ -44,6 +44,8 @@ let hopperLevel = 0
 let fuel = 1000
 let atBarn = false
 let towPending = false
+let shopPending = false
+let pausePending = false
 let hintReadyAt = 0
 let facingRight = true
 // what the drill is working on: 0 nothing, 1 down, 2 left, 3 right, 4 up
@@ -286,7 +288,7 @@ function showRig (on: boolean) {
 // MENU pauses (this replaces MakeCode's built-in menu)
 controller.menu.onEvent(ControllerButtonEvent.Pressed, function () {
     if (playing) {
-        pauseMenu()
+        pausePending = true
     }
 })
 
@@ -554,7 +556,7 @@ function hint (line: string) {
 controller.A.onEvent(ControllerButtonEvent.Pressed, function () {
     if (playing) {
         if (atBarn) {
-            shop()
+            shopPending = true
         } else {
             let below = tiles.getTileLocation(Math.floor(rig.x / 16), Math.floor(rig.y / 16) + 1)
             if (tiles.tileAtLocationIsWall(below)) {
@@ -623,7 +625,9 @@ function shop () {
     resumePlay()
 }
 
-// Out of fuel. The story box can't be opened from a timer, so it waits for this loop.
+// Menus and story boxes open from this loop, never from a timer or a button event.
+// MakeCode saves up presses while a button event is busy, so a shop opened
+// from the A event would see the A that closed it and open again, forever.
 forever(function () {
     if (towPending) {
         towPending = false
@@ -635,6 +639,16 @@ forever(function () {
         atBarn = false
         park(56)
         resumePlay()
+        shopPending = false
+        pausePending = false
+    } else if (playing && (pausePending || shopPending)) {
+        if (pausePending) {
+            pauseMenu()
+        } else {
+            shop()
+        }
+        shopPending = false
+        pausePending = false
     }
     pause(50)
 })

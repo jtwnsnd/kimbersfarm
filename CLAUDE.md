@@ -22,7 +22,9 @@ MakeCode hardware `hw---stm32f401`, 160x120 screen, 16 colours). **Read it befor
 - `soilTiles`, `SOIL_WORK`, `SOIL_NAMES` and `SOIL_VALUES` are parallel lists indexed by soil number.
   Finds are tiles too, with a value above 0.
 - The `site` map is blank walls. `paintSoil()` and `pickSoil()` fill it with random layers.
-- Story boxes can't open from a timer, so `updateRig` sets `towPending` and a `forever` loop handles it.
+- Menus and story boxes open only from the `forever` loop, through `towPending`, `shopPending` and
+  `pausePending`. Never open one from a timer or a button event: MakeCode queues presses while a button
+  event is busy, so the A that closes a menu would open it again.
 - Bubble text wraps at about 16 characters, counting the `> <` markers, so keep menu lines short.
 
 ## Sibling projects to copy from

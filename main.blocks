@@ -4,11 +4,11 @@
 <variable type="KIND_SpriteKind">Helper</variable>
 <variable type="KIND_SpriteKind">MenuItem</variable>
 </variables>
-<block id="LVU4*S+jo%prrpwB#y2r" type="function_definition">
+<block id="rO=V{/N2TH@as+ylQ`Dr" type="function_definition">
 <mutation name="resetProgress" >
 </mutation>
 <statement name="STACK">
-<block id="evl)`Ka|bYity{Nw/G,$" type="variables_set">
+<block id="+oLAI.RzG1ryxn/dSctL" type="variables_set">
 <field name="VAR">money</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -16,7 +16,7 @@
 </shadow>
 </value>
 <next>
-<block id="*yE1J5PG*lS?5~NEN)qc" type="variables_set">
+<block id="2ZF4#,*h|6WY#DR_6Gjl" type="variables_set">
 <field name="VAR">bitLevel</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -24,7 +24,7 @@
 </shadow>
 </value>
 <next>
-<block id="Q|TC=vh]0J$Ot_PIZ)c6" type="variables_set">
+<block id="LD]sN:Ttpl`ioG(fz?UW" type="variables_set">
 <field name="VAR">tankLevel</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -32,7 +32,7 @@
 </shadow>
 </value>
 <next>
-<block id="!F9I`*}r,}G}q~{0sL5b" type="variables_set">
+<block id="VHRsngC)y6C[S5SRSJMx" type="variables_set">
 <field name="VAR">hopperLevel</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -49,14 +49,14 @@
 </statement>
 <comment pinned="false">Everything Kimber has earned goes back to the start</comment>
 </block>
-<block id="BWnGf~C.Ng9NIAl79h(4" type="function_definition">
+<block id=")0?IYXB_.SCd;9W=p5]C" type="function_definition">
 <mutation name="loadVibration" >
 </mutation>
 <statement name="STACK">
-<block id="hQQl5|#Z{=-_}AzA7%yd" type="typescript_statement">
+<block id="A}AT*[A_x:nPkXJ#1BAn" type="typescript_statement">
 <mutation numlines="1" line0="motor &#61; pins.pinByCfg&#40;DAL.CFG_PIN_VIBRATION&#41;" />
 <next>
-<block id="DrNf5Wa^-G,4(;p$3mUB" type="controls_if">
+<block id="g[c/3m!cioCCdA-[#KkE" type="controls_if">
 <mutation elseif="0" else="0" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -65,7 +65,7 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="rp3HSD)AA[XvoY`tnoK?" type="variables_set">
+<block id="pZz3|^`|oezD%9bi!2}(" type="variables_set">
 <field name="VAR">vibrationOn</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -92,12 +92,12 @@
 </statement>
 <comment pinned="false">&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#10;VIBRATION&#10;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#10;Uses the motor pin the console reports &#40;PIN_VIBRATION&#41;.&#10;It is null when there is no motor&#44; e.g. in the simulator.</comment>
 </block>
-<block id="W.!?s%@U4Z4TualT|Dn;" type="function_definition">
+<block id="RCxj9@5xd5JjU$fd/%@a" type="function_definition">
 <mutation name="buzz" >
-<arg name="ms" type="number" id="pzggpuflurpttzxtigux" />
+<arg name="ms" type="number" id="3kd6zmze96omfr5e5tmf" />
 </mutation>
 <statement name="STACK">
-<block id="+yC?`*Fe9x!ro6a^)rqy" type="controls_if">
+<block id="}2(C24T`Rh:hBRxRvmz4" type="controls_if">
 <mutation elseif="0" else="0" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -106,10 +106,10 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="WFZ$0!!KA;!Rr*_sUol@" type="typescript_statement">
+<block id="F,`KL|@yI.XNDA~!0wZ0" type="typescript_statement">
 <mutation numlines="1" line0="motor.digitalWrite&#40;true&#41;" />
 <next>
-<block id="S={(E?)L3){=Gufm:jcf" type="variables_set">
+<block id="8V4u33%?!#1YFmixr~@}" type="variables_set">
 <field name="VAR">buzzUntil</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -136,12 +136,12 @@
 </statement>
 <comment pinned="false">Shake the console for about ms milliseconds</comment>
 </block>
-<block id="6={DHrI^QLd9zI..4ql*" type="function_definition">
+<block id="qd(9})PmBfb3RzufB0@i" type="function_definition">
 <mutation name="shake" >
-<arg name="ms" type="number" id="uropyxgzsir5sz1f1vaa" />
+<arg name="ms" type="number" id="bjj800qa729rixe8kpx9" />
 </mutation>
 <statement name="STACK">
-<block id="aG:nDUMc:SnB*9YWqJet" type="controls_if">
+<block id="11HCWvUHXg%TPkx)er}%" type="controls_if">
 <mutation elseif="0" else="0" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -150,11 +150,11 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="L@I^(7dA]p@pFACRmka[" type="function_call">
+<block id="?[6.25V)l9-Qt$j7SHIX" type="function_call">
 <mutation name="buzz" >
-<arg name="ms" type="number" id="pzggpuflurpttzxtigux" />
+<arg name="ms" type="number" id="3kd6zmze96omfr5e5tmf" />
 </mutation>
-<value name="pzggpuflurpttzxtigux">
+<value name="3kd6zmze96omfr5e5tmf">
 <block type="argument_reporter_number">
 <field name="VALUE">ms</field>
 </block>
@@ -165,11 +165,11 @@
 </statement>
 <comment pinned="false">Every buzz in the game goes through here&#44; so VIBRATION OFF stops them all</comment>
 </block>
-<block id=",jd4;e?FoJzZR]qus`,#" type="function_definition">
+<block id="$WpHc.S+6i`WvJg#g@Ko" type="function_definition">
 <mutation name="stopBuzz" >
 </mutation>
 <statement name="STACK">
-<block id="r==/6^E5R^5:wW0RoaaP" type="controls_if">
+<block id="Vpz7C3RXGtb]5#H]7j2z" type="controls_if">
 <mutation elseif="0" else="0" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -212,18 +212,18 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="XdX=p@tOPqe40vu*zoHW" type="function_call">
+<block id="$f[DF88|^RhNL^]I!@qe" type="function_call">
 <mutation name="motorOff" />
 </block>
 </statement>
 </block>
 </statement>
 </block>
-<block id=".wlcj(~?vaC;LNsE}!vo" type="function_definition">
+<block id="yyvr%RQH]ZEWVt0}ve%K" type="function_definition">
 <mutation name="motorOff" >
 </mutation>
 <statement name="STACK">
-<block id="ZhuSBhczLoc`LC]|uDMs" type="controls_if">
+<block id="3-t;2R4EuJiy)@@noHw(" type="controls_if">
 <mutation elseif="0" else="0" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -232,12 +232,12 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="z$LAVlyxS{A4PO#/Vq?6" type="typescript_statement">
+<block id="-01y8H6]Wh4I=-G4@bOK" type="typescript_statement">
 <mutation numlines="1" line0="motor.digitalWrite&#40;false&#41;" />
 </block>
 </statement>
 <next>
-<block id="9_ynCC$](W-r!Tz;g4}Y" type="variables_set">
+<block id="NI|~FF^g~2w?A]9M8)+`" type="variables_set">
 <field name="VAR">buzzUntil</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -249,11 +249,11 @@
 </block>
 </statement>
 </block>
-<block id="ER-[A^FIC;+}])%,`q@5" type="function_definition">
+<block id="AU8;u`[CCU2!kzNpQyrL" type="function_definition">
 <mutation name="waitForRelease" >
 </mutation>
 <statement name="STACK">
-<block id="eXhsn@8~$6O#z?{vz+/D" type="device_while">
+<block id="lpU$1a[5kzNzbw5TZBuH" type="device_while">
 <value name="COND">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
 <block type="logic_operation">
@@ -333,7 +333,7 @@
 </block>
 </value>
 <statement name="DO">
-<block id="(/I6ke;F9j-/%L-I6=RE" type="device_pause">
+<block id="HF3so!X[VxUNt^T~K6P=" type="device_pause">
 <value name="pause">
 <shadow type="timePicker">
 <field name="ms">20</field>
@@ -345,16 +345,16 @@
 </statement>
 <comment pinned="false">&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#10;MENUS&#10;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#10;Wait until every button is let go&#44; so one press only counts once</comment>
 </block>
-<block id="bWdYRE.29ll.I|+jj93e" type="function_definition">
+<block id="NnjArWwP|aZV~~J0j_r3" type="function_definition">
 <mutation name="chooseOption" >
-<arg name="options" type="Array" id="5669yxyjneeiliq8zgkz" />
-<arg name="top" type="number" id="e82lc2bkjv8pkyr4n5rsi" />
+<arg name="options" type="Array" id="zt1kawqebc27r6ttom48j" />
+<arg name="top" type="number" id="864dte8qmhm31tvlzz5c" />
 </mutation>
 <statement name="STACK">
-<block id="WnULX+v4`Du=TJvRX3$r" type="function_call">
+<block id="M8%M7ymwK{295CwHfM$I" type="function_call">
 <mutation name="waitForRelease" />
 <next>
-<block id="6ZOI{tKY#liSQ5ll3@=6" type="pxt_controls_for">
+<block id="rndpeaXuNAnGR`3-9:Cl" type="pxt_controls_for">
 <value name="VAR">
 <block type="variables_get_reporter">
 <mutation duplicateondrag="true" />
@@ -383,7 +383,7 @@
 </block>
 </value>
 <statement name="DO">
-<block id="!J^i_bk/I~PMk5U`za7$" type="variables_set">
+<block id="2HXj*.e.+Fg8xR0OK)mg" type="variables_set">
 <field name="VAR">item</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -411,7 +411,7 @@
 </block>
 </value>
 <next>
-<block id="P46li4YhVOonl09Q:T$_" type="spritesetsetflag">
+<block id="@#X7Ph1xkL)*U3P.hp#i" type="spritesetsetflag">
 <field name="flag">SpriteFlag.RelativeToCamera</field>
 <value name="sprite">
 <block type="variables_get">
@@ -424,7 +424,7 @@
 </shadow>
 </value>
 <next>
-<block id="Q3_L[x#u^N6D:_e^v_Ow" type="Sprite_blockCombine_set">
+<block id="Oz$Mrz^Bl8`8q,?YwN8N" type="Sprite_blockCombine_set">
 <field name="property">Sprite.z</field>
 <value name="mySprite">
 <block type="variables_get">
@@ -437,7 +437,7 @@
 </shadow>
 </value>
 <next>
-<block id=";`sm|]`lXb`hS81@y_D)" type="spritesetpos">
+<block id="|cPbF+ZJwr}RC$et;fy(" type="spritesetpos">
 <value name="sprite">
 <block type="variables_get">
 <field name="VAR">item</field>
@@ -478,7 +478,7 @@
 </block>
 </value>
 <next>
-<block id="bOEJ!xC|$Cs!cSJr%nG+" type="array_push">
+<block id="vw@xx5j?SxEO@Q*B=9k5" type="array_push">
 <value name="list">
 <block type="variables_get">
 <field name="VAR">items</field>
@@ -500,7 +500,7 @@
 </block>
 </statement>
 <next>
-<block id="]ls?(c0t`Q4dHG/ZpKs%" type="variables_set">
+<block id="yaL.(p)np%P)vxuau:!1" type="variables_set">
 <field name="VAR">choice</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -508,7 +508,7 @@
 </shadow>
 </value>
 <next>
-<block id="cZ[b~!0#|-J99Ss^8-3." type="variables_set">
+<block id="d=jL;0/!1AK4@MIcA-dN" type="variables_set">
 <field name="VAR">moved</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -517,7 +517,7 @@
 </block>
 </value>
 <next>
-<block id=".!jXF`}p/@F$ZsckLAqh" type="device_while">
+<block id="xjcgDam-JiZt_E*uLq@l" type="device_while">
 <value name="COND">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
 <block type="logic_compare">
@@ -536,7 +536,7 @@
 </block>
 </value>
 <statement name="DO">
-<block id="Rz#Gj%hOBD~oFk:F4=r!" type="controls_if">
+<block id="sD%u0?MU?(T9g0ch-H15" type="controls_if">
 <mutation elseif="0" else="0" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -545,7 +545,7 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="9Ca0/DOj$GA:?UK=*%9!" type="variables_set">
+<block id="e98ZnH?g=qlgCA3IX45Y" type="variables_set">
 <field name="VAR">moved</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -554,7 +554,7 @@
 </block>
 </value>
 <next>
-<block id=":X:5r?ILi;I21+kv~}kv" type="pxt_controls_for">
+<block id="oBI1%Ua;2ltwmB1H`~sd" type="pxt_controls_for">
 <value name="VAR">
 <block type="variables_get_reporter">
 <mutation duplicateondrag="true" />
@@ -583,7 +583,7 @@
 </block>
 </value>
 <statement name="DO">
-<block id="xlS,rrvjDh-|{=_8z.cW" type="controls_if">
+<block id="Gdyf{(oqr)JdBw:rm0+S" type="controls_if">
 <mutation elseif="0" else="1" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -604,7 +604,7 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="TozXM/!,a]^:L,UQ45wm" type="spritesaytext">
+<block id="t_XRM7ROVBW)bxOMu)nf" type="spritesaytext">
 <value name="this">
 <shadow type="variables_get"/>
 <block type="lists_index_get">
@@ -656,7 +656,7 @@
 </block>
 </statement>
 <statement name="ELSE">
-<block id=";3|%lM}J|e_[NNd$6.0Y" type="spritesaytext">
+<block id="#-oY8%fJ]hQ}c~^U2yWT" type="spritesaytext">
 <value name="this">
 <shadow type="variables_get"/>
 <block type="lists_index_get">
@@ -698,7 +698,7 @@
 </block>
 </statement>
 <next>
-<block id="xv?#.F#D)dP1eADsIuv;" type="controls_if">
+<block id="7U7q^Yr(63;a-.3lWcA%" type="controls_if">
 <mutation elseif="3" else="0" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -787,7 +787,7 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="%TK2egI6iByAVfN,x)xj" type="variables_change">
+<block id=":3b*P+qpa)J)]r?F{YnP" type="variables_change">
 <field name="VAR">selected</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -795,7 +795,7 @@
 </shadow>
 </value>
 <next>
-<block id="4h6(Zit4Ob#oKjxRt/c$" type="variables_set">
+<block id="jIdvmHZNh8y,l7`BLg1H" type="variables_set">
 <field name="VAR">moved</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -804,7 +804,7 @@
 </block>
 </value>
 <next>
-<block id="vr^J~ughPSoQbMJm;ywP" type="function_call">
+<block id="ijvd~D%kIJAg|DFb4~ZP" type="function_call">
 <mutation name="waitForRelease" />
 </block>
 </next>
@@ -813,7 +813,7 @@
 </block>
 </statement>
 <statement name="DO1">
-<block id="s#VqzM/*rwF0mgsmB1RL" type="variables_change">
+<block id="3xb8S1CJc|=D9-NPG,Kh" type="variables_change">
 <field name="VAR">selected</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -821,7 +821,7 @@
 </shadow>
 </value>
 <next>
-<block id="VJu^iz?|NeQLwKupXm!7" type="variables_set">
+<block id="0`baFz3S_pw$|gak$GE9" type="variables_set">
 <field name="VAR">moved</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -830,7 +830,7 @@
 </block>
 </value>
 <next>
-<block id="%m0m:2OpS(vm+$+YWEHN" type="function_call">
+<block id="%TLntzN}1H~%av$fBo]@" type="function_call">
 <mutation name="waitForRelease" />
 </block>
 </next>
@@ -839,7 +839,7 @@
 </block>
 </statement>
 <statement name="DO2">
-<block id="8s_e3o/=dw=yG!|urWXw" type="variables_set">
+<block id="h_YWgJ|s^0*;:jRSMQ#G" type="variables_set">
 <field name="VAR">choice</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -848,14 +848,14 @@
 </block>
 </value>
 <next>
-<block id="SNhXNNY6_G1$RkJdee$l" type="function_call">
+<block id="nYm6#^[Oz.ag$;,Y:*V*" type="function_call">
 <mutation name="waitForRelease" />
 </block>
 </next>
 </block>
 </statement>
 <statement name="DO3">
-<block id="c2P9S;rSz1SXP4Zl/Y@v" type="variables_set">
+<block id="j]BlT(-nTeteS?6U^@2]" type="variables_set">
 <field name="VAR">choice</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -863,14 +863,14 @@
 </shadow>
 </value>
 <next>
-<block id="zS!Lnh3cT#eT$N,JM+uu" type="function_call">
+<block id="C62nna~Uaqub(xqww1xc" type="function_call">
 <mutation name="waitForRelease" />
 </block>
 </next>
 </block>
 </statement>
 <next>
-<block id="^sK_@Uo,tlWgTvQ.zj5[" type="device_pause">
+<block id="CVl6ne5Kv[etH[HxCa5?" type="device_pause">
 <value name="pause">
 <shadow type="timePicker">
 <field name="ms">20</field>
@@ -883,14 +883,14 @@
 </block>
 </statement>
 <next>
-<block id="zSBaDztJyX$9TE#dm?:;" type="sprites_destroy_all_sprites_of_kind">
+<block id="~$!6QlOAoELGa2G6sY?`" type="sprites_destroy_all_sprites_of_kind">
 <value name="kind">
 <shadow type="spritekind">
 <field name="MEMBER">MenuItem</field>
 </shadow>
 </value>
 <next>
-<block id="MJUHv1nOw]V|DC/j#P(_" type="function_return">
+<block id="bNC`Uem=;/GxXxKVYMGV" type="function_return">
 <value name="RETURN_VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
 <block type="variables_get">
@@ -913,15 +913,15 @@
 </statement>
 <comment pinned="false">Speech-bubble list. Returns the number picked &#40;0 &#61; first&#41;&#44; or -1 for B.</comment>
 </block>
-<block id="{hF2)p{2|wD5QG+x4cnv" type="function_definition">
+<block id="g3m;EO0V1f0MEjX{DhfF" type="function_definition">
 <mutation name="settingsMenu" >
-<arg name="top" type="number" id="kq4gktwmgki843sd2xtddt" />
+<arg name="top" type="number" id="awf3kh6yz4aivwp7553z" />
 </mutation>
 <statement name="STACK">
-<block id="~b#oP^2`e,H:%7!*KM~x" type="function_call">
+<block id="4y+,Mv,~?n$W]B~[}_uY" type="function_call">
 <mutation name="waitForRelease" />
 <next>
-<block id="qUXO7DWyw7rDUa[DV-]q" type="pxt_controls_for">
+<block id="KK#JplPvJHu^f4x)GEUf" type="pxt_controls_for">
 <value name="VAR">
 <block type="variables_get_reporter">
 <mutation duplicateondrag="true" />
@@ -934,7 +934,7 @@
 </shadow>
 </value>
 <statement name="DO">
-<block id="04aKojC26YaxC1:;XeyU" type="variables_set">
+<block id="bOl{82^%VS2TU_.LAD5k" type="variables_set">
 <field name="VAR">item2</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -962,7 +962,7 @@
 </block>
 </value>
 <next>
-<block id=")B~8WrmlBt:p/s6GW:qB" type="spritesetsetflag">
+<block id="e8G(V6{v:hHlV+FIr.~b" type="spritesetsetflag">
 <field name="flag">SpriteFlag.RelativeToCamera</field>
 <value name="sprite">
 <block type="variables_get">
@@ -975,7 +975,7 @@
 </shadow>
 </value>
 <next>
-<block id="x94le^ZMiz+L0Gg}8]Q*" type="Sprite_blockCombine_set">
+<block id="J%qVr{eJJZ4K{vvow;SR" type="Sprite_blockCombine_set">
 <field name="property">Sprite.z</field>
 <value name="mySprite">
 <block type="variables_get">
@@ -988,7 +988,7 @@
 </shadow>
 </value>
 <next>
-<block id="#|KQSYxA][/vvcP!Tl]!" type="spritesetpos">
+<block id="Fx*2HadKWfXXOrq^pF73" type="spritesetpos">
 <value name="sprite">
 <block type="variables_get">
 <field name="VAR">item2</field>
@@ -1029,7 +1029,7 @@
 </block>
 </value>
 <next>
-<block id="%{F_Iy}|g,RY1oDt5y48" type="array_push">
+<block id="qF8`QBzgM0gPAwRVB$N3" type="array_push">
 <value name="list">
 <block type="variables_get">
 <field name="VAR">items2</field>
@@ -1051,7 +1051,7 @@
 </block>
 </statement>
 <next>
-<block id="IY;KF%H2in=-4V+ZYK52" type="variables_set">
+<block id="LC(04aW}Zvh[r)3LodZA" type="variables_set">
 <field name="VAR">soundLevel</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -1077,7 +1077,7 @@
 </block>
 </value>
 <next>
-<block id="~lQt$25OQ(48WJAP)=5," type="variables_set">
+<block id="S1CA+4zZP6!e*4;6PlmD" type="variables_set">
 <field name="VAR">lightLevel</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -1103,7 +1103,7 @@
 </block>
 </value>
 <next>
-<block id="G%e[@l#`dODml.edYe0%" type="variables_set">
+<block id="W[ASpSIx^fthFFAd.!mT" type="variables_set">
 <field name="VAR">changed</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -1112,7 +1112,7 @@
 </block>
 </value>
 <next>
-<block id="oU^cU3+gWan,t48f)q]Q" type="device_while">
+<block id="$v|nyB%(r578^pEq_1Sq" type="device_while">
 <value name="COND">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
 <block type="logic_negate">
@@ -1125,7 +1125,7 @@
 </block>
 </value>
 <statement name="DO">
-<block id="CQ[_kQRp5.i-jx-*SZ^|" type="controls_if">
+<block id="~_9PlZ01~tLJ6,D4Csi=" type="controls_if">
 <mutation elseif="0" else="0" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -1134,7 +1134,7 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="tyz,d2#%alqF^yKkBE(S" type="variables_set">
+<block id="17jD}8z@$IohzSX582^_" type="variables_set">
 <field name="VAR">changed</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -1143,7 +1143,7 @@
 </block>
 </value>
 <next>
-<block id="z%Z8sI6SHg0mvaHr`,?a" type="variables_set">
+<block id="IMlp}a?+?14?%xKRSr2w" type="variables_set">
 <field name="VAR">lines</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -1204,7 +1204,7 @@
 </block>
 </value>
 <next>
-<block id="W!r;`wG|A6]08,M.L[dH" type="controls_if">
+<block id="O+o=Hi/*PJ3aTj2]/=1^" type="controls_if">
 <mutation elseif="0" else="0" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -1213,7 +1213,7 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="ULg_Dwyn8W.*j_4nI(R$" type="lists_index_set">
+<block id="?]w~@XbxSwpCbok9}+y." type="lists_index_set">
 <value name="LIST">
 <block type="variables_get">
 <field name="VAR">lines</field>
@@ -1232,7 +1232,7 @@
 </block>
 </statement>
 <next>
-<block id="*.Gjopc.=OHHAP`g`/K#" type="pxt_controls_for">
+<block id="ba9V`QOp-jZRYEIG;d^=" type="pxt_controls_for">
 <value name="VAR">
 <block type="variables_get_reporter">
 <mutation duplicateondrag="true" />
@@ -1245,7 +1245,7 @@
 </shadow>
 </value>
 <statement name="DO">
-<block id="g}L73oUdeA[Q9W/Y!s!H" type="controls_if">
+<block id="GY3)W@Nzd]0!jO3CMKWg" type="controls_if">
 <mutation elseif="0" else="1" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -1266,7 +1266,7 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="fsMFauhL9`W9tps5RR3}" type="spritesaytext">
+<block id=":FDug-3OKZ$HGhE3*zDx" type="spritesaytext">
 <value name="this">
 <shadow type="variables_get"/>
 <block type="lists_index_get">
@@ -1318,7 +1318,7 @@
 </block>
 </statement>
 <statement name="ELSE">
-<block id="(l|^IkVH3hbTQO4{(JF?" type="spritesaytext">
+<block id="*De!,+|aB-a|JK_9Jzg^" type="spritesaytext">
 <value name="this">
 <shadow type="variables_get"/>
 <block type="lists_index_get">
@@ -1364,7 +1364,7 @@
 </block>
 </statement>
 <next>
-<block id="@b*e)EXUXOJ#k_g3|(WD" type="controls_if">
+<block id="WTg74%T.q9/xzXj4|aMS" type="controls_if">
 <mutation elseif="1" else="0" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -1379,7 +1379,7 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="4[)mI7L)Mt%S4TYzH+|l" type="variables_set">
+<block id=",tMcSV9,OF?lwV4ev2M[" type="variables_set">
 <field name="VAR">step</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -1389,7 +1389,7 @@
 </block>
 </statement>
 <statement name="DO1">
-<block id="@z-YhTt.{:h=*F:)BExh" type="variables_set">
+<block id=".mFMRZkT$@{NMjJ$R`_N" type="variables_set">
 <field name="VAR">step</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -1399,7 +1399,7 @@
 </block>
 </statement>
 <next>
-<block id=":{yagfk6A%P*SYBE)!ye" type="controls_if">
+<block id="`z%gFyz,Bwz.#pf.`(6I" type="controls_if">
 <mutation elseif="4" else="0" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -1547,7 +1547,7 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="B]~Sq}|v,@.r~~9%xB=@" type="variables_change">
+<block id="ne}oM]Z+yc*EuJ^[F5v}" type="variables_change">
 <field name="VAR">selected2</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -1555,7 +1555,7 @@
 </shadow>
 </value>
 <next>
-<block id="|~[Ry`t9?u[y_uhM/!,_" type="variables_set">
+<block id="+~:]1-rl=0w9VF=5`V]I" type="variables_set">
 <field name="VAR">changed</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -1564,7 +1564,7 @@
 </block>
 </value>
 <next>
-<block id="t7,-vg8kFVztzn(bF9li" type="function_call">
+<block id="=2+K6i4^1TDRBa6kYq~U" type="function_call">
 <mutation name="waitForRelease" />
 </block>
 </next>
@@ -1573,7 +1573,7 @@
 </block>
 </statement>
 <statement name="DO1">
-<block id="?yVhCq}k?6Kx%BwL`a)o" type="variables_change">
+<block id="qb!X)iDQ$d.An2k|v}8S" type="variables_change">
 <field name="VAR">selected2</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -1581,7 +1581,7 @@
 </shadow>
 </value>
 <next>
-<block id="ljC%j`)SD|yPTA;V4m^7" type="variables_set">
+<block id="u.DqApNnJ;LR,8^mux2$" type="variables_set">
 <field name="VAR">changed</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -1590,7 +1590,7 @@
 </block>
 </value>
 <next>
-<block id="58Fd83FrXANEL)eSbePX" type="function_call">
+<block id="sJOcg4M0hZpsm*k?c01I" type="function_call">
 <mutation name="waitForRelease" />
 </block>
 </next>
@@ -1599,7 +1599,7 @@
 </block>
 </statement>
 <statement name="DO2">
-<block id="Qr8;]SdBRTnmLvHcU*uO" type="variables_set">
+<block id="XwN7{oQ=K)1!v^USViU+" type="variables_set">
 <field name="VAR">changed</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -1608,7 +1608,7 @@
 </block>
 </value>
 <next>
-<block id="Kybr%T$IrGk}2^aH40L`" type="controls_if">
+<block id="!zYc#uDY0}Wv#z4.ce3^" type="controls_if">
 <mutation elseif="1" else="1" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -1645,7 +1645,7 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="v{Rt@=JT(l5g~tP(+?K/" type="variables_set">
+<block id=":mG;N{({*$EW5*)(}vhE" type="variables_set">
 <field name="VAR">soundLevel</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -1680,7 +1680,7 @@
 </block>
 </value>
 <next>
-<block id="O1x3{nK7kZTP8(|D!)Mn" type="synth_set_volume">
+<block id="f442;Bhr,tTmSX#?)ocv" type="synth_set_volume">
 <value name="volume">
 <shadow type="math_number_minmax">
 <mutation min="0" max="255" label="Volume" />
@@ -1701,10 +1701,10 @@
 </block>
 </value>
 <next>
-<block id="^5aMM6;_4;iD-=]Zog?5" type="typescript_statement">
+<block id="W1TiTab=F+8L{FLGb(|`" type="typescript_statement">
 <mutation numlines="1" line0="settings.writeNumber&#40;&#34;&#35;volume&#34;&#44; music.volume&#40;&#41;&#41;" />
 <next>
-<block id="^Q42)~zT/2Vft7o[KMrZ" type="music_playable_play">
+<block id=")t3j_~toJkgZgwyd2VL@" type="music_playable_play">
 <field name="playbackMode">music.PlaybackMode.InBackground</field>
 <value name="toPlay">
 <shadow type="music_melody_playable">
@@ -1720,7 +1720,7 @@
 </block>
 </statement>
 <statement name="DO1">
-<block id="Dh~~C]{/nV2WuNCl.{0u" type="variables_set">
+<block id="05NBKeJgu%:nsBD4;@dH" type="variables_set">
 <field name="VAR">lightLevel</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -1755,10 +1755,10 @@
 </block>
 </value>
 <next>
-<block id="H/W}67*yZ_ul87VvahOj" type="typescript_statement">
+<block id="d|-YAaDG:{auor~KoSnw" type="typescript_statement">
 <mutation numlines="1" line0="screen.setBrightness&#40;lightLevel &#42; 10&#41;" />
 <next>
-<block id="U~Ju:pg_=CwaAMvpfyn%" type="typescript_statement">
+<block id="WXi}zkN;P+e.c88=%2@A" type="typescript_statement">
 <mutation numlines="1" line0="settings.writeNumber&#40;&#34;&#35;brightness&#34;&#44; lightLevel &#42; 10&#41;" />
 </block>
 </next>
@@ -1768,7 +1768,7 @@
 </block>
 </statement>
 <statement name="ELSE">
-<block id="{rrRExAgJ_S.$v3v2XSA" type="variables_set">
+<block id="XE7Z2@`)3:=q3t[KOWH1" type="variables_set">
 <field name="VAR">vibrationOn</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -1782,7 +1782,7 @@
 </block>
 </value>
 <next>
-<block id="k}k(QU7kK@35jidgbALJ" type="controls_if">
+<block id="0-.00PTVhwv;MoJ=`T?^" type="controls_if">
 <mutation elseif="0" else="1" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -1791,14 +1791,14 @@
 </block>
 </value>
 <statement name="DO0">
-<block id=".tAuUd+,FaAF8qUdP+fq" type="typescript_statement">
+<block id=",OLYwn=NXrWgN@5K~r;)" type="typescript_statement">
 <mutation numlines="1" line0="settings.writeNumber&#40;&#34;vibrate&#34;&#44; 1&#41;" />
 <next>
-<block id="51SC++;=6D98gz3(i7))" type="function_call">
+<block id=",d3pk*`.kNe-M{EQmXr`" type="function_call">
 <mutation name="buzz" >
-<arg name="ms" type="number" id="pzggpuflurpttzxtigux" />
+<arg name="ms" type="number" id="3kd6zmze96omfr5e5tmf" />
 </mutation>
-<value name="pzggpuflurpttzxtigux">
+<value name="3kd6zmze96omfr5e5tmf">
 <shadow type="math_number">
 <field name="NUM">150</field>
 </shadow>
@@ -1808,7 +1808,7 @@
 </block>
 </statement>
 <statement name="ELSE">
-<block id="7zwjh4@tuQ(tQn8j:^[X" type="typescript_statement">
+<block id=")yrc-4m5F.e1}:(qm,Bl" type="typescript_statement">
 <mutation numlines="1" line0="settings.writeNumber&#40;&#34;vibrate&#34;&#44; 0&#41;" />
 </block>
 </statement>
@@ -1817,7 +1817,7 @@
 </block>
 </statement>
 <next>
-<block id="-T?bOox^Yfis`eThM}Vo" type="function_call">
+<block id="d)s(s[Z-i2kpdW_GHz4I" type="function_call">
 <mutation name="waitForRelease" />
 </block>
 </next>
@@ -1826,7 +1826,7 @@
 </block>
 </statement>
 <statement name="DO3">
-<block id="Wp1$6(TU9ZHcb#aiXkBF" type="variables_set">
+<block id="%saghm:NiwBPu4!V6WX)" type="variables_set">
 <field name="VAR">done</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -1835,14 +1835,14 @@
 </block>
 </value>
 <next>
-<block id="9eQ6JlhDJHfzb0S*q0en" type="sprites_destroy_all_sprites_of_kind">
+<block id="{o--_m}z=$omMo6Re3Gb" type="sprites_destroy_all_sprites_of_kind">
 <value name="kind">
 <shadow type="spritekind">
 <field name="MEMBER">MenuItem</field>
 </shadow>
 </value>
 <next>
-<block id="kRjanKcv8v#OJJPWw5H~" type="controls_if">
+<block id="W3^^.NmJ;SEd4`l$_-[8" type="controls_if">
 <mutation elseif="0" else="0" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -1850,12 +1850,12 @@
 <field name="OP">EQ</field>
 <value name="A">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
-<block id="RLZH.I{fEYNHXyOo*_pf" type="function_call_output">
+<block id="DXg!p+M6!g7SUMdR?UB)" type="function_call_output">
 <mutation name="chooseOption" >
-<arg name="options" type="Array" id="5669yxyjneeiliq8zgkz" />
-<arg name="top" type="number" id="e82lc2bkjv8pkyr4n5rsi" />
+<arg name="options" type="Array" id="zt1kawqebc27r6ttom48j" />
+<arg name="top" type="number" id="864dte8qmhm31tvlzz5c" />
 </mutation>
-<value name="5669yxyjneeiliq8zgkz">
+<value name="zt1kawqebc27r6ttom48j">
 <block type="lists_create_with">
 <mutation items="2" />
 <value name="ADD0">
@@ -1870,7 +1870,7 @@
 </value>
 </block>
 </value>
-<value name="e82lc2bkjv8pkyr4n5rsi">
+<value name="864dte8qmhm31tvlzz5c">
 <block type="argument_reporter_number">
 <field name="VALUE">top</field>
 </block>
@@ -1885,10 +1885,10 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="cmBs=n8O|xvR:v:PE}+Z" type="function_call">
+<block id="@u[fR[,nrtg8PsJlf7-d" type="function_call">
 <mutation name="resetProgress" />
 <next>
-<block id="KI~Bj0V_dm7`)+fG~XZF" type="music_playable_play">
+<block id="#`7z;U}[zjM}K_p:)VU=" type="music_playable_play">
 <field name="playbackMode">music.PlaybackMode.InBackground</field>
 <value name="toPlay">
 <shadow type="music_melody_playable">
@@ -1906,7 +1906,7 @@
 </block>
 </statement>
 <statement name="DO4">
-<block id="YhpLZ1cg2uoJPXQU7E=m" type="variables_set">
+<block id="dYyxB4Cqi}kUtC;KVAf:" type="variables_set">
 <field name="VAR">done</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -1915,14 +1915,14 @@
 </block>
 </value>
 <next>
-<block id="G?Lg/0b3)-gMP:-wKiK6" type="function_call">
+<block id="#%D9hb-y=x6/A.o6T#KN" type="function_call">
 <mutation name="waitForRelease" />
 </block>
 </next>
 </block>
 </statement>
 <next>
-<block id="Qn}0W{QLakK~8J6ZDay." type="device_pause">
+<block id="CE:TWGKbNP+Y~UKD|OM~" type="device_pause">
 <value name="pause">
 <shadow type="timePicker">
 <field name="ms">20</field>
@@ -1937,7 +1937,7 @@
 </block>
 </statement>
 <next>
-<block id="Ssg#sdz9Rx_-J=qbC]L(" type="sprites_destroy_all_sprites_of_kind">
+<block id="4QL-S6k.3H|}27Ys7I98" type="sprites_destroy_all_sprites_of_kind">
 <value name="kind">
 <shadow type="spritekind">
 <field name="MEMBER">MenuItem</field>
@@ -1959,11 +1959,11 @@
 </statement>
 <comment pinned="false">SOUND&#44; BRIGHTNESS&#44; VIBRATION and RESET PROGRESS. UP&#47;DOWN picks&#10;a line&#44; LEFT&#47;RIGHT changes it&#44; A or B goes back.&#10;&#35;volume and &#35;brightness are MakeCode&#39;s own names&#58; it loads them again at start-up.</comment>
 </block>
-<block id="9mbkRNuilWEuf%rRdPGp" type="function_definition">
+<block id="d(0L{NM%H*8ntGuWXK/J" type="function_definition">
 <mutation name="mainMenu" >
 </mutation>
 <statement name="STACK">
-<block id="KFe925#*~-OZ9?=EjUF0" type="variables_set">
+<block id="8=eF]eHexX0QMsM[*7`p" type="variables_set">
 <field name="VAR">playing</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -1972,24 +1972,24 @@
 </block>
 </value>
 <next>
-<block id="Y6hNoG0dSJ[y9N9P7!)1" type="function_call">
+<block id="Wm!jj1*~9(EuyGVx^mVb" type="function_call">
 <mutation name="showRig" >
-<arg name="on" type="boolean" id="gla0izreaqe5ha4jxbe" />
+<arg name="on" type="boolean" id="54l8cbbiexj8adj6iv4z" />
 </mutation>
-<value name="gla0izreaqe5ha4jxbe">
+<value name="54l8cbbiexj8adj6iv4z">
 <shadow type="logic_boolean">
 <field name="BOOL">FALSE</field>
 </shadow>
 </value>
 <next>
-<block id="#5h]Lr%(aPfo1g5a8e:Z" type="set_current_tilemap">
+<block id="BCqW1wed2c6F7rAl`1-z" type="set_current_tilemap">
 <value name="tilemap">
 <shadow type="tiles_tilemap_editor">
 <field name="tilemap">tilemap&#96;menu&#96;</field>
 </shadow>
 </value>
 <next>
-<block id="qnaPzLxHsH2ONG%nKg~i" type="camerapos">
+<block id="O1nTk)cg#}9]Qv_`?@%+" type="camerapos">
 <value name="x">
 <shadow type="math_number">
 <field name="NUM">80</field>
@@ -2001,17 +2001,17 @@
 </shadow>
 </value>
 <next>
-<block id="=-V$m9REl,0`NHdl1:8#" type="function_call">
+<block id="t$*=r=}aCm*R75a]L?|5" type="function_call">
 <mutation name="showTitle" >
-<arg name="on" type="boolean" id="dqjwbr03n5q1l5qmgcho9" />
+<arg name="on" type="boolean" id="q652d1t7qlfu413bwcpv6" />
 </mutation>
-<value name="dqjwbr03n5q1l5qmgcho9">
+<value name="q652d1t7qlfu413bwcpv6">
 <shadow type="logic_boolean">
 <field name="BOOL">TRUE</field>
 </shadow>
 </value>
 <next>
-<block id="c?dF7ZDRWcj:H2C`(j@E" type="variables_set">
+<block id="J*k/6POFCiR?KGKPZ^L@" type="variables_set">
 <field name="VAR">picking</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -2020,7 +2020,7 @@
 </block>
 </value>
 <next>
-<block id="F8ngr]N0t~8mseyaq4!%" type="device_while">
+<block id="hbT%/NAZzZ8OjC?)9785" type="device_while">
 <value name="COND">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
 <block type="variables_get">
@@ -2028,16 +2028,16 @@
 </block>
 </value>
 <statement name="DO">
-<block id="o2%og_8vjyr,BV?F`GrV" type="variables_set">
+<block id="-1NC]i6md2L6bnYqHv%6" type="variables_set">
 <field name="VAR">choice2</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
-<block id="D-%)v)ok8_vlMD}qie/#" type="function_call_output">
+<block id="wNPJBEq{{usE3~6j,bRp" type="function_call_output">
 <mutation name="chooseOption" >
-<arg name="options" type="Array" id="5669yxyjneeiliq8zgkz" />
-<arg name="top" type="number" id="e82lc2bkjv8pkyr4n5rsi" />
+<arg name="options" type="Array" id="zt1kawqebc27r6ttom48j" />
+<arg name="top" type="number" id="864dte8qmhm31tvlzz5c" />
 </mutation>
-<value name="5669yxyjneeiliq8zgkz">
+<value name="zt1kawqebc27r6ttom48j">
 <block type="lists_create_with">
 <mutation items="2" />
 <value name="ADD0">
@@ -2052,7 +2052,7 @@
 </value>
 </block>
 </value>
-<value name="e82lc2bkjv8pkyr4n5rsi">
+<value name="864dte8qmhm31tvlzz5c">
 <shadow type="math_number">
 <field name="NUM">66</field>
 </shadow>
@@ -2060,7 +2060,7 @@
 </block>
 </value>
 <next>
-<block id="gQL=,VnjRMMh%{xa)Ahn" type="controls_if">
+<block id="=h`Aha[`YoN_U9fJkmIs" type="controls_if">
 <mutation elseif="1" else="0" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -2097,11 +2097,11 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="5vSnV`P1jN;W!hpnPq$c" type="function_call">
+<block id="$zN${xb8#4P,b%Q+i[Oq" type="function_call">
 <mutation name="settingsMenu" >
-<arg name="top" type="number" id="kq4gktwmgki843sd2xtddt" />
+<arg name="top" type="number" id="awf3kh6yz4aivwp7553z" />
 </mutation>
-<value name="kq4gktwmgki843sd2xtddt">
+<value name="awf3kh6yz4aivwp7553z">
 <shadow type="math_number">
 <field name="NUM">56</field>
 </shadow>
@@ -2109,7 +2109,7 @@
 </block>
 </statement>
 <statement name="DO1">
-<block id="3QuD.u89jvm[L9PzV)QL" type="variables_set">
+<block id="j7-:+!$bpr0VBlkl4Cp%" type="variables_set">
 <field name="VAR">picking</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -2118,17 +2118,17 @@
 </block>
 </value>
 <next>
-<block id="oYiQ8#7h.j`V=@`^:8ev" type="function_call">
+<block id="XLyW~Lx-RT)Xs%]Of+ev" type="function_call">
 <mutation name="showTitle" >
-<arg name="on" type="boolean" id="dqjwbr03n5q1l5qmgcho9" />
+<arg name="on" type="boolean" id="q652d1t7qlfu413bwcpv6" />
 </mutation>
-<value name="dqjwbr03n5q1l5qmgcho9">
+<value name="q652d1t7qlfu413bwcpv6">
 <shadow type="logic_boolean">
 <field name="BOOL">FALSE</field>
 </shadow>
 </value>
 <next>
-<block id="m2pt=I9Yb#+H8Bw5q5$Y" type="function_call">
+<block id="Lr9m}wCV2aheVfYE!esF" type="function_call">
 <mutation name="startSite" />
 </block>
 </next>
@@ -2155,12 +2155,12 @@
 </block>
 </statement>
 </block>
-<block id="sO_5Oft:anU~oW)a4ZYA" type="function_definition">
+<block id="8})2m7lc;NQiGu(C0]9a" type="function_definition">
 <mutation name="showTitle" >
-<arg name="on" type="boolean" id="dqjwbr03n5q1l5qmgcho9" />
+<arg name="on" type="boolean" id="q652d1t7qlfu413bwcpv6" />
 </mutation>
 <statement name="STACK">
-<block id="@oT[=i#f$)Q)NH}=NZ5r" type="spritesetsetflag">
+<block id="o.jFrvWCqGl2f~O=f)?M" type="spritesetsetflag">
 <field name="flag">SpriteFlag.Invisible</field>
 <value name="sprite">
 <block type="variables_get">
@@ -2179,7 +2179,7 @@
 </block>
 </value>
 <next>
-<block id="v%nyzmeyd9]3kq+3Y21[" type="spritesetsetflag">
+<block id="b;B{.0vx5r/yeJyXsKau" type="spritesetsetflag">
 <field name="flag">SpriteFlag.Invisible</field>
 <value name="sprite">
 <block type="variables_get">
@@ -2202,12 +2202,12 @@
 </block>
 </statement>
 </block>
-<block id="x#wG9dejJ~45Is|EN,BX" type="function_definition">
+<block id=",y{Tdk=t+at-qU=nhE{i" type="function_definition">
 <mutation name="showRig" >
-<arg name="on" type="boolean" id="gla0izreaqe5ha4jxbe" />
+<arg name="on" type="boolean" id="54l8cbbiexj8adj6iv4z" />
 </mutation>
 <statement name="STACK">
-<block id="!uKa_1Qb1@9VQdWMdqe_" type="Sprite_blockCombine_set">
+<block id="hguQ`_N4j?`:%YZ|5bc#" type="Sprite_blockCombine_set">
 <field name="property">Sprite.ay&#64;set</field>
 <value name="mySprite">
 <block type="variables_get">
@@ -2220,7 +2220,7 @@
 </shadow>
 </value>
 <next>
-<block id="3pcy~1bU6Y^-|l$N0c4u" type="spritesetvel">
+<block id="d.qnkf~B-ynXg?A2091H" type="spritesetvel">
 <value name="sprite">
 <block type="variables_get">
 <field name="VAR">rig</field>
@@ -2237,7 +2237,7 @@
 </shadow>
 </value>
 <next>
-<block id="_qniRCbf{Ci]s|#8vV5d" type="spritesetsetflag">
+<block id="BlM2u`eJWRU~|iIf:]$s" type="spritesetsetflag">
 <field name="flag">SpriteFlag.Invisible</field>
 <value name="sprite">
 <block type="variables_get">
@@ -2256,7 +2256,7 @@
 </block>
 </value>
 <next>
-<block id=";pam)|kFIFMiY#l}it@." type="spritesetsetflag">
+<block id="h@$}DG0)mo6Ld11(3~0Y" type="spritesetsetflag">
 <field name="flag">SpriteFlag.Invisible</field>
 <value name="sprite">
 <block type="variables_get">
@@ -2275,7 +2275,7 @@
 </block>
 </value>
 <next>
-<block id=",)4mdz3[tFR:o4_^?b-:" type="spritesetsetflag">
+<block id="D~@3L^Cu5*!Q%Rn.hYdX" type="spritesetsetflag">
 <field name="flag">SpriteFlag.Invisible</field>
 <value name="sprite">
 <block type="variables_get">
@@ -2304,11 +2304,11 @@
 </block>
 </statement>
 </block>
-<block id="![SP6$chgy]{4VTmKhni" type="keyonevent">
+<block id="#,6e9#0R[qncG9}/ije{" type="keyonevent">
 <field name="button">controller.menu</field>
 <field name="event">ControllerButtonEvent.Pressed</field>
 <statement name="HANDLER">
-<block id="r,b5d%[ptLAYt!{U3O*5" type="controls_if">
+<block id="Kj/AQ6$ZGD}X5fEsB$,^" type="controls_if">
 <mutation elseif="0" else="0" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -2317,31 +2317,37 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="?+g-p5Qf}QJ/Pi5sodCe" type="function_call">
-<mutation name="pauseMenu" />
+<block id=",t3^^rJz{20!!-s){3vZ" type="variables_set">
+<field name="VAR">pausePending</field>
+<value name="VALUE">
+<shadow type="math_number"><field name="NUM">0</field></shadow>
+<block type="logic_boolean">
+<field name="BOOL">TRUE</field>
+</block>
+</value>
 </block>
 </statement>
 </block>
 </statement>
 <comment pinned="false">MENU pauses &#40;this replaces MakeCode&#39;s built-in menu&#41;</comment>
 </block>
-<block id="RWW{MRJcqRML:dINQ3o[" type="function_definition">
+<block id="={^`637@-#%HJaF=~1%X" type="function_definition">
 <mutation name="pauseMenu" >
 </mutation>
 <statement name="STACK">
-<block id="cUV7{vL@vk~pj8EU3Zuk" type="function_call">
+<block id="T25SFHS3}?4tvg6]_;vq" type="function_call">
 <mutation name="freezePlay" />
 <next>
-<block id="R6GA0`?k)(%]n#S.fv_L" type="variables_set">
+<block id="h;|N1U!?Od:X2j^2~B%@" type="variables_set">
 <field name="VAR">choice22</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
-<block id="4dzhdJn@pMvFh^Uf9N[9" type="function_call_output">
+<block id="EE$5-v,:%/nU`3gBt(W-" type="function_call_output">
 <mutation name="chooseOption" >
-<arg name="options" type="Array" id="5669yxyjneeiliq8zgkz" />
-<arg name="top" type="number" id="e82lc2bkjv8pkyr4n5rsi" />
+<arg name="options" type="Array" id="zt1kawqebc27r6ttom48j" />
+<arg name="top" type="number" id="864dte8qmhm31tvlzz5c" />
 </mutation>
-<value name="5669yxyjneeiliq8zgkz">
+<value name="zt1kawqebc27r6ttom48j">
 <block type="lists_create_with">
 <mutation items="4" />
 <value name="ADD0">
@@ -2366,7 +2372,7 @@
 </value>
 </block>
 </value>
-<value name="e82lc2bkjv8pkyr4n5rsi">
+<value name="864dte8qmhm31tvlzz5c">
 <shadow type="math_number">
 <field name="NUM">46</field>
 </shadow>
@@ -2374,7 +2380,7 @@
 </block>
 </value>
 <next>
-<block id="Xa;s-mrUx{[h)4O7iH/_" type="device_while">
+<block id="L:mRu*g)7jEz-p|Dv-B*" type="device_while">
 <value name="COND">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
 <block type="logic_compare">
@@ -2393,26 +2399,26 @@
 </block>
 </value>
 <statement name="DO">
-<block id="+/ki5G|%0/j(IuRC4a,z" type="function_call">
+<block id="#Z6YUG~zZeR.0U0[$(OH" type="function_call">
 <mutation name="settingsMenu" >
-<arg name="top" type="number" id="kq4gktwmgki843sd2xtddt" />
+<arg name="top" type="number" id="awf3kh6yz4aivwp7553z" />
 </mutation>
-<value name="kq4gktwmgki843sd2xtddt">
+<value name="awf3kh6yz4aivwp7553z">
 <shadow type="math_number">
 <field name="NUM">46</field>
 </shadow>
 </value>
 <next>
-<block id="STmZ:`V?O9@GS~ph:dm!" type="variables_set">
+<block id="#V%(k?=kf7-1zw@^KSAm" type="variables_set">
 <field name="VAR">choice22</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
-<block id="?4ZyX3M/Mc9@%.W]sj3R" type="function_call_output">
+<block id="r/`GrQaNj_O`d.(6Vyvm" type="function_call_output">
 <mutation name="chooseOption" >
-<arg name="options" type="Array" id="5669yxyjneeiliq8zgkz" />
-<arg name="top" type="number" id="e82lc2bkjv8pkyr4n5rsi" />
+<arg name="options" type="Array" id="zt1kawqebc27r6ttom48j" />
+<arg name="top" type="number" id="864dte8qmhm31tvlzz5c" />
 </mutation>
-<value name="5669yxyjneeiliq8zgkz">
+<value name="zt1kawqebc27r6ttom48j">
 <block type="lists_create_with">
 <mutation items="4" />
 <value name="ADD0">
@@ -2437,7 +2443,7 @@
 </value>
 </block>
 </value>
-<value name="e82lc2bkjv8pkyr4n5rsi">
+<value name="864dte8qmhm31tvlzz5c">
 <shadow type="math_number">
 <field name="NUM">46</field>
 </shadow>
@@ -2449,7 +2455,7 @@
 </block>
 </statement>
 <next>
-<block id="QSQj.=.qVCrY?y0S|hPJ" type="controls_if">
+<block id="]Qu?glXhBqyDO933}}J2" type="controls_if">
 <mutation elseif="1" else="1" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -2486,17 +2492,17 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="8(U?6~!I!M]5GUSp$t_i" type="function_call">
+<block id="lQn-}-#//O~!kJCn.^~z" type="function_call">
 <mutation name="startSite" />
 </block>
 </statement>
 <statement name="DO1">
-<block id="bsNa~A}b)BFPv]2Qm?iy" type="function_call">
+<block id="_mkS-y!rCo%@@{[D%|l:" type="function_call">
 <mutation name="mainMenu" />
 </block>
 </statement>
 <statement name="ELSE">
-<block id="yE1}=(;,ps1j=/9DNFrx" type="function_call">
+<block id="Phd%qjl-`5g3O!,I1?8#" type="function_call">
 <mutation name="resumePlay" />
 </block>
 </statement>
@@ -2509,11 +2515,11 @@
 </block>
 </statement>
 </block>
-<block id="$oeCi~J$b57]6ujltpfA" type="function_definition">
+<block id="[NtgMm|l5-:Nz~nCOzW." type="function_definition">
 <mutation name="freezePlay" >
 </mutation>
 <statement name="STACK">
-<block id="|8:i$mLAm[sh(sfoo5Y#" type="variables_set">
+<block id="sN*XP[R@lts.O!9ROxuw" type="variables_set">
 <field name="VAR">playing</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -2522,7 +2528,7 @@
 </block>
 </value>
 <next>
-<block id=";MB78)/w%@#n542%:/d#" type="variables_set">
+<block id="jK8U*$6YAZ|qCW[S2?Ry" type="variables_set">
 <field name="VAR">digDirection</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -2530,7 +2536,7 @@
 </shadow>
 </value>
 <next>
-<block id="xSmSkk6l8a^nM(V(Wv9w" type="spritesaytext">
+<block id="$Y1SvX1|M%vgY*c3i{kq" type="spritesaytext">
 <value name="this">
 <shadow type="variables_get">
 <field name="VAR">talker</field>
@@ -2542,7 +2548,7 @@
 </shadow>
 </value>
 <next>
-<block id="O#}z_=liDYtR`}UDJdvD" type="Sprite_blockCombine_set">
+<block id="3H:mThTE5[z+N{gK`{k0" type="Sprite_blockCombine_set">
 <field name="property">Sprite.ay&#64;set</field>
 <value name="mySprite">
 <block type="variables_get">
@@ -2555,7 +2561,7 @@
 </shadow>
 </value>
 <next>
-<block id="qSV#bZDflt0@h}d}LAKu" type="spritesetvel">
+<block id="7YDDW{Ctgc/;ef{5=/4f" type="spritesetvel">
 <value name="sprite">
 <block type="variables_get">
 <field name="VAR">rig</field>
@@ -2582,14 +2588,14 @@
 </block>
 </statement>
 </block>
-<block id="M.#e$qYO:0fX:)Hp.+.," type="function_definition">
+<block id="*XmnYJh(D+o4-L#qnAbW" type="function_definition">
 <mutation name="resumePlay" >
 </mutation>
 <statement name="STACK">
-<block id="v20^o:D]r=s}Qda#bIyU" type="function_call">
+<block id="[%F)_aFy)RdZ!uLgjQCE" type="function_call">
 <mutation name="waitForRelease" />
 <next>
-<block id="t,MHGW8^?91[T;@(aT?Z" type="Sprite_blockCombine_set">
+<block id="G7OAF@TOM*.2/Yl7Nt5|" type="Sprite_blockCombine_set">
 <field name="property">Sprite.ay&#64;set</field>
 <value name="mySprite">
 <block type="variables_get">
@@ -2602,7 +2608,7 @@
 </block>
 </value>
 <next>
-<block id="TC%;x*O]-F]5n=bD}FAp" type="variables_set">
+<block id="M6?J!Qp|8+!3;9[jjL6F" type="variables_set">
 <field name="VAR">playing</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -2617,24 +2623,24 @@
 </block>
 </statement>
 </block>
-<block id="$eb!ssiWQQ}.tdhYYIh@" type="function_definition">
+<block id="kozU5$emBO2z)@x?7mq0" type="function_definition">
 <mutation name="startSite" >
 </mutation>
 <statement name="STACK">
-<block id="21iIdtySpVLl[(zQN%Ni" type="function_call">
+<block id="(!j]v?S1H^6A8u4^n{H)" type="function_call">
 <mutation name="freezePlay" />
 <next>
-<block id="w`ezOIB5m7DC_Yrkix:o" type="set_current_tilemap">
+<block id="Qv2Vn+r|o;_}Zho!b:u]" type="set_current_tilemap">
 <value name="tilemap">
 <shadow type="tiles_tilemap_editor">
 <field name="tilemap">tilemap&#96;site&#96;</field>
 </shadow>
 </value>
 <next>
-<block id=":).3MqGN:VA:C;H6Z9is" type="function_call">
+<block id="**JJGPjeC2OP[!Y:jUcO" type="function_call">
 <mutation name="paintSoil" />
 <next>
-<block id="v`zr!Dy3/Vl@/|[xgpAc" type="variables_set">
+<block id="f7)EyNY!_@=}G{fOIZn^" type="variables_set">
 <field name="VAR">haul</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -2642,7 +2648,7 @@
 </shadow>
 </value>
 <next>
-<block id="irBxsilTB,=eKXd1iUSy" type="variables_set">
+<block id="yI=qg1.?5/pOD:W.t1@Q" type="variables_set">
 <field name="VAR">haulValue</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -2650,7 +2656,7 @@
 </shadow>
 </value>
 <next>
-<block id="]sMR}RS3hhQ^I-)q7u(," type="variables_set">
+<block id="wC}O!@=Fmg;m+gXc`0wW" type="variables_set">
 <field name="VAR">atBarn</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -2659,37 +2665,37 @@
 </block>
 </value>
 <next>
-<block id="|x7%96D;o8C;gE316GPz" type="function_call">
+<block id="rqmAh{5rPR(Ihw:bc8c8" type="function_call">
 <mutation name="park" >
-<arg name="x" type="number" id="f0pmaiatzykcfnleggwj" />
+<arg name="x" type="number" id="efrl21scqgzduo8x638q" />
 </mutation>
-<value name="f0pmaiatzykcfnleggwj">
+<value name="efrl21scqgzduo8x638q">
 <shadow type="math_number">
 <field name="NUM">104</field>
 </shadow>
 </value>
 <next>
-<block id="L8nz|Lf5da/6AN/Oh`%j" type="function_call">
+<block id="7Sio6|!?yT)_G)_e]5Fp" type="function_call">
 <mutation name="showRig" >
-<arg name="on" type="boolean" id="gla0izreaqe5ha4jxbe" />
+<arg name="on" type="boolean" id="54l8cbbiexj8adj6iv4z" />
 </mutation>
-<value name="gla0izreaqe5ha4jxbe">
+<value name="54l8cbbiexj8adj6iv4z">
 <shadow type="logic_boolean">
 <field name="BOOL">TRUE</field>
 </shadow>
 </value>
 <next>
-<block id="?X+]0|p.*yvr76kf-Od/" type="camerafollow">
+<block id="P3DbTs3]NwoQL,lVan_n" type="camerafollow">
 <value name="sprite">
 <shadow type="variables_get">
 <field name="VAR">rig</field>
 </shadow>
 </value>
 <next>
-<block id="u0L;K7:L`L:%[.Pt`JPI" type="function_call">
+<block id="uay4|miCH%@:E3SFY|-G" type="function_call">
 <mutation name="resumePlay" />
 <next>
-<block id="=+5L_pBnJdiV%cZW6$lB" type="spritesaytext">
+<block id="Be4l23$`p!k7XGAs8jq-" type="spritesaytext">
 <mutation _expanded="2" />
 <value name="this">
 <shadow type="variables_get">
@@ -2735,21 +2741,21 @@
 </statement>
 <comment pinned="false">&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#10;THE DIG SITE&#10;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;</comment>
 </block>
-<block id="#?#Z3.kT(-)G]7i)i=Sx" type="function_definition">
+<block id="Nv?c8aCVE=dK|e4T%v%m" type="function_definition">
 <mutation name="park" >
-<arg name="x" type="number" id="f0pmaiatzykcfnleggwj" />
+<arg name="x" type="number" id="efrl21scqgzduo8x638q" />
 </mutation>
 <statement name="STACK">
-<block id="P}*:%LcV=Rt7th:!c2*y" type="variables_set">
+<block id="z~u~(GFLyk+/-ua:um]k" type="variables_set">
 <field name="VAR">fuel</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
-<block id="%zqr=;E84F.yZa-%cOG{" type="function_call_output">
+<block id="z/$g-AXp$@hy:P]W($.c" type="function_call_output">
 <mutation name="tankSize" />
 </block>
 </value>
 <next>
-<block id="rWlAko-KZ-StC={7s%RA" type="variables_set">
+<block id="K8UY:Mu)[b[LAvvN4eG?" type="variables_set">
 <field name="VAR">digColumn</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -2757,7 +2763,7 @@
 </shadow>
 </value>
 <next>
-<block id="v8MU-%2a!RDdR#zGZHY;" type="spritesetpos">
+<block id="ZLI~IxWn2ra|[,O}Vy[x" type="spritesetpos">
 <value name="sprite">
 <block type="variables_get">
 <field name="VAR">rig</field>
@@ -2805,11 +2811,11 @@
 </statement>
 <comment pinned="false">Fill the tank and park</comment>
 </block>
-<block id="qCn)4]`*1Bw~/A6~`g?@" type="function_definition">
+<block id="lHYar=UX+%@d-gDZQPaq" type="function_definition">
 <mutation name="paintSoil" >
 </mutation>
 <statement name="STACK">
-<block id="yk$vU=SCA2A,#nFSdI[," type="pxt_controls_for">
+<block id="T:5]q-|^7EDsTxoHHuMu" type="pxt_controls_for">
 <value name="VAR">
 <block type="variables_get_reporter">
 <mutation duplicateondrag="true" />
@@ -2822,7 +2828,7 @@
 </shadow>
 </value>
 <statement name="DO">
-<block id="3@0xj$Md(heCn-qM@3T6" type="variables_set">
+<block id="5R/Qwo6uEh4)rZ/,~6sX" type="variables_set">
 <field name="VAR">wobble</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -2866,7 +2872,7 @@
 </block>
 </value>
 <next>
-<block id="BfCU*J!8Ng,)}}#s4+)C" type="typescript_statement">
+<block id="Pze]cLz(71L;59/@qC1C" type="typescript_statement">
 <mutation numlines="6" line0="for &#40;let row &#61; GROUND_ROW &#43; 1&#59; row &#60;&#61; 47&#59; row&#43;&#43;&#41; &#123;" line1="            let soil &#61; pickSoil&#40;row&#44; row &#43; wobble&#41;" line2="            if &#40;soil &#62; 0&#41; &#123;" line3="                tiles.setTileAt&#40;tiles.getTileLocation&#40;column&#44; row&#41;&#44; soilTiles&#91;soil&#93;&#41;" line4="            &#125;" line5="        &#125;" />
 </block>
 </next>
@@ -2876,13 +2882,13 @@
 </statement>
 <comment pinned="false">Paint the layers onto the blank map. The edges between layers wander up&#10;and down a little&#44; like they do in a real soil pit.</comment>
 </block>
-<block id="].`v53(?|HeWxSXD5Xni" type="function_definition">
+<block id="7t`;$f(MHSc]nvkCDOF{" type="function_definition">
 <mutation name="pickSoil" >
-<arg name="row" type="number" id="fe3j7avigl4lcp4s1xg5l" />
-<arg name="layerRow" type="number" id="mfxtn3sr7ihjg1jzlqnx" />
+<arg name="row" type="number" id="0dtd76x53neejedcx60ij" />
+<arg name="layerRow" type="number" id="vfcaamu5s8gwdav59k6s8" />
 </mutation>
 <statement name="STACK">
-<block id="rZ(HFeZ|Xd6#:%@5ZVMU" type="variables_set">
+<block id="@];dlGhYhHhe+%O;CTYT" type="variables_set">
 <field name="VAR">luck</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -2900,7 +2906,7 @@
 </block>
 </value>
 <next>
-<block id="3i:};2ONGA6xu#|B:~tk" type="controls_if">
+<block id="+So-T!0dwkgA3;Ph}Yme" type="controls_if">
 <mutation elseif="3" else="0" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -2974,7 +2980,7 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="x%P!;+B6K=q!]d3GDtis" type="variables_set">
+<block id="S:ZBhZl2ASu2_i0#L[w," type="variables_set">
 <field name="VAR">soil2</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -2982,7 +2988,7 @@
 </shadow>
 </value>
 <next>
-<block id="+9yxyeLop;^h^1iKSPO/" type="controls_if">
+<block id="FU}u:OM-I,dxGL%OXz0f" type="controls_if">
 <mutation elseif="0" else="0" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -3002,7 +3008,7 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="Y#Q]VZq$=SG(.pTT[VCP" type="variables_set">
+<block id="L,zRBE$-7B%+A]P%B;=X" type="variables_set">
 <field name="VAR">soil2</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -3016,7 +3022,7 @@
 </block>
 </statement>
 <statement name="DO1">
-<block id=".t%NYwWtMa{DT+LZ6D7K" type="variables_set">
+<block id="{-b-?}_e]a3.Y7d^FlJJ" type="variables_set">
 <field name="VAR">soil2</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -3024,7 +3030,7 @@
 </shadow>
 </value>
 <next>
-<block id="MIuSRx){x{jx^S@{fO|X" type="controls_if">
+<block id="9~I613DH)%Tara2k$*wv" type="controls_if">
 <mutation elseif="2" else="0" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -3078,7 +3084,7 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="9g!cbnC[sw/hUF.^Kn%e" type="variables_set">
+<block id="X}R-MLF`PxxfqOx?sci," type="variables_set">
 <field name="VAR">soil2</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -3088,7 +3094,7 @@
 </block>
 </statement>
 <statement name="DO1">
-<block id=",h9AX[114vG_/=E$hdT@" type="variables_set">
+<block id=":uk3s(XcZKMd;*Zog2MB" type="variables_set">
 <field name="VAR">soil2</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -3098,7 +3104,7 @@
 </block>
 </statement>
 <statement name="DO2">
-<block id="d2#3FT57vb!!BF%;S*+E" type="variables_set">
+<block id="dYmNi@vgh=Y]))YpEn=[" type="variables_set">
 <field name="VAR">soil2</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -3112,7 +3118,7 @@
 </block>
 </statement>
 <statement name="DO2">
-<block id="4:/Fxu0EE!nVcqHI^-C`" type="variables_set">
+<block id="7G][N%v$d*+v;MMK4b~B" type="variables_set">
 <field name="VAR">soil2</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -3120,7 +3126,7 @@
 </shadow>
 </value>
 <next>
-<block id="jOlJ#Gb?S(l@DxbPkvu9" type="controls_if">
+<block id="/+|)C;|rnqZaZ#VDLr.@" type="controls_if">
 <mutation elseif="2" else="0" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -3209,7 +3215,7 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="XP.f%,xZIZ5[D@`few-_" type="variables_set">
+<block id="I.Wk|rSQfDQC#:K!0a+%" type="variables_set">
 <field name="VAR">soil2</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -3219,7 +3225,7 @@
 </block>
 </statement>
 <statement name="DO1">
-<block id="6!s0O0DdBeRt/gZTsrI7" type="variables_set">
+<block id="tj,Bm)`0{%0EXs`18kT3" type="variables_set">
 <field name="VAR">soil2</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -3229,7 +3235,7 @@
 </block>
 </statement>
 <statement name="DO2">
-<block id="k/Ehul(RLvtg:/tj(V]k" type="variables_set">
+<block id="+4x{y0*,;`1/tD^5:tlP" type="variables_set">
 <field name="VAR">soil2</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -3243,7 +3249,7 @@
 </block>
 </statement>
 <statement name="DO3">
-<block id="wwycpnG%f=BCl3mD)!i~" type="variables_set">
+<block id="S!OrW4gwad*3;BACz3;[" type="variables_set">
 <field name="VAR">soil2</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -3253,7 +3259,7 @@
 </block>
 </statement>
 <next>
-<block id="W|P%EKGxlF17Q7ufB]}4" type="function_return">
+<block id="mu!}g,|].;_GDQDWQ#MJ" type="function_return">
 <value name="RETURN_VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
 <block type="variables_get">
@@ -3268,12 +3274,12 @@
 </statement>
 <comment pinned="false">Which soil goes in this row? Now and then it&#39;s a find instead.</comment>
 </block>
-<block id="ROxd@7eo^?F~]7I5FXLG" type="function_definition">
+<block id="0NN{*=F=D}5A-EkL:EEd" type="function_definition">
 <mutation name="soilAt" >
-<arg name="spot" type="tiles.Location" id="2ezvq9xq6iu6sue91r73o" />
+<arg name="spot" type="tiles.Location" id="zkeku2eq0c73dhfqwbhr7" />
 </mutation>
 <statement name="STACK">
-<block id=":S_{IIAAI!#?~2jJF~lF" type="pxt_controls_for">
+<block id="_nRPHvT(9G(jf.EByDRl" type="pxt_controls_for">
 <value name="VAR">
 <block type="variables_get_reporter">
 <mutation duplicateondrag="true" />
@@ -3302,7 +3308,7 @@
 </block>
 </value>
 <statement name="DO">
-<block id="Pc)t7_nPoo9W*mfht7VB" type="controls_if">
+<block id="$sbhDCdJXw{4PDX:%^Wg" type="controls_if">
 <mutation elseif="0" else="0" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -3333,7 +3339,7 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="RQCDtQacggCqWSU*2.J8" type="variables_set">
+<block id="g|YXo?E`u1R7_/IoYswy" type="variables_set">
 <field name="VAR">found</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -3346,7 +3352,7 @@
 </block>
 </statement>
 <next>
-<block id="g{7OD=!O?EICgNnO5t;." type="function_return">
+<block id="KieW$zz1-pu)vcOIy-@7" type="function_return">
 <value name="RETURN_VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
 <block type="variables_get">
@@ -3359,11 +3365,11 @@
 </statement>
 <comment pinned="false">The number of the soil at a spot &#40;see the lists at the top&#41;</comment>
 </block>
-<block id="oE:,]+7f?SSLU,J%_M_N" type="function_definition">
+<block id="Ph^pf9TQF4;CGt2v[MpV" type="function_definition">
 <mutation name="tankSize" >
 </mutation>
 <statement name="STACK">
-<block id="yB+{e8R/6yBW`6Y)@?!!" type="function_return">
+<block id="rwu2*Od^ybwLw]g;57pE" type="function_return">
 <value name="RETURN_VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
 <block type="math_arithmetic">
@@ -3397,11 +3403,11 @@
 </block>
 </statement>
 </block>
-<block id="NRDybfO%@u-=;yzxbNoi" type="function_definition">
+<block id="(kr-kz$d|.-Y@Q=W9Nx." type="function_definition">
 <mutation name="hopperSize" >
 </mutation>
 <statement name="STACK">
-<block id="6^{C~(1_NyYgw7:o3HEf" type="function_return">
+<block id="SI$zvp@`NQI[MaEg[?wn" type="function_return">
 <value name="RETURN_VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
 <block type="math_arithmetic">
@@ -3435,14 +3441,14 @@
 </block>
 </statement>
 </block>
-<block id="XJ8U7p-Odx*sjM2iS~5f" type="gameinterval">
+<block id="aqW6nX-`Un-l[eRxSIRA" type="gameinterval">
 <value name="period">
 <shadow type="timePicker">
 <field name="ms">50</field>
 </shadow>
 </value>
 <statement name="HANDLER">
-<block id="34Qv4Eof-Ofy6f;l.E~w" type="controls_if">
+<block id="XCatQz2]n}h_ch7E^Xr2" type="controls_if">
 <mutation elseif="0" else="0" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -3451,7 +3457,7 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="||e-%n}1cuY`*/Cf^pn3" type="function_call">
+<block id="z6tUNtXIbd~B|s}icNe@" type="function_call">
 <mutation name="updateRig" />
 </block>
 </statement>
@@ -3459,11 +3465,11 @@
 </statement>
 <comment pinned="false">&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#10;DRIVING AND DIGGING&#10;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;</comment>
 </block>
-<block id="VC,)1[PX0JD[ADLhgaZk" type="function_definition">
+<block id="#Q3))UiAdALORbvUpp4I" type="function_definition">
 <mutation name="updateRig" >
 </mutation>
 <statement name="STACK">
-<block id="/^Q8/]yvO+`SZYzB/TkY" type="variables_set">
+<block id="kGuR0HhXpD*o!=Jk@x|V" type="variables_set">
 <field name="VAR">column2</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -3494,7 +3500,7 @@
 </block>
 </value>
 <next>
-<block id=";xKT$rVU}hqQz?-o].CR" type="variables_set">
+<block id="JA[-6F0cJ.sl`NlB=,l@" type="variables_set">
 <field name="VAR">row2</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -3525,7 +3531,7 @@
 </block>
 </value>
 <next>
-<block id="FXKhC~B4,lJd(I1u.U1;" type="variables_set">
+<block id="F+a9=q`IovTW:9$SQEvo" type="variables_set">
 <field name="VAR">grounded</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -3573,7 +3579,7 @@
 </block>
 </value>
 <next>
-<block id="OnL.@JSr)/?L8_wg!B8d" type="variables_set">
+<block id="^U?*MxfzV6zU9CyoOTVp" type="variables_set">
 <field name="VAR">digDirection</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -3581,7 +3587,7 @@
 </shadow>
 </value>
 <next>
-<block id="e[^j*j^s-Pt;05f,B%_%" type="Sprite_blockCombine_set">
+<block id="0^K/dtTN7b8wKF,Bs9vd" type="Sprite_blockCombine_set">
 <field name="property">Sprite.vx&#64;set</field>
 <value name="mySprite">
 <block type="variables_get">
@@ -3594,7 +3600,7 @@
 </shadow>
 </value>
 <next>
-<block id="3OC#e,KJI{Am~.Bm7Er?" type="controls_if">
+<block id="ZAv@hdH,5|:xYKJl70P{" type="controls_if">
 <mutation elseif="1" else="0" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -3609,7 +3615,7 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="~Xb:WK`.|zU(h+~vC9vG" type="variables_set">
+<block id="bul[V]:5vhu.2w]c9X.?" type="variables_set">
 <field name="VAR">facingRight</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -3618,7 +3624,7 @@
 </block>
 </value>
 <next>
-<block id="erY1nmG.Vrvjlw;|u0W4" type="Sprite_blockCombine_set">
+<block id="Wzf!nx8~YQW;|qY_vRB_" type="Sprite_blockCombine_set">
 <field name="property">Sprite.vx&#64;set</field>
 <value name="mySprite">
 <block type="variables_get">
@@ -3642,7 +3648,7 @@
 </block>
 </value>
 <next>
-<block id="+|]$p@r0q6?Fj$(vNFVW" type="variables_set">
+<block id="t5yAiYy//J!Mlo*kcler" type="variables_set">
 <field name="VAR">burn</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -3650,7 +3656,7 @@
 </shadow>
 </value>
 <next>
-<block id="LA/6D7FeoMmU)6D07@/B" type="controls_if">
+<block id="+l=f*WUP4nRK*1^=12[8" type="controls_if">
 <mutation elseif="0" else="0" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -3710,7 +3716,7 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="[ah#zmj%S.ZD[2Fn#PL%" type="variables_set">
+<block id="la;eD4$t4p7O:lMMh^N9" type="variables_set">
 <field name="VAR">digDirection</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -3728,7 +3734,7 @@
 </block>
 </statement>
 <statement name="DO1">
-<block id="iJ?Bbc~Pbr:7]1%S#=Sk" type="variables_set">
+<block id="3g7UO)MjHDH+BYzIVs/7" type="variables_set">
 <field name="VAR">facingRight</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -3737,7 +3743,7 @@
 </block>
 </value>
 <next>
-<block id="Gz3{3W]c/dSo:ofK2r1#" type="Sprite_blockCombine_set">
+<block id="CJP[.31zZ_|`PLp2Y:UW" type="Sprite_blockCombine_set">
 <field name="property">Sprite.vx&#64;set</field>
 <value name="mySprite">
 <block type="variables_get">
@@ -3750,7 +3756,7 @@
 </block>
 </value>
 <next>
-<block id="l`GRvw!nwUS{?G.zVy/5" type="variables_set">
+<block id="IqJ(G-eC*}?Sb+dDr|;a" type="variables_set">
 <field name="VAR">burn</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -3758,7 +3764,7 @@
 </shadow>
 </value>
 <next>
-<block id="S[(-RQLNx5O=GKK(y}R%" type="controls_if">
+<block id="lM`W:#B96,,P}w!upX`Z" type="controls_if">
 <mutation elseif="0" else="0" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -3818,7 +3824,7 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="-vUOW.Zkg;~8,=v+=L,H" type="variables_set">
+<block id=".bZIv*Z=xoI;;f%(1W`P" type="variables_set">
 <field name="VAR">digDirection</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -3836,7 +3842,7 @@
 </block>
 </statement>
 <next>
-<block id="CwoRk6g^?fMphIR/jvuS" type="controls_if">
+<block id="KJ1=(`AK(TT1hiq,?/*d" type="controls_if">
 <mutation elseif="1" else="0" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -3863,7 +3869,7 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="Ne?9rcWbJGBqoirJ2n?6" type="controls_if">
+<block id="-3-+5H=,t%#iHG_-whEr" type="controls_if">
 <mutation elseif="0" else="1" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -3888,7 +3894,7 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="Z1df%7%nYQ$(Dvp$ycO:" type="Sprite_blockCombine_set">
+<block id="x@{/*2p/J?J8lw;aW%V-" type="Sprite_blockCombine_set">
 <field name="property">Sprite.vy&#64;set</field>
 <value name="mySprite">
 <block type="variables_get">
@@ -3914,7 +3920,7 @@
 </block>
 </statement>
 <statement name="ELSE">
-<block id="?Mw`OL3.;QK4WC?cQ0*~" type="Sprite_blockCombine_set">
+<block id="E.8Z8p76x8Z*aB/8N?[J" type="Sprite_blockCombine_set">
 <field name="property">Sprite.vy&#64;set</field>
 <value name="mySprite">
 <block type="variables_get">
@@ -3930,7 +3936,7 @@
 </block>
 </statement>
 <next>
-<block id="qw$Q0fWz,1.x!O]%F.Ej" type="variables_set">
+<block id="UTMEt^[)$^GB]5fqd{9p" type="variables_set">
 <field name="VAR">burn</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -3938,7 +3944,7 @@
 </shadow>
 </value>
 <next>
-<block id="i|F0}tgCf%4,YoWP~`Ps" type="variables_set">
+<block id="^4(A.yqGKHgQ4hX8:M{9" type="variables_set">
 <field name="VAR">digDirection</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -3946,7 +3952,7 @@
 </shadow>
 </value>
 <next>
-<block id="OvbTKZ5HFd8@{-776Hci" type="controls_if">
+<block id="T|.*Bq?wQFdg(!Ld[Ss@" type="controls_if">
 <mutation elseif="0" else="0" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -4018,7 +4024,7 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="yi|#H/X}-^D?`/DaB_hO" type="variables_set">
+<block id="{Gg}Q#xQo*jl8OEcm6+)" type="variables_set">
 <field name="VAR">digDirection</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -4036,7 +4042,7 @@
 </block>
 </statement>
 <statement name="DO1">
-<block id=".vso0MO`A{*#/p1XJcot" type="variables_set">
+<block id="iQ:n}FrD*a+~-3f2;9/a" type="variables_set">
 <field name="VAR">digDirection</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -4046,7 +4052,7 @@
 </block>
 </statement>
 <next>
-<block id="=SJ1?cbMYS4UbUJPVMbi" type="Sprite_blockCombine_set">
+<block id="qsRBpNbkgj=Sp{(Q5Je?" type="Sprite_blockCombine_set">
 <field name="property">Sprite.vy&#64;set</field>
 <value name="mySprite">
 <block type="variables_get">
@@ -4073,7 +4079,7 @@
 </block>
 </value>
 <next>
-<block id="l^mgqF!xg9eoaS7$~66U" type="controls_if">
+<block id=".F8}5Y5=3]@jtWw-[-#q" type="controls_if">
 <mutation elseif="0" else="0" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -4116,7 +4122,7 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="LCP^P;505AKUsh[lF~hu" type="Sprite_blockCombine_set">
+<block id="bG`.I$$3(UQs|7xgEd?u" type="Sprite_blockCombine_set">
 <field name="property">Sprite.vx&#64;set</field>
 <value name="mySprite">
 <block type="variables_get">
@@ -4129,7 +4135,7 @@
 </shadow>
 </value>
 <next>
-<block id="pTDK0gou(BQ)Mc=@mWVU" type="Sprite_blockCombine_change">
+<block id="5?.Pn!,-)B(m}R@.f5D5" type="Sprite_blockCombine_change">
 <field name="property">Sprite.x&#64;set</field>
 <value name="mySprite">
 <block type="variables_get">
@@ -4197,7 +4203,7 @@
 </block>
 </statement>
 <next>
-<block id="^Z(x?-R}}_FJ=W01Rh:D" type="controls_if">
+<block id="^;X}Myp|%Lva/n/,m+f=" type="controls_if">
 <mutation elseif="3" else="1" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -4268,17 +4274,17 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="4v]~YR@lpg`n!aF8;mfn" type="function_call">
+<block id="JZr}9,KDz~e/EoMEPVzf" type="function_call">
 <mutation name="dig" >
-<arg name="column3" type="number" id="34m4vwqksryb4r2zzx44g" />
-<arg name="row3" type="number" id="t9t4cbbkkhllzx8y3gscm" />
+<arg name="column3" type="number" id="vv7i9vzq8da7t6jtxao4" />
+<arg name="row3" type="number" id="mh93my7xvfvfjq5ccqje" />
 </mutation>
-<value name="34m4vwqksryb4r2zzx44g">
+<value name="vv7i9vzq8da7t6jtxao4">
 <block type="variables_get">
 <field name="VAR">column2</field>
 </block>
 </value>
-<value name="t9t4cbbkkhllzx8y3gscm">
+<value name="mh93my7xvfvfjq5ccqje">
 <block type="math_arithmetic">
 <field name="OP">ADD</field>
 <value name="A">
@@ -4297,12 +4303,12 @@
 </block>
 </statement>
 <statement name="DO1">
-<block id="0SSTveb:6G)*$.9~3:k@" type="function_call">
+<block id="CTXsNh+r8|BrpIerTjw." type="function_call">
 <mutation name="dig" >
-<arg name="column3" type="number" id="34m4vwqksryb4r2zzx44g" />
-<arg name="row3" type="number" id="t9t4cbbkkhllzx8y3gscm" />
+<arg name="column3" type="number" id="vv7i9vzq8da7t6jtxao4" />
+<arg name="row3" type="number" id="mh93my7xvfvfjq5ccqje" />
 </mutation>
-<value name="34m4vwqksryb4r2zzx44g">
+<value name="vv7i9vzq8da7t6jtxao4">
 <block type="math_arithmetic">
 <field name="OP">MINUS</field>
 <value name="A">
@@ -4318,7 +4324,7 @@
 </value>
 </block>
 </value>
-<value name="t9t4cbbkkhllzx8y3gscm">
+<value name="mh93my7xvfvfjq5ccqje">
 <block type="variables_get">
 <field name="VAR">row2</field>
 </block>
@@ -4326,12 +4332,12 @@
 </block>
 </statement>
 <statement name="DO2">
-<block id="Nff1+#tpMp.Lg@{xORx7" type="function_call">
+<block id="--%S!3t(S/9U2}*.g_#A" type="function_call">
 <mutation name="dig" >
-<arg name="column3" type="number" id="34m4vwqksryb4r2zzx44g" />
-<arg name="row3" type="number" id="t9t4cbbkkhllzx8y3gscm" />
+<arg name="column3" type="number" id="vv7i9vzq8da7t6jtxao4" />
+<arg name="row3" type="number" id="mh93my7xvfvfjq5ccqje" />
 </mutation>
-<value name="34m4vwqksryb4r2zzx44g">
+<value name="vv7i9vzq8da7t6jtxao4">
 <block type="math_arithmetic">
 <field name="OP">ADD</field>
 <value name="A">
@@ -4347,7 +4353,7 @@
 </value>
 </block>
 </value>
-<value name="t9t4cbbkkhllzx8y3gscm">
+<value name="mh93my7xvfvfjq5ccqje">
 <block type="variables_get">
 <field name="VAR">row2</field>
 </block>
@@ -4355,17 +4361,17 @@
 </block>
 </statement>
 <statement name="DO3">
-<block id="qMyevGl$b9J]msvftxQJ" type="function_call">
+<block id="N1CFHMsDtc55hKT;tuS@" type="function_call">
 <mutation name="dig" >
-<arg name="column3" type="number" id="34m4vwqksryb4r2zzx44g" />
-<arg name="row3" type="number" id="t9t4cbbkkhllzx8y3gscm" />
+<arg name="column3" type="number" id="vv7i9vzq8da7t6jtxao4" />
+<arg name="row3" type="number" id="mh93my7xvfvfjq5ccqje" />
 </mutation>
-<value name="34m4vwqksryb4r2zzx44g">
+<value name="vv7i9vzq8da7t6jtxao4">
 <block type="variables_get">
 <field name="VAR">column2</field>
 </block>
 </value>
-<value name="t9t4cbbkkhllzx8y3gscm">
+<value name="mh93my7xvfvfjq5ccqje">
 <block type="math_arithmetic">
 <field name="OP">MINUS</field>
 <value name="A">
@@ -4384,7 +4390,7 @@
 </block>
 </statement>
 <statement name="ELSE">
-<block id="#yDuZ8o9S^g|QBWAOz-6" type="variables_set">
+<block id="^URZ1ef@Z;=BiQvAbMfQ" type="variables_set">
 <field name="VAR">digColumn</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -4394,7 +4400,7 @@
 </block>
 </statement>
 <next>
-<block id="nUbrNq(M8i.{/P%Xl%.j" type="controls_if">
+<block id="hQcbcd/(?;Ju*#!*(FB_" type="controls_if">
 <mutation elseif="0" else="0" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -4415,7 +4421,7 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="As`4dZ%VQWet~wZhxRjg" type="variables_set">
+<block id="~?G,P}Nn4)b(bq]e{xjR" type="variables_set">
 <field name="VAR">fuel</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -4448,7 +4454,7 @@
 </block>
 </statement>
 <next>
-<block id="OV9@M#SAj#*X7dn53*`o" type="controls_if">
+<block id="(*rXELfaVlmZ]L}{9;UV" type="controls_if">
 <mutation elseif="0" else="0" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -4468,7 +4474,7 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="a{`qyQzA6!M94fDr89B4" type="variables_set">
+<block id="ki0d+v7i)FjH2=R(!Gk0" type="variables_set">
 <field name="VAR">towPending</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -4477,14 +4483,14 @@
 </block>
 </value>
 <next>
-<block id="m;7t2Aa*3y7FR/.@+7ya" type="function_call">
+<block id="v/rokn0~A#b1x6s?[Hom" type="function_call">
 <mutation name="freezePlay" />
 </block>
 </next>
 </block>
 </statement>
 <next>
-<block id="rRj:8M,w4p,0thD@wn*E" type="function_call">
+<block id="=l[U|xhU^C[D:B`p~1vL" type="function_call">
 <mutation name="updateBarn" />
 </block>
 </next>
@@ -4515,13 +4521,13 @@
 </block>
 </statement>
 </block>
-<block id="h[y}7RKp8b?7vv}!|mMr" type="function_definition">
+<block id="KxacA9U_l1(QQ%$qPQ^A" type="function_definition">
 <mutation name="dig" >
-<arg name="column3" type="number" id="34m4vwqksryb4r2zzx44g" />
-<arg name="row3" type="number" id="t9t4cbbkkhllzx8y3gscm" />
+<arg name="column3" type="number" id="vv7i9vzq8da7t6jtxao4" />
+<arg name="row3" type="number" id="mh93my7xvfvfjq5ccqje" />
 </mutation>
 <statement name="STACK">
-<block id="ptkXr9Mvtk|Ps~EC}8^5" type="variables_set">
+<block id="Z6$z:HAcIlb4!Y3[{1#W" type="variables_set">
 <field name="VAR">spot2</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -4539,7 +4545,7 @@
 </block>
 </value>
 <next>
-<block id="{u:bX[eI45ioC;tS@FPE" type="variables_set">
+<block id="g{Kl)Znmlz]|,Wy+,suy" type="variables_set">
 <field name="VAR">inside</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -4605,7 +4611,7 @@
 </block>
 </value>
 <next>
-<block id="?wt+mkE%VQ);:!=S$D=S" type="controls_if">
+<block id="4VU,oC1X1%85EDTfi{)t" type="controls_if">
 <mutation elseif="0" else="0" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -4631,7 +4637,7 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="`AO(XUy?AUf.)~6}o|wm" type="controls_if">
+<block id="L/ylQ|*Y$^`^_7:~z;^." type="controls_if">
 <mutation elseif="0" else="0" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -4676,7 +4682,7 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="WKz;)H2l/D`mq@qOeTKI" type="variables_set">
+<block id=";@gZ!uCIM)FMwR5/(69y" type="variables_set">
 <field name="VAR">digColumn</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -4685,7 +4691,7 @@
 </block>
 </value>
 <next>
-<block id="VUx(|PK$[i?/(uLzuahX" type="variables_set">
+<block id="$-XWYT|EanN]TCwluPRS" type="variables_set">
 <field name="VAR">digRow</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -4694,15 +4700,15 @@
 </block>
 </value>
 <next>
-<block id="?{R8m/NpwfkmZD5Gi~lC" type="variables_set">
+<block id="A2@ct?Hb$aG3`xfqt/^_" type="variables_set">
 <field name="VAR">digSoil</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
-<block id="msq+Ok.souEDz:aZ,vw[" type="function_call_output">
+<block id="q4qA.B]-ehFM:$%^Yl!Y" type="function_call_output">
 <mutation name="soilAt" >
-<arg name="spot" type="tiles.Location" id="2ezvq9xq6iu6sue91r73o" />
+<arg name="spot" type="tiles.Location" id="zkeku2eq0c73dhfqwbhr7" />
 </mutation>
-<value name="2ezvq9xq6iu6sue91r73o">
+<value name="zkeku2eq0c73dhfqwbhr7">
 <block type="variables_get">
 <field name="VAR">spot2</field>
 </block>
@@ -4710,7 +4716,7 @@
 </block>
 </value>
 <next>
-<block id="R47ge]P+Yy4s#$Mx!5|R" type="variables_set">
+<block id="hxN!T]zPmM%{|Lz.1.xe" type="variables_set">
 <field name="VAR">digProgress</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -4726,7 +4732,7 @@
 </block>
 </statement>
 <next>
-<block id="?,dy!*zVxmLk4JyhWccN" type="controls_if">
+<block id="|=I|@1GfVzN*H=-$x3R6" type="controls_if">
 <mutation elseif="1" else="1" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -4833,7 +4839,7 @@
 </block>
 </value>
 <statement name="DO0">
-<block id=":.D-]BUq85J}ns@?c`s=" type="variables_set">
+<block id="VXLB;V!S1?fg-+/I8@Ea" type="variables_set">
 <field name="VAR">digDirection</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -4841,11 +4847,11 @@
 </shadow>
 </value>
 <next>
-<block id="$+-!]gc[3$[C{Kivw%0)" type="function_call">
+<block id="%xf+PK~;8TWA3rL*;zK-" type="function_call">
 <mutation name="hint" >
-<arg name="line" type="string" id="4nip2p9jg5bk16mv970k" />
+<arg name="line" type="string" id="qrq25bc1pm03de32f2hc" />
 </mutation>
-<value name="4nip2p9jg5bk16mv970k">
+<value name="qrq25bc1pm03de32f2hc">
 <shadow type="text">
 <field name="TEXT">Not under the barn!</field>
 </shadow>
@@ -4855,7 +4861,7 @@
 </block>
 </statement>
 <statement name="DO1">
-<block id="EBxSYTc7tn~Ctx=(Un36" type="variables_set">
+<block id="{$h[biH:Y2vHgW+|%s7t" type="variables_set">
 <field name="VAR">digDirection</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -4863,11 +4869,11 @@
 </shadow>
 </value>
 <next>
-<block id="9eE|qN07[cow$Xaq~GLT" type="function_call">
+<block id="i_%FN!O!NF4KS!B,;OKz" type="function_call">
 <mutation name="hint" >
-<arg name="line" type="string" id="4nip2p9jg5bk16mv970k" />
+<arg name="line" type="string" id="qrq25bc1pm03de32f2hc" />
 </mutation>
-<value name="4nip2p9jg5bk16mv970k">
+<value name="qrq25bc1pm03de32f2hc">
 <shadow type="text">
 <field name="TEXT">Bedrock! I need a DIAMOND bit.</field>
 </shadow>
@@ -4877,7 +4883,7 @@
 </block>
 </statement>
 <statement name="ELSE">
-<block id="n-@5slLF8p!C)]z/=gVz" type="variables_set">
+<block id="2?,1o%Sdtz(h-:[Gu9P;" type="variables_set">
 <field name="VAR">power</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -4908,7 +4914,7 @@
 </block>
 </value>
 <next>
-<block id="JSxFu0WHNjFXQG(?-=W!" type="controls_if">
+<block id="Ds!,%0SuxSii-(Z*+Pub" type="controls_if">
 <mutation elseif="0" else="0" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -4928,7 +4934,7 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="ayWC:dB%T~K2T-DwA9%Q" type="variables_set">
+<block id="/u[o!DzoBToir;Gcc|Q#" type="variables_set">
 <field name="VAR">power</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -4950,7 +4956,7 @@
 </block>
 </statement>
 <next>
-<block id="Ft}g_JkJZX-?I.nRMaE6" type="variables_set">
+<block id="$;J,5bYT%UNEei[.Ej#F" type="variables_set">
 <field name="VAR">fuel</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -4980,7 +4986,7 @@
 </block>
 </value>
 <next>
-<block id="pMD|S6J`V5uAItnEVml=" type="variables_change">
+<block id="1Q2qGHXGouv8iW6nI1G~" type="variables_change">
 <field name="VAR">digProgress</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -4989,7 +4995,7 @@
 </block>
 </value>
 <next>
-<block id="X,!q.;S3c%Rvzx+zU,i8" type="controls_if">
+<block id="BwC|3W7Wu5JMXkk6Mx-L" type="controls_if">
 <mutation elseif="0" else="0" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -5020,11 +5026,11 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="SN2j/C-BiDYnz2r%)b,M" type="function_call">
+<block id="=16%Pz|:M.*OBy8LaHNe" type="function_call">
 <mutation name="breakSoil" >
-<arg name="spot3" type="tiles.Location" id="eonkpq7sq804fkxsj1qu" />
+<arg name="spot3" type="tiles.Location" id="halxnvu4xcizi5km1yilb" />
 </mutation>
-<value name="eonkpq7sq804fkxsj1qu">
+<value name="halxnvu4xcizi5km1yilb">
 <block type="variables_get">
 <field name="VAR">spot2</field>
 </block>
@@ -5053,12 +5059,12 @@
 </statement>
 <comment pinned="false">Work on one tile. Tough soil takes longer&#44; and digging up is slower.</comment>
 </block>
-<block id="5QQUt9}hRX$`Q5=[d9dY" type="function_definition">
+<block id="lg($`z*mUO8iwe@+%7L!" type="function_definition">
 <mutation name="breakSoil" >
-<arg name="spot3" type="tiles.Location" id="eonkpq7sq804fkxsj1qu" />
+<arg name="spot3" type="tiles.Location" id="halxnvu4xcizi5km1yilb" />
 </mutation>
 <statement name="STACK">
-<block id="LeVV?9#}SxJT}~E{qITv" type="mapsettileat">
+<block id="9p{Mk.Jd1DyQE@x4#759" type="mapsettileat">
 <value name="loc">
 <shadow type="mapgettile"/>
 <block type="argument_reporter_custom">
@@ -5072,7 +5078,7 @@
 </shadow>
 </value>
 <next>
-<block id="|M8!Y!%ENNp?^#iZiHn^" type="mapsetwallat">
+<block id="}w~,zddk5FGAKHl*=UYu" type="mapsetwallat">
 <value name="loc">
 <shadow type="mapgettile"/>
 <block type="argument_reporter_custom">
@@ -5086,7 +5092,7 @@
 </shadow>
 </value>
 <next>
-<block id="M{V2P@qVp2Hu4CcVFJn/" type="variables_set">
+<block id="qV|+XV{{a4o7n.]*N:Hc" type="variables_set">
 <field name="VAR">digColumn</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -5094,7 +5100,7 @@
 </shadow>
 </value>
 <next>
-<block id="62oG(@GfN0F1r`lXE4UH" type="controls_if">
+<block id="F+sgFUD_-+f|XBKUshCv" type="controls_if">
 <mutation elseif="0" else="1" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -5124,7 +5130,7 @@
 </block>
 </value>
 <statement name="DO0">
-<block id=",h^2t1D$(=f25gcgEHo;" type="controls_if">
+<block id="Hy3|-TvM:nD~EXSaqZsv" type="controls_if">
 <mutation elseif="0" else="1" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -5138,14 +5144,14 @@
 </value>
 <value name="B">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
-<block id="h%`#,^+CUmCLI!_Sj_F4" type="function_call_output">
+<block id="XYawP2^!!.`*Iw@~aD#m" type="function_call_output">
 <mutation name="hopperSize" />
 </block>
 </value>
 </block>
 </value>
 <statement name="DO0">
-<block id="X#epA8u,+P$J4.qFD^JO" type="variables_change">
+<block id="{7;JjzALQFvHI@:{sw1c" type="variables_change">
 <field name="VAR">haul</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -5153,7 +5159,7 @@
 </shadow>
 </value>
 <next>
-<block id="T@}5b!mI1jIue1/Q#lQO" type="variables_change">
+<block id=":C~sD%(^qy2Xy2.Z{n$S" type="variables_change">
 <field name="VAR">haulValue</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -5172,7 +5178,7 @@
 </block>
 </value>
 <next>
-<block id="U=GwY|-yw$.@WdwkI*5w" type="spritesaytext">
+<block id=",H#xgsdm199zL~L=i|a3" type="spritesaytext">
 <mutation _expanded="2" />
 <value name="this">
 <shadow type="variables_get">
@@ -5206,7 +5212,7 @@
 </shadow>
 </value>
 <next>
-<block id="~=k0=2m_F[DV7WDhaN.3" type="music_playable_play">
+<block id="X[,Iw`RN7eV)c!t}ot4t" type="music_playable_play">
 <field name="playbackMode">music.PlaybackMode.InBackground</field>
 <value name="toPlay">
 <shadow type="music_melody_playable">
@@ -5214,11 +5220,11 @@
 </shadow>
 </value>
 <next>
-<block id="kUW/I6|HJ@loVov/Jlj(" type="function_call">
+<block id="`_yjmkDu^(oG+@u}kUuG" type="function_call">
 <mutation name="shake" >
-<arg name="ms" type="number" id="uropyxgzsir5sz1f1vaa" />
+<arg name="ms" type="number" id="bjj800qa729rixe8kpx9" />
 </mutation>
-<value name="uropyxgzsir5sz1f1vaa">
+<value name="bjj800qa729rixe8kpx9">
 <shadow type="math_number">
 <field name="NUM">60</field>
 </shadow>
@@ -5234,11 +5240,11 @@
 </block>
 </statement>
 <statement name="ELSE">
-<block id="#veAK9SL/v+L7bSEBM(L" type="function_call">
+<block id="~#_.8/-Q?:*zftyrJdgp" type="function_call">
 <mutation name="hint" >
-<arg name="line" type="string" id="4nip2p9jg5bk16mv970k" />
+<arg name="line" type="string" id="qrq25bc1pm03de32f2hc" />
 </mutation>
-<value name="4nip2p9jg5bk16mv970k">
+<value name="qrq25bc1pm03de32f2hc">
 <shadow type="text">
 <field name="TEXT">Hopper&#39;s full! It got away.</field>
 </shadow>
@@ -5248,7 +5254,7 @@
 </block>
 </statement>
 <statement name="ELSE">
-<block id="^snVHBouzM)n*qY$%`^;" type="music_playable_play">
+<block id="GM$%!*uHM=I`{[)#Eb~=" type="music_playable_play">
 <field name="playbackMode">music.PlaybackMode.InBackground</field>
 <value name="toPlay">
 <shadow type="music_melody_playable"/>
@@ -5267,7 +5273,7 @@
 </block>
 </value>
 <next>
-<block id="9.NDieXS%dJbYY%=UhBO" type="controls_if">
+<block id="+:|5?JL9Ao|V/dg?qVD)" type="controls_if">
 <mutation elseif="0" else="0" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -5287,7 +5293,7 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="CvV,!=zn?%$xyb^8=f7a" type="variables_set">
+<block id="}x}zi|UeKa3Qr-z9^nIE" type="variables_set">
 <field name="VAR">fuel</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -5317,11 +5323,11 @@
 </block>
 </value>
 <next>
-<block id="e!STIsWI8f,3qZG.wc5," type="function_call">
+<block id="XUihV#,PGTYeS#.%Ct@p" type="function_call">
 <mutation name="hint" >
-<arg name="line" type="string" id="4nip2p9jg5bk16mv970k" />
+<arg name="line" type="string" id="qrq25bc1pm03de32f2hc" />
 </mutation>
-<value name="4nip2p9jg5bk16mv970k">
+<value name="qrq25bc1pm03de32f2hc">
 <shadow type="text">
 <field name="TEXT">Yuck&#44; soggy! That cost fuel.</field>
 </shadow>
@@ -5344,12 +5350,12 @@
 </block>
 </statement>
 </block>
-<block id="AJ+21XJrF[o6)wnW-viY" type="function_definition">
+<block id="nBLwY,?5KP7U-_r1^%Kt" type="function_definition">
 <mutation name="hint" >
-<arg name="line" type="string" id="4nip2p9jg5bk16mv970k" />
+<arg name="line" type="string" id="qrq25bc1pm03de32f2hc" />
 </mutation>
 <statement name="STACK">
-<block id="=3~CN;a{KKLh7a!j{yTf" type="controls_if">
+<block id=":l}v_o_{Jr|I-yM(o4hn" type="controls_if">
 <mutation elseif="0" else="0" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -5369,7 +5375,7 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="~$Ugcnb|ASaBG~uV:ueI" type="variables_set">
+<block id="LYXpU=u98tQ^2Y*zKyv}" type="variables_set">
 <field name="VAR">hintReadyAt</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -5388,7 +5394,7 @@
 </block>
 </value>
 <next>
-<block id="5J;Sv_)i^XA8J1oox]w?" type="spritesaytext">
+<block id="@G{EZsGL+[:7Y|tN(N@U" type="spritesaytext">
 <mutation _expanded="2" />
 <value name="this">
 <shadow type="variables_get">
@@ -5419,11 +5425,11 @@
 </statement>
 <comment pinned="false">Say something&#44; but not over and over</comment>
 </block>
-<block id="^+hEItdLI(1g#llcYR4i" type="keyonevent">
+<block id="c+Hs7@;qs8%U%j~Y3k/w" type="keyonevent">
 <field name="button">controller.A</field>
 <field name="event">ControllerButtonEvent.Pressed</field>
 <statement name="HANDLER">
-<block id="Q`+OTr*`VAOZZVe+1?qY" type="controls_if">
+<block id="z)UQ?HS^G2XH{H2tpKN_" type="controls_if">
 <mutation elseif="0" else="0" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -5432,7 +5438,7 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="U1*jRoivvTh4E-8p(xD~" type="controls_if">
+<block id="-l.k(.,U@X;O#xH.:52]" type="controls_if">
 <mutation elseif="0" else="1" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -5441,12 +5447,18 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="MyEC/M=:.5O.6$zSi|}b" type="function_call">
-<mutation name="shop" />
+<block id="N+L,:*FT0dFB|]:;PzBp" type="variables_set">
+<field name="VAR">shopPending</field>
+<value name="VALUE">
+<shadow type="math_number"><field name="NUM">0</field></shadow>
+<block type="logic_boolean">
+<field name="BOOL">TRUE</field>
+</block>
+</value>
 </block>
 </statement>
 <statement name="ELSE">
-<block id="1:l%(@$D7{~*)zql~=))" type="variables_set">
+<block id="`:HyR$l6PDZ_B@7,tx+_" type="variables_set">
 <field name="VAR">below</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -5519,7 +5531,7 @@
 </block>
 </value>
 <next>
-<block id="PjwYXn@+,_SJA,9|Z1*E" type="controls_if">
+<block id="s`c`5vwp_wm6f!TI!pV?" type="controls_if">
 <mutation elseif="0" else="0" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -5533,7 +5545,7 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="Ea40$=oNdDlfGJ{F*|qd" type="spritesaytext">
+<block id="o~b~(Dswlzca#Y2=6[ln" type="spritesaytext">
 <mutation _expanded="2" />
 <value name="this">
 <shadow type="variables_get">
@@ -5550,11 +5562,11 @@
 </value>
 <value name="INDEX">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
-<block id="(;MD2MyX*fSb(B%eWi/$" type="function_call_output">
+<block id="L@nQRO=gJlw5_|z*X-1S" type="function_call_output">
 <mutation name="soilAt" >
-<arg name="spot" type="tiles.Location" id="2ezvq9xq6iu6sue91r73o" />
+<arg name="spot" type="tiles.Location" id="zkeku2eq0c73dhfqwbhr7" />
 </mutation>
-<value name="2ezvq9xq6iu6sue91r73o">
+<value name="zkeku2eq0c73dhfqwbhr7">
 <block type="variables_get">
 <field name="VAR">below</field>
 </block>
@@ -5585,11 +5597,11 @@
 </statement>
 <comment pinned="false">The soil probe&#58; what is under the rig?</comment>
 </block>
-<block id="Da4csW9[~sh1{/cQ%`5K" type="function_definition">
+<block id="AdqSR4YW4_sHeWIk67ZQ" type="function_definition">
 <mutation name="updateBarn" >
 </mutation>
 <statement name="STACK">
-<block id="Td9QBDM*#`xaB9|1k.;E" type="variables_set">
+<block id="^FnMD*JfK@P].n3]V{Zm" type="variables_set">
 <field name="VAR">near</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -5675,7 +5687,7 @@
 </block>
 </value>
 <next>
-<block id="`GP:$H3!TJUzgT(#Q`o9" type="controls_if">
+<block id="O23p^W.M_U$q77tfq5t{" type="controls_if">
 <mutation elseif="0" else="0" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -5701,16 +5713,16 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="f:W@u!/=-1bR()q+|g:N" type="variables_set">
+<block id="I0)8m,3Px@)90e4bNG2R" type="variables_set">
 <field name="VAR">fuel</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
-<block id="8(.[mUo@:iGu+}I!loJC" type="function_call_output">
+<block id="fhSLF^(=P*[%Ct5[zqn`" type="function_call_output">
 <mutation name="tankSize" />
 </block>
 </value>
 <next>
-<block id="GoJVT]cW/,QVUn6!9YLA" type="controls_if">
+<block id=";[-$@B9TJzxI/%QWcpui" type="controls_if">
 <mutation elseif="0" else="1" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -5730,7 +5742,7 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="(-n~]h)gC3(3Xb={DW~+" type="variables_change">
+<block id="m0VOEAUXJF[%Xi(!!1kR" type="variables_change">
 <field name="VAR">money</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -5739,7 +5751,7 @@
 </block>
 </value>
 <next>
-<block id="@YUQv|,Eq}YD2d#27pwC" type="spritesaytext">
+<block id="8HebZnpn`Tg!Z*bao}O[" type="spritesaytext">
 <mutation _expanded="2" />
 <value name="this">
 <shadow type="variables_get">
@@ -5779,7 +5791,7 @@
 </shadow>
 </value>
 <next>
-<block id="dzF3*Ocx.pZN/2A7bLJ-" type="music_playable_play">
+<block id="B(-iKG`*?rPHNueUM[gg" type="music_playable_play">
 <field name="playbackMode">music.PlaybackMode.InBackground</field>
 <value name="toPlay">
 <shadow type="music_melody_playable">
@@ -5787,7 +5799,7 @@
 </shadow>
 </value>
 <next>
-<block id="]!am`%P+rxxl3h|S*!D7" type="variables_set">
+<block id="[2wF}kp@!P(9;*(C`5*r" type="variables_set">
 <field name="VAR">haul</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -5795,7 +5807,7 @@
 </shadow>
 </value>
 <next>
-<block id="i#jz8-ul-H/z?3^9U$^!" type="variables_set">
+<block id="zHi;(TygG6J[OgcSu#3:" type="variables_set">
 <field name="VAR">haulValue</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -5813,7 +5825,7 @@
 </block>
 </statement>
 <statement name="ELSE">
-<block id=":4JY5W)E6}vW0qvs1^gb" type="spritesaytext">
+<block id="}J%v8zUls:-v+KZm]7hr" type="spritesaytext">
 <mutation _expanded="2" />
 <value name="this">
 <shadow type="variables_get">
@@ -5842,7 +5854,7 @@
 </block>
 </statement>
 <next>
-<block id="AVV)rks-b5lZ+Cp*^d{H" type="variables_set">
+<block id="[m0ATbw*u;~XHyL$!xI%" type="variables_set">
 <field name="VAR">atBarn</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -5858,14 +5870,14 @@
 </statement>
 <comment pinned="false">&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#10;THE BARN&#10;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#10;Pulling up to the barn fills the tank and sells the haul</comment>
 </block>
-<block id="cWclgm}EvA-6t[rBbLai" type="function_definition">
+<block id="Qky}o]Ywj~y*z4j_XYtE" type="function_definition">
 <mutation name="upgradeLine" >
-<arg name="name" type="string" id="21yplumlbezrkqqir0qp" />
-<arg name="level" type="number" id="q42nz87ttgqxii160jd" />
-<arg name="price" type="number" id="5f2fk5n3whj6io4bkn1s34" />
+<arg name="name" type="string" id="2horzc23vx7uq8gyk56ho" />
+<arg name="level" type="number" id="zxl6aul85z4jycuq5a3f" />
+<arg name="price" type="number" id="2m8mtrfam6x7no52y5uu" />
 </mutation>
 <statement name="STACK">
-<block id="jZQ=hWZIv%24U|zZ8zk1" type="variables_set">
+<block id=")}omRMZ.P~Wzj(jbbrIP" type="variables_set">
 <field name="VAR">line2</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -5891,7 +5903,7 @@
 </block>
 </value>
 <next>
-<block id="aT(%?%Zu2BA,%D`U*,a`" type="controls_if">
+<block id="Ky!To+wB)k5-:kWY9b+8" type="controls_if">
 <mutation elseif="0" else="0" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -5911,7 +5923,7 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="ou%`nwA7r+rU8MS+5s3_" type="variables_set">
+<block id="1F(zGD`HbHFU})E`SdVh" type="variables_set">
 <field name="VAR">line2</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -5933,7 +5945,7 @@
 </block>
 </statement>
 <next>
-<block id="u_5W7E_v@p)1;frPQLh)" type="function_return">
+<block id="IDCFDo%D~eyR1q1,1`A*" type="function_return">
 <value name="RETURN_VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
 <block type="variables_get">
@@ -5947,14 +5959,14 @@
 </block>
 </statement>
 </block>
-<block id="PULt:d@I-7-aca0t6oM@" type="function_definition">
+<block id="A3,YpUed3/I*:OfSXSy4" type="function_definition">
 <mutation name="shop" >
 </mutation>
 <statement name="STACK">
-<block id="2^KR2dJzJ5ZKb13iUE4)" type="function_call">
+<block id="/U1:8D7n#nP(|:(Ubd)f" type="function_call">
 <mutation name="freezePlay" />
 <next>
-<block id=")!Tqa_L4:RENb`LLwA{m" type="variables_set">
+<block id="c.|tn/kfR+}oBbzwR(tT" type="variables_set">
 <field name="VAR">shopping</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -5963,7 +5975,7 @@
 </block>
 </value>
 <next>
-<block id="R?8U*QgHXE(l(*?sB6N/" type="device_while">
+<block id="GpY*[|(le%SK!xICP}!z" type="device_while">
 <value name="COND">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
 <block type="variables_get">
@@ -5971,7 +5983,7 @@
 </block>
 </value>
 <statement name="DO">
-<block id="eQ4ZEsjqU2s$EvC=dz$l" type="variables_set">
+<block id="*4}$A[;5c10au6lB(v?w" type="variables_set">
 <field name="VAR">levels</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -5995,7 +6007,7 @@
 </block>
 </value>
 <next>
-<block id=".qf$HoN4{%7;|n3`m6UJ" type="variables_set">
+<block id="D$A#-DX]Om!k33iB:)8o" type="variables_set">
 <field name="VAR">prices</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -6154,7 +6166,7 @@
 </block>
 </value>
 <next>
-<block id="FVf:0eZ2[uVhjDwm},,G" type="variables_set">
+<block id="w/RA?=qK(k-5EEIuc2Y1" type="variables_set">
 <field name="VAR">nextBit</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -6193,36 +6205,36 @@
 </block>
 </value>
 <next>
-<block id="KoH4003vCqq.FXfq.%HY" type="variables_set">
+<block id="w?VEoD?f#+P[|hhXATUB" type="variables_set">
 <field name="VAR">pick</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
-<block id="O}6tzPT)9Z@efm/%:Ig." type="function_call_output">
+<block id="B:IZ3j}7V2*Hai,x~2;w" type="function_call_output">
 <mutation name="chooseOption" >
-<arg name="options" type="Array" id="5669yxyjneeiliq8zgkz" />
-<arg name="top" type="number" id="e82lc2bkjv8pkyr4n5rsi" />
+<arg name="options" type="Array" id="zt1kawqebc27r6ttom48j" />
+<arg name="top" type="number" id="864dte8qmhm31tvlzz5c" />
 </mutation>
-<value name="5669yxyjneeiliq8zgkz">
+<value name="zt1kawqebc27r6ttom48j">
 <block type="lists_create_with">
 <mutation items="4" />
 <value name="ADD0">
-<block id="5]5wE2=qyrL!BKGxFtyJ" type="function_call_output">
+<block id=";p%v)~`%9Y%xl7Tl-Pux" type="function_call_output">
 <mutation name="upgradeLine" >
-<arg name="name" type="string" id="21yplumlbezrkqqir0qp" />
-<arg name="level" type="number" id="q42nz87ttgqxii160jd" />
-<arg name="price" type="number" id="5f2fk5n3whj6io4bkn1s34" />
+<arg name="name" type="string" id="2horzc23vx7uq8gyk56ho" />
+<arg name="level" type="number" id="zxl6aul85z4jycuq5a3f" />
+<arg name="price" type="number" id="2m8mtrfam6x7no52y5uu" />
 </mutation>
-<value name="21yplumlbezrkqqir0qp">
+<value name="2horzc23vx7uq8gyk56ho">
 <block type="variables_get">
 <field name="VAR">nextBit</field>
 </block>
 </value>
-<value name="q42nz87ttgqxii160jd">
+<value name="zxl6aul85z4jycuq5a3f">
 <block type="variables_get">
 <field name="VAR">bitLevel</field>
 </block>
 </value>
-<value name="5f2fk5n3whj6io4bkn1s34">
+<value name="2m8mtrfam6x7no52y5uu">
 <block type="lists_index_get">
 <value name="LIST">
 <block type="variables_get">
@@ -6239,23 +6251,23 @@
 </block>
 </value>
 <value name="ADD1">
-<block id="H-E$z[BsuQ^F69#9GD}C" type="function_call_output">
+<block id="H9[sVfPnHEOe`CVjztZE" type="function_call_output">
 <mutation name="upgradeLine" >
-<arg name="name" type="string" id="21yplumlbezrkqqir0qp" />
-<arg name="level" type="number" id="q42nz87ttgqxii160jd" />
-<arg name="price" type="number" id="5f2fk5n3whj6io4bkn1s34" />
+<arg name="name" type="string" id="2horzc23vx7uq8gyk56ho" />
+<arg name="level" type="number" id="zxl6aul85z4jycuq5a3f" />
+<arg name="price" type="number" id="2m8mtrfam6x7no52y5uu" />
 </mutation>
-<value name="21yplumlbezrkqqir0qp">
+<value name="2horzc23vx7uq8gyk56ho">
 <shadow type="text">
 <field name="TEXT">TANK</field>
 </shadow>
 </value>
-<value name="q42nz87ttgqxii160jd">
+<value name="zxl6aul85z4jycuq5a3f">
 <block type="variables_get">
 <field name="VAR">tankLevel</field>
 </block>
 </value>
-<value name="5f2fk5n3whj6io4bkn1s34">
+<value name="2m8mtrfam6x7no52y5uu">
 <block type="lists_index_get">
 <value name="LIST">
 <block type="variables_get">
@@ -6272,23 +6284,23 @@
 </block>
 </value>
 <value name="ADD2">
-<block id="1FYu;=fk=e]:l;hF7xM*" type="function_call_output">
+<block id="JWt7aNG=3}CX~s7}7y-`" type="function_call_output">
 <mutation name="upgradeLine" >
-<arg name="name" type="string" id="21yplumlbezrkqqir0qp" />
-<arg name="level" type="number" id="q42nz87ttgqxii160jd" />
-<arg name="price" type="number" id="5f2fk5n3whj6io4bkn1s34" />
+<arg name="name" type="string" id="2horzc23vx7uq8gyk56ho" />
+<arg name="level" type="number" id="zxl6aul85z4jycuq5a3f" />
+<arg name="price" type="number" id="2m8mtrfam6x7no52y5uu" />
 </mutation>
-<value name="21yplumlbezrkqqir0qp">
+<value name="2horzc23vx7uq8gyk56ho">
 <shadow type="text">
 <field name="TEXT">HOPPER</field>
 </shadow>
 </value>
-<value name="q42nz87ttgqxii160jd">
+<value name="zxl6aul85z4jycuq5a3f">
 <block type="variables_get">
 <field name="VAR">hopperLevel</field>
 </block>
 </value>
-<value name="5f2fk5n3whj6io4bkn1s34">
+<value name="2m8mtrfam6x7no52y5uu">
 <block type="lists_index_get">
 <value name="LIST">
 <block type="variables_get">
@@ -6311,7 +6323,7 @@
 </value>
 </block>
 </value>
-<value name="e82lc2bkjv8pkyr4n5rsi">
+<value name="864dte8qmhm31tvlzz5c">
 <shadow type="math_number">
 <field name="NUM">46</field>
 </shadow>
@@ -6319,7 +6331,7 @@
 </block>
 </value>
 <next>
-<block id="jj+qb.7Z0yMLvp:Cx*w2" type="controls_if">
+<block id="TDiyMTf9G#xg;N]4E=ry" type="controls_if">
 <mutation elseif="1" else="1" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -6423,7 +6435,7 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="#CNi2+I?H/*jjR~MgHBw" type="variables_set">
+<block id="Ju=^nI6{nWGM?tU)+M)^" type="variables_set">
 <field name="VAR">shopping</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -6434,7 +6446,7 @@
 </block>
 </statement>
 <statement name="DO1">
-<block id="zS5,ZU35y]uISMqqJ]M1" type="variables_change">
+<block id="uM[qiJhPMk4Tz}*aKR/H" type="variables_change">
 <field name="VAR">money</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -6464,7 +6476,7 @@
 </block>
 </value>
 <next>
-<block id="?i!6ik8FsZr}erw|ly~}" type="controls_if">
+<block id="0leFd{WNrEdgsdvOq(:-" type="controls_if">
 <mutation elseif="1" else="1" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -6501,7 +6513,7 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="fJLw;eUX;mfZcBVY{J/+" type="variables_change">
+<block id="|h:ZBDT_c4wGpu#wC`z," type="variables_change">
 <field name="VAR">bitLevel</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -6511,7 +6523,7 @@
 </block>
 </statement>
 <statement name="DO1">
-<block id="cTW.[`bQ13]_81k*36uv" type="variables_change">
+<block id="r3{C(,KJhuT~!29[8.1[" type="variables_change">
 <field name="VAR">tankLevel</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -6519,11 +6531,11 @@
 </shadow>
 </value>
 <next>
-<block id="#M0DZf.dyyTBFuCYllvp" type="variables_set">
+<block id="mP1@3,NzVD^,]7d1Sp@1" type="variables_set">
 <field name="VAR">fuel</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
-<block id="6$oi+Z7^.!DGf[||eS!p" type="function_call_output">
+<block id=")a+d1bM;%r=I@xPI2iH~" type="function_call_output">
 <mutation name="tankSize" />
 </block>
 </value>
@@ -6532,7 +6544,7 @@
 </block>
 </statement>
 <statement name="ELSE">
-<block id="$7{0?l~=r@[7apcG.~xJ" type="variables_change">
+<block id="~^idq5W$Xp%X$tKgLrae" type="variables_change">
 <field name="VAR">hopperLevel</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -6542,10 +6554,10 @@
 </block>
 </statement>
 <next>
-<block id="G7@($,1nj}^I8Y)VUxfJ" type="function_call">
+<block id=":IMzjDQ6I[_OJz}Rml,w" type="function_call">
 <mutation name="drawHud" />
 <next>
-<block id="6Z=k03hQ=KLlp/0QGemj" type="music_playable_play">
+<block id="Lk0r[OZwB%oqy.0BW1em" type="music_playable_play">
 <field name="playbackMode">music.PlaybackMode.InBackground</field>
 <value name="toPlay">
 <shadow type="music_melody_playable">
@@ -6561,7 +6573,7 @@
 </block>
 </statement>
 <statement name="ELSE">
-<block id="R9)wU{_B-cV+jO!i4ky!" type="music_playable_play">
+<block id="w.vNVfVK+Q-WA.:d?5]x" type="music_playable_play">
 <field name="playbackMode">music.PlaybackMode.InBackground</field>
 <value name="toPlay">
 <shadow type="music_melody_playable">
@@ -6581,7 +6593,7 @@
 </block>
 </statement>
 <next>
-<block id="d`1urG}rwg*}S|aiuB3L" type="function_call">
+<block id="K/.#ElT(,.Q!9V#]|?__" type="function_call">
 <mutation name="resumePlay" />
 </block>
 </next>
@@ -6593,18 +6605,48 @@
 </statement>
 <comment pinned="false">Each upgrade costs more than the one before</comment>
 </block>
-<block id="sC7gXvmNZ$GkA^;YZtgm" type="forever">
+<block id="sOrB%AOBwbc8Q:`R5`D$" type="forever">
 <statement name="HANDLER">
-<block id="B?8:qZ1WFF4x4h7]#52T" type="controls_if">
-<mutation elseif="0" else="0" />
+<block id="{8__5-PNX3%T5x{*VJ2v" type="controls_if">
+<mutation elseif="1" else="0" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
 <block type="variables_get">
 <field name="VAR">towPending</field>
 </block>
 </value>
+<value name="IF1">
+<shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
+<block type="logic_operation">
+<field name="OP">AND</field>
+<value name="A">
+<shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
+<block type="variables_get">
+<field name="VAR">playing</field>
+</block>
+</value>
+<value name="B">
+<shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
+<block type="logic_operation">
+<field name="OP">OR</field>
+<value name="A">
+<shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
+<block type="variables_get">
+<field name="VAR">pausePending</field>
+</block>
+</value>
+<value name="B">
+<shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
+<block type="variables_get">
+<field name="VAR">shopPending</field>
+</block>
+</value>
+</block>
+</value>
+</block>
+</value>
 <statement name="DO0">
-<block id="]4_;nJBTrrnk6y7ghS7W" type="variables_set">
+<block id="T9!BF2NMduEJGx}8)?qp" type="variables_set">
 <field name="VAR">towPending</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -6613,7 +6655,7 @@
 </block>
 </value>
 <next>
-<block id="pge?+w7Mi}^GE~3bmQ_2" type="music_playable_play">
+<block id="@|Ux:T)oj`!.?v;8kcE_" type="music_playable_play">
 <field name="playbackMode">music.PlaybackMode.InBackground</field>
 <value name="toPlay">
 <shadow type="music_melody_playable">
@@ -6621,7 +6663,7 @@
 </shadow>
 </value>
 <next>
-<block id="QWi~7g[TT[.S6C`6oF6|" type="game_show_long_text">
+<block id="y=_JJ+WZp=Vt/9|EyCfh" type="game_show_long_text">
 <field name="layout">DialogLayout.Bottom</field>
 <value name="str">
 <shadow type="text">
@@ -6629,7 +6671,7 @@
 </shadow>
 </value>
 <next>
-<block id="7K6:#28VQ_O|q^sQ(-?%" type="variables_set">
+<block id="Z;BzbI.mO]|zx-h%@3E_" type="variables_set">
 <field name="VAR">haul</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -6655,7 +6697,7 @@
 </block>
 </value>
 <next>
-<block id="[j2Cv,G5y;dM65_La!%z" type="variables_set">
+<block id=")bR_Ed);nZ*idjE8j4pH" type="variables_set">
 <field name="VAR">haulValue</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -6681,7 +6723,7 @@
 </block>
 </value>
 <next>
-<block id="VoJQlerh0xCo4B{,,DWU" type="variables_set">
+<block id="BK,2%ZVljNS4tf-~`aGM" type="variables_set">
 <field name="VAR">atBarn</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -6690,18 +6732,40 @@
 </block>
 </value>
 <next>
-<block id="+9s_dO#v6^1XhbWJZJ`L" type="function_call">
+<block id="chq0kT;7Sd~#D6SE9?J$" type="function_call">
 <mutation name="park" >
-<arg name="x" type="number" id="f0pmaiatzykcfnleggwj" />
+<arg name="x" type="number" id="efrl21scqgzduo8x638q" />
 </mutation>
-<value name="f0pmaiatzykcfnleggwj">
+<value name="efrl21scqgzduo8x638q">
 <shadow type="math_number">
 <field name="NUM">56</field>
 </shadow>
 </value>
 <next>
-<block id="MBfRYt{*CMo(_4.[TDcL" type="function_call">
+<block id="dK3Xr-29eik,W`Y.N{97" type="function_call">
 <mutation name="resumePlay" />
+<next>
+<block id="0,7mqu^9ekmlMNcP?i:9" type="variables_set">
+<field name="VAR">shopPending</field>
+<value name="VALUE">
+<shadow type="math_number"><field name="NUM">0</field></shadow>
+<block type="logic_boolean">
+<field name="BOOL">FALSE</field>
+</block>
+</value>
+<next>
+<block id="gSZqU1c;uMSY$=.mrn[-" type="variables_set">
+<field name="VAR">pausePending</field>
+<value name="VALUE">
+<shadow type="math_number"><field name="NUM">0</field></shadow>
+<block type="logic_boolean">
+<field name="BOOL">FALSE</field>
+</block>
+</value>
+</block>
+</next>
+</block>
+</next>
 </block>
 </next>
 </block>
@@ -6719,8 +6783,51 @@
 </next>
 </block>
 </statement>
+<statement name="DO1">
+<block id="IMwhzizgw$GY`pFzX=-|" type="controls_if">
+<mutation elseif="0" else="1" />
+<value name="IF0">
+<shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
+<block type="variables_get">
+<field name="VAR">pausePending</field>
+</block>
+</value>
+<statement name="DO0">
+<block id="(~Ofg-K)-VjAoc:gZ|lc" type="function_call">
+<mutation name="pauseMenu" />
+</block>
+</statement>
+<statement name="ELSE">
+<block id="Da#}W7;@}~@/D%`$-g3p" type="function_call">
+<mutation name="shop" />
+</block>
+</statement>
 <next>
-<block id="TR1l`t@%qAbR^q2:wZ^H" type="device_pause">
+<block id="q2pqD+X~@^(+pCxJZ#q~" type="variables_set">
+<field name="VAR">shopPending</field>
+<value name="VALUE">
+<shadow type="math_number"><field name="NUM">0</field></shadow>
+<block type="logic_boolean">
+<field name="BOOL">FALSE</field>
+</block>
+</value>
+<next>
+<block id="eE8aaN2|MbBK/c4}L427" type="variables_set">
+<field name="VAR">pausePending</field>
+<value name="VALUE">
+<shadow type="math_number"><field name="NUM">0</field></shadow>
+<block type="logic_boolean">
+<field name="BOOL">FALSE</field>
+</block>
+</value>
+</block>
+</next>
+</block>
+</next>
+</block>
+</statement>
+<next>
+<block id="[%7gy!Tf+BWlJN`TY9@@" type="device_pause">
 <value name="pause">
 <shadow type="timePicker">
 <field name="ms">50</field>
@@ -6730,13 +6837,13 @@
 </next>
 </block>
 </statement>
-<comment pinned="false">Out of fuel. The story box can&#39;t be opened from a timer&#44; so it waits for this loop.</comment>
+<comment pinned="false">Menus and story boxes open from this loop&#44; never from a timer or a button event.&#10;MakeCode saves up presses while a button event is busy&#44; so a shop opened&#10;from the A event would see the A that closed it and open again&#44; forever.</comment>
 </block>
-<block id="`iB6]PM|KhMMA{s%XCS$" type="function_definition">
+<block id="i:F#xaHS,?[GP{tcgj:=" type="function_definition">
 <mutation name="drawHud" >
 </mutation>
 <statement name="STACK">
-<block id="t|a_ql5#m2IhN?1d6tP~" type="variables_set">
+<block id="vCbAxm2w8J=s;Oaa+nQ[" type="variables_set">
 <field name="VAR">width</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -6765,7 +6872,7 @@
 </value>
 <value name="B">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
-<block id="O@u7z8NG#SO09)+ISN*b" type="function_call_output">
+<block id="1eftap9|;w?_SD@6JYet" type="function_call_output">
 <mutation name="tankSize" />
 </block>
 </value>
@@ -6774,7 +6881,7 @@
 </block>
 </value>
 <next>
-<block id="]V,td{g3Bu%{$SVkr2s%" type="variables_set">
+<block id=":IeTx1M1:3_`.HwuJ[(R" type="variables_set">
 <field name="VAR">colour</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -6782,7 +6889,7 @@
 </shadow>
 </value>
 <next>
-<block id="+o-{y[EtKJ4l?ms;z#O}" type="controls_if">
+<block id="UyopzXc}F9iNNpY}bOIL" type="controls_if">
 <mutation elseif="1" else="0" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -6819,7 +6926,7 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="ogyO@EcEnE6Bf.[Y/u]e" type="variables_set">
+<block id="OsF2#$;9:)uTO(Y7p3W%" type="variables_set">
 <field name="VAR">colour</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -6829,7 +6936,7 @@
 </block>
 </statement>
 <statement name="DO1">
-<block id="Tx^(#Tf8LAMGhO`t.9L6" type="variables_set">
+<block id="/xx}t]94#Hq.rdFmrY^Q" type="variables_set">
 <field name="VAR">colour</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -6839,7 +6946,7 @@
 </block>
 </statement>
 <next>
-<block id="GjbZYbi3XvAAs_WGY1}6" type="variables_set">
+<block id="kZbBTbTyu7%cad,D)O]i" type="variables_set">
 <field name="VAR">inches</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -6914,7 +7021,7 @@
 </block>
 </value>
 <next>
-<block id="~%O~GC_O+nGwO+6@w-ge" type="Image_fill">
+<block id="jVM76(tOx=AZ4=n_+#Is" type="Image_fill">
 <value name="picture">
 <shadow type="variables_get">
 <field name="VAR">hudPicture</field>
@@ -6926,7 +7033,7 @@
 </shadow>
 </value>
 <next>
-<block id="?f8q6P3SI#j@]BnptxJg" type="Image_fillRect">
+<block id="07m,HJIm7k;2W=ll[+D," type="Image_fillRect">
 <value name="picture">
 <shadow type="variables_get">
 <field name="VAR">hudPicture</field>
@@ -6958,7 +7065,7 @@
 </shadow>
 </value>
 <next>
-<block id="t~e|+n|$OgX.Wdk)K-g2" type="Image_fillRect">
+<block id="tg1ua.0Dmr(={ME5Yuf9" type="Image_fillRect">
 <value name="picture">
 <shadow type="variables_get">
 <field name="VAR">hudPicture</field>
@@ -6991,13 +7098,13 @@
 </block>
 </value>
 <next>
-<block id="H;4A.uRX[{`]n.Ppy`g~" type="typescript_statement">
+<block id="tKE%cW|{bU7OQknU:9M)" type="typescript_statement">
 <mutation numlines="1" line0="hudPicture.print&#40;haul &#43; &#34;&#47;&#34; &#43; hopperSize&#40;&#41;&#44; 44&#44; 1&#44; 12&#41;" />
 <next>
-<block id="*RN*q+e~+9Y;ZsVl3`hu" type="typescript_statement">
+<block id="t|cN=gN{k~m`U`K1xgt9" type="typescript_statement">
 <mutation numlines="1" line0="hudPicture.print&#40;&#34;$&#34; &#43; money&#44; 80&#44; 1&#44; 10&#41;" />
 <next>
-<block id="z|7C*U)Lp`6(BB(srx)y" type="typescript_statement">
+<block id="TN$}r6bSkHV^2+(OKZoT" type="typescript_statement">
 <mutation numlines="1" line0="hudPicture.print&#40;inches &#43; &#34; in&#34;&#44; 122&#44; 1&#44; 1&#41;" />
 </block>
 </next>
@@ -7021,14 +7128,14 @@
 </statement>
 <comment pinned="false">&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#10;PICTURES&#10;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#61;&#10;Along the top&#58; fuel gauge&#44; hopper&#44; money and depth</comment>
 </block>
-<block id="]{kB#9!veL~^kEe{^R;/" type="gameinterval">
+<block id="k4~VbTxMaq+C|#*sob+*" type="gameinterval">
 <value name="period">
 <shadow type="timePicker">
 <field name="ms">150</field>
 </shadow>
 </value>
 <statement name="HANDLER">
-<block id=";so[95#c95~B*6E6e1FJ" type="variables_change">
+<block id=")P3!hgQvx8S1,85*knag" type="variables_change">
 <field name="VAR">frame</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -7036,10 +7143,10 @@
 </shadow>
 </value>
 <next>
-<block id="yZzZ]5rSEB}B?h6aPNH6" type="function_call">
+<block id="YTUi/yRCIc6_tTV7l7%/" type="function_call">
 <mutation name="stopBuzz" />
 <next>
-<block id="39c)(m6{Oh]EyojP)]E@" type="controls_if">
+<block id="aNn9p6#:U9h,cbS+x{Ss" type="controls_if">
 <mutation elseif="0" else="0" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -7048,7 +7155,7 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="HN})CGMun/=tuVDzb[-[" type="function_call">
+<block id="wcGTgI`pG6KgYvZMlcwM" type="function_call">
 <mutation name="drawHud" />
 </block>
 </statement>
@@ -7059,9 +7166,9 @@
 </block>
 </statement>
 </block>
-<block id="QmZ+[Ao~b/ahCXzjak/9" type="gameupdate">
+<block id="N?4.5w9$iVw04[NxcYa-" type="gameupdate">
 <statement name="HANDLER">
-<block id="!q+{8/.F4X,_g|^%,U=w" type="controls_if">
+<block id="0S~7=sHX7a3f/}xAQ}GY" type="controls_if">
 <mutation elseif="1" else="0" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -7092,7 +7199,7 @@
 </block>
 </value>
 <statement name="DO0">
-<block id="-vd.Em.f6vchk3ko]4DJ" type="variables_set">
+<block id="o=5V:zg*~4KZscQ(-:?_" type="variables_set">
 <field name="VAR">pose</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -7102,7 +7209,7 @@
 </block>
 </statement>
 <statement name="DO1">
-<block id="!pqCZ,rkktWgUPRiHr3u" type="variables_set">
+<block id="//}O-a7HCJdOynmt29Kn" type="variables_set">
 <field name="VAR">pose</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -7112,7 +7219,7 @@
 </block>
 </statement>
 <next>
-<block id="3PNJ!}8o[3B{78J=$O]2" type="spritesetimage">
+<block id="G9FF/BNkpRHF4MhG[211" type="spritesetimage">
 <value name="sprite">
 <block type="variables_get">
 <field name="VAR">rigLook</field>
@@ -7135,7 +7242,7 @@
 </block>
 </value>
 <next>
-<block id="i3:{%Z?$?.hIs6QizQcj" type="spritesetpos">
+<block id="*,4wGR7Y2jAZy*AQkF]E" type="spritesetpos">
 <value name="sprite">
 <block type="variables_get">
 <field name="VAR">rigLook</field>
@@ -7175,7 +7282,7 @@
 </block>
 </value>
 <next>
-<block id="1/{U5aWS$o9LVw_R`bwU" type="controls_if">
+<block id="ycm(N86l/{X[PJg0.IB6" type="controls_if">
 <mutation elseif="0" else="0" />
 <value name="IF0">
 <shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
@@ -7207,7 +7314,7 @@
 </block>
 </value>
 <statement name="DO0">
-<block id=")PoX`0b7j/uApMC@uX9]" type="Sprite_blockCombine_change">
+<block id="H8:l^gx|r`]CM0@Yc#p[" type="Sprite_blockCombine_change">
 <field name="property">Sprite.x&#64;set</field>
 <value name="mySprite">
 <block type="variables_get">
@@ -7243,22 +7350,22 @@
 </block>
 <block id="xRRgvHNlG#rZ^u`HECiY" type="pxt-on-start">
 <statement name="HANDLER">
-<block id="viVQYu1rWM}w-_4R22]6" type="typescript_statement">
+<block id="!NNx+{G`xvAr-V4-v7)(" type="typescript_statement">
 <mutation declaredvars="hudPicture" numlines="1" line0="let hudPicture&#58; Image &#61; null" />
 <next>
-<block id="h/sO?L5f5u}uw[}hb(3F" type="typescript_statement">
+<block id="GN5#Vrev?HP-M/@aGIRd" type="typescript_statement">
 <mutation declaredvars="haul" numlines="1" line0="let haul &#61; 0" />
 <next>
-<block id="R}s0%#;Iv,#1@8-Kz{8r" type="typescript_statement">
+<block id="%AzOC:tZx#twVh9:qX4E" type="typescript_statement">
 <mutation declaredvars="money" numlines="1" line0="let money &#61; 0" />
 <next>
-<block id="tr_ABZuVC.kF3xYR8;W]" type="typescript_statement">
+<block id="itn3TL^JEAF~a)|B5:tu" type="typescript_statement">
 <mutation declaredvars="motor" numlines="1" line0="let motor&#58; DigitalInOutPin &#61; null" />
 <next>
-<block id="AY+1:_qa8WOV03Uwf^,2" type="typescript_statement">
+<block id="NAP1%#2Ia^v5fN61^|Ld" type="typescript_statement">
 <mutation declaredvars="wobble" numlines="1" line0="let wobble &#61; 0" />
 <next>
-<block id="4d-}@lHayj_JstY1qec_" type="variables_set">
+<block id="PEU`+X0zT9rMtE(rdtYS" type="variables_set">
 <field name="VAR">DRIVE_SPEED</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -7266,7 +7373,7 @@
 </shadow>
 </value>
 <next>
-<block id="ieoLP(Rq2ef5]4YghO?v" type="variables_set">
+<block id="@[EriH,[=+uM^7DiRLKS" type="variables_set">
 <field name="VAR">FLY_SPEED</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -7274,7 +7381,7 @@
 </shadow>
 </value>
 <next>
-<block id="N-wXpi4,2v(HQxFp};Tq" type="variables_set">
+<block id="E)KcJgc_D,{:y/!Z`3^q" type="variables_set">
 <field name="VAR">GRAVITY</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -7282,7 +7389,7 @@
 </shadow>
 </value>
 <next>
-<block id=":u[?`SLMk]IV8OtnG~(3" type="variables_set">
+<block id="VTM5g+Qj$fqmZ,?b,gzW" type="variables_set">
 <field name="VAR">START_TANK</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -7290,7 +7397,7 @@
 </shadow>
 </value>
 <next>
-<block id="WI?H!bWuWCIuHQ8,N[9p" type="variables_set">
+<block id="usP}Z*$9(pq^hi3F]3eq" type="variables_set">
 <field name="VAR">TANK_STEP</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -7298,7 +7405,7 @@
 </shadow>
 </value>
 <next>
-<block id="6$-IO:[fD0GmJ[##qD[P" type="variables_set">
+<block id="5Y8_m0#O-:cm;3cz115^" type="variables_set">
 <field name="VAR">START_HOPPER</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -7306,7 +7413,7 @@
 </shadow>
 </value>
 <next>
-<block id="dBj0#g%_wz-nhcONPo`f" type="variables_set">
+<block id="?^80UrFiQ|%;V~rP_VIk" type="variables_set">
 <field name="VAR">HOPPER_STEP</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -7314,7 +7421,7 @@
 </shadow>
 </value>
 <next>
-<block id="L+_NDg?cY$H;-axQ`rmV" type="variables_set">
+<block id="o.wou3sdj5iMIWk-FQc#" type="variables_set">
 <field name="VAR">GROUND_ROW</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -7322,7 +7429,7 @@
 </shadow>
 </value>
 <next>
-<block id="X:45z/rSAEl+k7=@CmSH" type="variables_set">
+<block id="-rEo45uJd|}ozolo^rlw" type="variables_set">
 <field name="VAR">CLAY_ROW</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -7330,7 +7437,7 @@
 </shadow>
 </value>
 <next>
-<block id="GpEN.BZ{B%#J.gmu%)]h" type="variables_set">
+<block id="FHzout$cf,g*iD]sLf_s" type="variables_set">
 <field name="VAR">STONY_ROW</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -7338,7 +7445,7 @@
 </shadow>
 </value>
 <next>
-<block id="n1q2i;;:9%Qr80hqG?ct" type="variables_set">
+<block id="5aEdloJ`$GJ11=[VB]^~" type="variables_set">
 <field name="VAR">ROCK_ROW</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -7346,7 +7453,7 @@
 </shadow>
 </value>
 <next>
-<block id="_=FH]Yyary@nVFc~u#mn" type="variables_set">
+<block id="0%(S;|({i?QtRE@Q2ptk" type="variables_set">
 <field name="VAR">SOIL_WORK</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -7410,7 +7517,7 @@
 </block>
 </value>
 <next>
-<block id="5vFq7g7E960L8N)Q2])P" type="variables_set">
+<block id="pECx/o+vVLA?$m/8!d@-" type="variables_set">
 <field name="VAR">SOIL_NAMES</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -7474,7 +7581,7 @@
 </block>
 </value>
 <next>
-<block id="UVRKv;r4|akzX(A#E.|P" type="variables_set">
+<block id="m`~Z=`Bx69B^4%HfPn]0" type="variables_set">
 <field name="VAR">SOIL_VALUES</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -7538,7 +7645,7 @@
 </block>
 </value>
 <next>
-<block id="Jpkao#2NuK0jkKq2mlw`" type="variables_set">
+<block id="B:?dSr,)(-tq`|O`#Kak" type="variables_set">
 <field name="VAR">BIT_NAMES</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -7567,7 +7674,7 @@
 </block>
 </value>
 <next>
-<block id="y@D8,Qzc`HF,W2x0Imeg" type="variables_set">
+<block id="S}/mXTAtdlN8W0L:_WYM" type="variables_set">
 <field name="VAR">soilTiles</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -7631,7 +7738,7 @@
 </block>
 </value>
 <next>
-<block id="8RB35R)gW}hLvO8fvqpf" type="variables_set">
+<block id="[5A83,asWbFI6V,cb@wW" type="variables_set">
 <field name="VAR">vibrationOn</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -7640,7 +7747,7 @@
 </block>
 </value>
 <next>
-<block id="-42$%yrxTk{e7=hL(HPW" type="variables_set">
+<block id="l=pS98Ngv)Q|dU~q$r(=" type="variables_set">
 <field name="VAR">fuel</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -7648,7 +7755,7 @@
 </shadow>
 </value>
 <next>
-<block id="u^D?Qq5FJY|rBp*/##%$" type="variables_set">
+<block id="N^skd}K$+@Nq(=G/RH@S" type="variables_set">
 <field name="VAR">facingRight</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -7657,7 +7764,7 @@
 </block>
 </value>
 <next>
-<block id="xMNo6$J#-eLr`6bP!GEJ" type="variables_set">
+<block id="o,aze!1{Tvbr,8_]JHKq" type="variables_set">
 <field name="VAR">digColumn</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -7665,7 +7772,7 @@
 </shadow>
 </value>
 <next>
-<block id="G0Zk*dYv_]~fYeL?rXgL" type="variables_set">
+<block id="c5LXo},s!v;8s:?J{^:1" type="variables_set">
 <field name="VAR">digRow</field>
 <value name="VALUE">
 <shadow type="math_number">
@@ -7673,14 +7780,14 @@
 </shadow>
 </value>
 <next>
-<block id="6zpT+H4*+Jr0L82s3*r8" type="gamesetbackgroundcolor">
+<block id="fmgWk!*fV;9a/fn#u4x|" type="gamesetbackgroundcolor">
 <value name="color">
 <shadow type="colorindexpicker">
 <field name="index">3</field>
 </shadow>
 </value>
 <next>
-<block id="KJ=f.)2OK=@@MWMXAJ78" type="variables_set">
+<block id=":Y@I2t8;598Gfl.[t|C7" type="variables_set">
 <field name="VAR">leftRig</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -7694,14 +7801,14 @@
 </block>
 </value>
 <next>
-<block id="8pQWB*SvO[BKU2f?vyE^" type="Image_flipX">
+<block id="68tQHtyJhLnK9xC!95n~" type="Image_flipX">
 <value name="picture">
 <shadow type="variables_get">
 <field name="VAR">leftRig</field>
 </shadow>
 </value>
 <next>
-<block id=":3QAkUFxQNIQ*[MyfkbL" type="variables_set">
+<block id="?YlC?wtkKES2RBU)$/ld" type="variables_set">
 <field name="VAR">rigPictures</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -7725,7 +7832,7 @@
 </block>
 </value>
 <next>
-<block id="D(=,1/$F6@`wTLUIL`kf" type="variables_set">
+<block id="t(S_u}1V?o]J*:Lhv6j$" type="variables_set">
 <field name="VAR">barn</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -7743,7 +7850,7 @@
 </block>
 </value>
 <next>
-<block id="_Bs^,tR2l9TfJ[Ne~a%S" type="spritesetsetflag">
+<block id="[:zO1jR#]dpvtmlMf]JI" type="spritesetsetflag">
 <field name="flag">SpriteFlag.Ghost</field>
 <value name="sprite">
 <block type="variables_get">
@@ -7756,7 +7863,7 @@
 </shadow>
 </value>
 <next>
-<block id="-Vv^qeTVlM#}[G%kLkP=" type="Sprite_blockCombine_set">
+<block id="U[6D5K#@Hz]O!@vT`4vK" type="Sprite_blockCombine_set">
 <field name="property">Sprite.scale&#64;set</field>
 <value name="mySprite">
 <block type="variables_get">
@@ -7769,7 +7876,7 @@
 </shadow>
 </value>
 <next>
-<block id="%*sQ^:}{5H_aR*l%~XNB" type="spritesetpos">
+<block id="WxyvFm9ts~%aYO9vzA_k" type="spritesetpos">
 <value name="sprite">
 <block type="variables_get">
 <field name="VAR">barn</field>
@@ -7809,7 +7916,7 @@
 </block>
 </value>
 <next>
-<block id="$rl3#HmISb^N+G6{F,5k" type="variables_set">
+<block id="38!0rJ-PYi;@+aCZ%vD$" type="variables_set">
 <field name="VAR">bodyPicture</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -7827,7 +7934,7 @@
 </block>
 </value>
 <next>
-<block id="%{;uja|++4{xFWg.ljwj" type="Image_fill">
+<block id="7`PJ%GE*E:hK9R|4~?}p" type="Image_fill">
 <value name="picture">
 <shadow type="variables_get">
 <field name="VAR">bodyPicture</field>
@@ -7839,7 +7946,7 @@
 </shadow>
 </value>
 <next>
-<block id="P4aTB0^X01bYoA1C|%+C" type="variables_set">
+<block id="%oc(/QY]$rQfm2]%=E#`" type="variables_set">
 <field name="VAR">rig</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -7858,7 +7965,7 @@
 </block>
 </value>
 <next>
-<block id="I%G5|NRf#m=Fr:FOiNm`" type="spritesetsetflag">
+<block id="kc$|@g/X/02qouKqN;n]" type="spritesetsetflag">
 <field name="flag">SpriteFlag.Invisible</field>
 <value name="sprite">
 <block type="variables_get">
@@ -7871,7 +7978,7 @@
 </shadow>
 </value>
 <next>
-<block id="7q,Hif+x`TMAp*00bZb/" type="variables_set">
+<block id="s85LCje,JR|{Ptn0F;[6" type="variables_set">
 <field name="VAR">rigLook</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -7899,7 +8006,7 @@
 </block>
 </value>
 <next>
-<block id="XX]*p02jG9sw+FCD;.*}" type="spritesetsetflag">
+<block id="W|s{PgD*wy@y9[:.y7p#" type="spritesetsetflag">
 <field name="flag">SpriteFlag.Ghost</field>
 <value name="sprite">
 <block type="variables_get">
@@ -7912,7 +8019,7 @@
 </shadow>
 </value>
 <next>
-<block id="m+IpNw)B(.?{OZi+;.|G" type="Sprite_blockCombine_set">
+<block id="`v.iIw}y/r-GwK:$_@O[" type="Sprite_blockCombine_set">
 <field name="property">Sprite.z</field>
 <value name="mySprite">
 <block type="variables_get">
@@ -7925,7 +8032,7 @@
 </shadow>
 </value>
 <next>
-<block id="Wy])];123yq_p_9J6-i0" type="variables_set">
+<block id="_K|8ylqdT_]kgLm(-O]0" type="variables_set">
 <field name="VAR">talker</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -7953,7 +8060,7 @@
 </block>
 </value>
 <next>
-<block id="G%l~Pe$SJK]1SMq^3Lk." type="spritesetsetflag">
+<block id="O}7)(P;]=I=*L0+e7{|a" type="spritesetsetflag">
 <field name="flag">SpriteFlag.RelativeToCamera</field>
 <value name="sprite">
 <block type="variables_get">
@@ -7966,7 +8073,7 @@
 </shadow>
 </value>
 <next>
-<block id="eIV%.B]:MTv@KnX1{+)G" type="spritesetsetflag">
+<block id="w1H1xbC[rj59eB3ALzcL" type="spritesetsetflag">
 <field name="flag">SpriteFlag.Ghost</field>
 <value name="sprite">
 <block type="variables_get">
@@ -7979,7 +8086,7 @@
 </shadow>
 </value>
 <next>
-<block id="hPsn1~CiFp#-|:0iW@V0" type="spritesetpos">
+<block id="R;v70R)u}nC5JdZfWQX+" type="spritesetpos">
 <value name="sprite">
 <block type="variables_get">
 <field name="VAR">talker</field>
@@ -7996,7 +8103,7 @@
 </shadow>
 </value>
 <next>
-<block id="8]]B)JR$ots2gEsGMvbW" type="Sprite_blockCombine_set">
+<block id="k1ly9jS6afE1wOgv4QIu" type="Sprite_blockCombine_set">
 <field name="property">Sprite.z</field>
 <value name="mySprite">
 <block type="variables_get">
@@ -8009,7 +8116,7 @@
 </shadow>
 </value>
 <next>
-<block id="dWdb$kuSt9smK`h#_]Xn" type="variables_set">
+<block id=")QpqKUj4O1ahm4cAguMG" type="variables_set">
 <field name="VAR">hudPicture</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -8027,7 +8134,7 @@
 </block>
 </value>
 <next>
-<block id="[ZHCc#@;#p(i?j@3vCQV" type="variables_set">
+<block id="qe:(0@)K:%IwU7PW]gGg" type="variables_set">
 <field name="VAR">hud</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -8046,7 +8153,7 @@
 </block>
 </value>
 <next>
-<block id="n)Cmy1CvjpM*O~JZqt:c" type="spritesetsetflag">
+<block id="XkiS.Nug^nX$,[WdpJ_~" type="spritesetsetflag">
 <field name="flag">SpriteFlag.RelativeToCamera</field>
 <value name="sprite">
 <block type="variables_get">
@@ -8059,7 +8166,7 @@
 </shadow>
 </value>
 <next>
-<block id="V`hTT8j!%zz%9gK(l@IE" type="spritesetsetflag">
+<block id="yj#Wt[4EH!/q;:nAQUk-" type="spritesetsetflag">
 <field name="flag">SpriteFlag.Ghost</field>
 <value name="sprite">
 <block type="variables_get">
@@ -8072,7 +8179,7 @@
 </shadow>
 </value>
 <next>
-<block id="pq|HU`5GTiA#+GxRSx$n" type="spritesetpos">
+<block id="(NcFBisLy!QAM[{=r~SR" type="spritesetpos">
 <value name="sprite">
 <block type="variables_get">
 <field name="VAR">hud</field>
@@ -8089,7 +8196,7 @@
 </shadow>
 </value>
 <next>
-<block id="U9.D$s#A?-noed(sb]^f" type="Sprite_blockCombine_set">
+<block id="?6~.5G7s2t#9V.qz#rL{" type="Sprite_blockCombine_set">
 <field name="property">Sprite.z</field>
 <value name="mySprite">
 <block type="variables_get">
@@ -8102,7 +8209,7 @@
 </shadow>
 </value>
 <next>
-<block id="A*[/9G,1{ohb^rE*0Ud/" type="variables_set">
+<block id="MAetB#OA.v[2|Z4={+(v" type="variables_set">
 <field name="VAR">logo</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -8120,7 +8227,7 @@
 </block>
 </value>
 <next>
-<block id="7:0/]BUA0Bjq2gV_p%9-" type="spritesetsetflag">
+<block id="92:=$^Z{~VKZh!d`/@R@" type="spritesetsetflag">
 <field name="flag">SpriteFlag.RelativeToCamera</field>
 <value name="sprite">
 <block type="variables_get">
@@ -8133,7 +8240,7 @@
 </shadow>
 </value>
 <next>
-<block id="J+=t!NHw5fJIc(zcpbm6" type="spritesetsetflag">
+<block id="oj-uF8svwpRkY!^Bl|9b" type="spritesetsetflag">
 <field name="flag">SpriteFlag.Ghost</field>
 <value name="sprite">
 <block type="variables_get">
@@ -8146,7 +8253,7 @@
 </shadow>
 </value>
 <next>
-<block id=";ZbZ`.qwbh9NWVr6.jK~" type="spritesetpos">
+<block id="uD5/O8}?RR`C`/Za_BlH" type="spritesetpos">
 <value name="sprite">
 <block type="variables_get">
 <field name="VAR">logo</field>
@@ -8163,7 +8270,7 @@
 </shadow>
 </value>
 <next>
-<block id="!e4PPYB=l=!W4]c;_eUB" type="Sprite_blockCombine_set">
+<block id="3yz/ToxAy`w@0o()nQCm" type="Sprite_blockCombine_set">
 <field name="property">Sprite.scale&#64;set</field>
 <value name="mySprite">
 <block type="variables_get">
@@ -8176,7 +8283,7 @@
 </shadow>
 </value>
 <next>
-<block id="X(nv%4QOtP)VKLj^WqP+" type="variables_set">
+<block id="EXb}JWoQiw7g6~Vp(ogf" type="variables_set">
 <field name="VAR">subtitle</field>
 <value name="VALUE">
 <shadow type="math_number"><field name="NUM">0</field></shadow>
@@ -8194,7 +8301,7 @@
 </block>
 </value>
 <next>
-<block id="%zz^Ucir8EeoIkqbl6M1" type="spritesetsetflag">
+<block id="5JF2=*_,:kzIyu29YO/9" type="spritesetsetflag">
 <field name="flag">SpriteFlag.RelativeToCamera</field>
 <value name="sprite">
 <block type="variables_get">
@@ -8207,7 +8314,7 @@
 </shadow>
 </value>
 <next>
-<block id="XM$Hz3C2D/.XhIe%`L`t" type="spritesetsetflag">
+<block id="[[IvK/mrYr3/=;e}Zgu2" type="spritesetsetflag">
 <field name="flag">SpriteFlag.Ghost</field>
 <value name="sprite">
 <block type="variables_get">
@@ -8220,7 +8327,7 @@
 </shadow>
 </value>
 <next>
-<block id=",ybFL25^r8{A!+|M/O-Z" type="spritesetpos">
+<block id="wCaHDd-oJ}uet/uu|IS`" type="spritesetpos">
 <value name="sprite">
 <block type="variables_get">
 <field name="VAR">subtitle</field>
@@ -8237,10 +8344,10 @@
 </shadow>
 </value>
 <next>
-<block id="-Af-(GlB2L1Khq_r{l!a" type="function_call">
+<block id="y}=BaVUqi}P`[;:k`EQI" type="function_call">
 <mutation name="loadVibration" />
 <next>
-<block id="`m66:)N{y#c$uxHP3X`N" type="function_call">
+<block id="eXz|oqA;t+0ClNisLT!:" type="function_call">
 <mutation name="mainMenu" />
 </block>
 </next>

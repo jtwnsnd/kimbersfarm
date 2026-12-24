@@ -26,6 +26,11 @@ MakeCode hardware `hw---stm32f401`, 160x120 screen, 16 colours). **Read it befor
 - `updateDangers` (150 ms timer) handles falling sand, swelling clay and moles from short queues
   (`fallTimes`, `swellTimes`, ...). It never scans the whole map.
 - `CLUES` has 8 questions per site. `ANSWERS` has 3 per question, the right one first, 12 letters at most.
+- `buildLedges()` lays the storm's rock ledges over the painted soil and keeps their rows and gaps in `ledgeRows`
+  and `ledgeGaps`. Each gap is 5 to 9 columns from the last. In the storm no bit breaks rock, sand hangs longer
+  and settles after one drop (the ledges force her under it), and `surgeSteps` counts 50 ms steps to the next surge.
+- Storm balance was set with an autopilot that finds the gaps and throws clods: about 3 minutes, 4 layers. Holding
+  DOWN must die in layer 1 or 2.
 - The storm uses its own gear. `leaveStorm()` puts the story gear back, so call it before saving anything.
 - Menus and story boxes open only from the `forever` loop, through the `...Pending` flags. Never open one
   from a timer or a button event: MakeCode queues presses while a button event is busy, so the A that closes
@@ -60,7 +65,7 @@ node tools/check_blocks.js   # checks main.ts still converts to Blocks; lists gr
 - Never hand-edit `images.g.*` or `tilemap.g.*`. Rerun `build_assets.py` after changing art, maps or
   tile-drawing code, or after using a new image or tile name in `main.ts`.
 - After changing `main.ts`, run `check_blocks.js` and copy `built/main.decompiled.blocks` to `main.blocks`.
-- Expected grey blocks: 54 (mostly `settings`, `print` and `fillRect` lines, brightness, volume and the motor pin).
+- Expected grey blocks: 60 (mostly `settings`, `print` and `fillRect` lines, brightness, volume and the motor pin).
 - There are no unit tests or linter. Run both check scripts after every change. They don't play the game: a
   clean conversion doesn't mean the Blocks version behaves like `main.ts`.
 - After adding a dependency to `pxt.json`, run the `pxt install --hw stm32f401` one-liner from guide

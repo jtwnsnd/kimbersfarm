@@ -33,7 +33,16 @@ have rules out one wrong answer. Win or tie to move on.
 
 ## Dust Storm
 
-Beating the Baron unlocks an endless mode. Dig down before the storm catches you, grab fuel cans, and pick an
-upgrade after every layer. The game remembers your best score.
+Beating the Baron unlocks an endless mode. Dig down before the storm catches you:
+
+- **Rock ledges** cross the whole map, and no bit can break them. Each has one gap. Press **A** and Doug points
+  the way.
+- **Moles** come after you when you get close. Throw clods at them.
+- **Surges:** from layer 2, the storm sometimes rushes down. You get 2 seconds of warning, so keep a good lead.
+- **Streaks:** grab finds quickly one after another for up to 5 times the points.
+- **Fuel cans** keep the rig running.
+
+Clearing a layer patches up the rig and lets you pick an upgrade. The storm gets a little faster every time. The
+game remembers your best score.
 
 Your progress is saved when the console is switched off. **RESET GAME** in the settings clears it.

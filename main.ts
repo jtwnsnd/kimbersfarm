@@ -29,6 +29,12 @@ let CONTEST_SECONDS = 20
 // how often each rival gets a question right, out of 100
 let RIVAL_SKILL = [50, 60, 70]
 let VACUUM_HEALTH = 6
+// The Dust Storm: its speed, how much faster each layer makes it, seconds between
+// surges, and how long a streak of finds lasts
+let STORM_START = 8
+let STORM_GAIN = 2
+let SURGE_SECONDS = 20
+let STREAK_SECONDS = 4
 // The first row of soil and of bedrock. One tile is 2 inches of soil.
 let GROUND_ROW = 4
 let ROCK_ROW = 43
@@ -120,6 +126,13 @@ let stratum = 0
 let stormBottom = 0
 let stormSpeed = 0
 let stormPoints = 0
+// counts down in 50 ms steps to the next surge, then below 0 while it lasts
+let surgeSteps = 0
+let streak = 0
+let streakUntil = 0
+// rows of solid rock, and the first of the 2 columns of the gap in each
+let ledgeRows: number[] = []
+let ledgeGaps: number[] = []
 // Kimber's story gear is kept here while she's out in the storm
 let keptBit = 0
 let keptTank = 0
@@ -179,7 +192,7 @@ function loadProgress () {
     siteReached = readSaved("site", 1)
     noteCount = readSaved("notes", 0)
     beaten = readSaved("beaten", 0)
-    best = readSaved("best", 0)
+    best = readSaved("stormBest", 0)
     money = readSaved("money", 0)
     bitLevel = readSaved("bit", 0)
     tankLevel = readSaved("tank", 0)
@@ -190,7 +203,7 @@ function saveProgress () {
     settings.writeNumber("site", siteReached)
     settings.writeNumber("notes", noteCount)
     settings.writeNumber("beaten", beaten)
-    settings.writeNumber("best", best)
+    settings.writeNumber("stormBest", best)
     settings.writeNumber("money", money)
     settings.writeNumber("bit", bitLevel)
     settings.writeNumber("tank", tankLevel)
@@ -533,6 +546,7 @@ function freezePlay () {
     sprites.destroyAllSpritesOfKind(SpriteKind.DustBall)
     for (let mole of sprites.allOfKind(SpriteKind.Enemy)) {
         mole.vx = 0
+        mole.vy = 0
     }
     if (mode == "boss" && vacuum) {
         vacuum.vy = 0
@@ -583,6 +597,8 @@ function clearThings () {
     swellColumns = []
     swellRows = []
     swellTimes = []
+    ledgeRows = []
+    ledgeGaps = []
 }
 
 function say (line: string) {
@@ -709,6 +725,49 @@ function paintSoil () {
     }
 }
 
+// Rock shelves across the whole map, each with a gap well to the side of the last one,
+// so nobody can dig straight down through a storm layer
+function buildLedges () {
+    let ledges = Math.min(5, 1 + stratum)
+    let gap = Math.floor(rig.x / 16)
+    for (let index13 = 1; index13 <= ledges; index13++) {
+        let ledgeRow = GROUND_ROW + Math.round(index13 * 42 / (ledges + 1))
+        let shift = randint(5, 9)
+        if (Math.percentChance(50)) {
+            shift = 0 - shift
+        }
+        if (gap + shift < 1 || gap + shift > 21) {
+            shift = 0 - shift
+        }
+        gap += shift
+        for (let column9 = 0; column9 <= 23; column9++) {
+            if (column9 != gap && column9 != gap + 1) {
+                tiles.setTileAt(tiles.getTileLocation(column9, ledgeRow), assets.tile`rock`)
+            }
+        }
+        ledgeRows.push(ledgeRow)
+        ledgeGaps.push(gap)
+    }
+}
+
+// Which way to the gap in the next ledge down?
+function gapLine (): string {
+    let hereColumn = Math.floor(rig.x / 16)
+    let hereRow = Math.floor(rig.y / 16)
+    let gapWords = "No more rock. DIG!"
+    for (let index14 = ledgeRows.length - 1; index14 >= 0; index14--) {
+        if (ledgeRows[index14] > hereRow) {
+            gapWords = "Gap: right below!"
+            if (hereColumn < ledgeGaps[index14]) {
+                gapWords = "Gap: " + (ledgeGaps[index14] - hereColumn) + " right"
+            } else if (hereColumn > ledgeGaps[index14] + 1) {
+                gapWords = "Gap: " + (hereColumn - ledgeGaps[index14] - 1) + " left"
+            }
+        }
+    }
+    return gapWords
+}
+
 // Which soil goes in this row? Now and then it's a find instead.
 function pickSoil (row: number, layerRow: number): number {
     let soil2 = SITE_SOILS[(recipe - 1) * 4]
@@ -721,7 +780,7 @@ function pickSoil (row: number, layerRow: number): number {
         soil2 = 5
     }
     let luck = randint(0, 99)
-    if (mode == "storm" && Math.percentChance(3)) {
+    if (mode == "storm" && Math.percentChance(4)) {
         soil2 = 14
     } else if (soil2 == 0 || soil2 == 11) {
         if (luck < 9) {
@@ -914,6 +973,13 @@ function dig (column3: number, row3: number) {
         if (mode == "site" && row3 == GROUND_ROW && column3 >= 1 && column3 <= 4) {
             digDirection = 0
             hint("Not under the barn!")
+        } else if (digSoil == 5 && mode == "storm") {
+            if (digDirection == 1) {
+                hint("Rock! " + gapLine())
+            } else {
+                hint("Solid rock!")
+            }
+            digDirection = 0
         } else if (digSoil == 5 && bitLevel < 3) {
             digDirection = 0
             hint("Bedrock! I need a DIAMOND bit.")
@@ -933,7 +999,12 @@ function dig (column3: number, row3: number) {
 
 function breakSoil (spot3: tiles.Location) {
     openTile(spot3)
-    loosenSand(digColumn, digRow - 1, 700)
+    if (mode == "storm") {
+        // time to get clear, because the ledges force her sideways under the sand
+        loosenSand(digColumn, digRow - 1, 1500)
+    } else {
+        loosenSand(digColumn, digRow - 1, 700)
+    }
     if (digSoil == 2 && recipe >= 3 && Math.percentChance(50)) {
         swellColumns.push(digColumn)
         swellRows.push(digRow)
@@ -965,8 +1036,19 @@ function openTile (spot4: tiles.Location) {
 
 function collect () {
     if (mode == "storm") {
-        stormPoints += SOIL_VALUES[digSoil]
-        talker.sayText("+" + SOIL_VALUES[digSoil], 800, false)
+        // finds in quick succession are worth more and more
+        if (game.runtime() < streakUntil) {
+            streak = Math.min(5, streak + 1)
+        } else {
+            streak = 1
+        }
+        streakUntil = game.runtime() + STREAK_SECONDS * 1000
+        stormPoints += SOIL_VALUES[digSoil] * streak
+        let points = "+" + SOIL_VALUES[digSoil]
+        if (streak > 1) {
+            points = points + " x" + streak
+        }
+        talker.sayText(points, 800, false)
         music.play(music.melodyPlayable(music.baDing), music.PlaybackMode.InBackground)
         shake(60)
     } else if (haul < hopperSize()) {
@@ -1016,6 +1098,8 @@ controller.A.onEvent(ControllerButtonEvent.Pressed, function () {
             }
             talker.sayText(words + sniffNote(), 3000, false)
         }
+    } else if (playing && mode == "storm") {
+        talker.sayText(gapLine(), 2000, false)
     }
 })
 
@@ -1072,7 +1156,34 @@ function hurt (line: string) {
 }
 
 function moleSpeed (): number {
-    return 14 + 4 * recipe
+    let speed = 14 + 4 * recipe
+    if (mode == "storm") {
+        speed = Math.min(40, 14 + 4 * stratum)
+    }
+    return speed
+}
+
+// It drops away and is gone
+function knockOut (mole4: Sprite) {
+    mole4.setKind(SpriteKind.Helper)
+    mole4.setFlag(SpriteFlag.Ghost, true)
+    mole4.setVelocity(0, 60)
+    mole4.lifespan = 600
+}
+
+// In the storm, moles that get close come after Kimber
+function huntRig (mole5: Sprite) {
+    let toX = rig.x - mole5.x
+    let toY = rig.y - mole5.y
+    mole5.vy = 0
+    if (Math.abs(toX) < 70 && Math.abs(toY) < 70) {
+        if (Math.abs(toX) > 4) {
+            mole5.vx = moleSpeed() * Math.sign(toX)
+        }
+        if (Math.abs(toY) > 4) {
+            mole5.vy = moleSpeed() * Math.sign(toY)
+        }
+    }
 }
 
 // Moles swim straight through the soil
@@ -1086,15 +1197,14 @@ function spawnMoles (count: number) {
 
 sprites.onOverlap(SpriteKind.Player, SpriteKind.Enemy, function (sprite, otherSprite) {
     hurt("Ow! MOLE!")
+    if (mode == "storm") {
+        knockOut(otherSprite)
+    }
 })
 
 sprites.onOverlap(SpriteKind.Projectile, SpriteKind.Enemy, function (sprite, otherSprite) {
     sprites.destroy(sprite)
-    // knocked out: it drops away and is gone
-    otherSprite.setKind(SpriteKind.Helper)
-    otherSprite.setFlag(SpriteFlag.Ghost, true)
-    otherSprite.setVelocity(0, 60)
-    otherSprite.lifespan = 600
+    knockOut(otherSprite)
     music.play(music.melodyPlayable(music.thump), music.PlaybackMode.InBackground)
 })
 
@@ -1145,6 +1255,9 @@ function updateDangers () {
         } else if (mole3.x > 372) {
             mole3.vx = 0 - moleSpeed()
         }
+        if (mode == "storm") {
+            huntRig(mole3)
+        }
         if (mole3.vx < 0) {
             mole3.setImage(molePictures[1])
         } else {
@@ -1164,7 +1277,10 @@ function dropSand (column8: number, row8: number) {
         } else {
             tiles.setTileAt(to, assets.tile`sand`)
             tiles.setWallAt(to, true)
-            loosenSand(column8, row8 + 1, 100)
+            // in the storm it settles, or it would chase her down every gap
+            if (mode != "storm") {
+                loosenSand(column8, row8 + 1, 100)
+            }
         }
         if (Math.percentChance(40)) {
             loosenSand(column8, row8 - 1, 300)
@@ -1451,12 +1567,14 @@ function startStorm () {
     keptBit = bitLevel
     keptTank = tankLevel
     bitLevel = 0
-    tankLevel = 0
+    // the way around the rock takes more fuel than the starter tank holds
+    tankLevel = 1
     stratum = 0
     stormPoints = 0
     hearts = FULL_HEARTS
     maxHearts = FULL_HEARTS
-    stormSpeed = 10
+    stormSpeed = STORM_START
+    streakUntil = 0
     game.splash("DUST STORM", "Best score: " + best)
     playSong("A4 C5 E5 C5 A4 C5 E5 C5 G4 B4 E5 B4 G4 B4 E5 B4 ", 165)
     nextStratum()
@@ -1478,11 +1596,13 @@ function nextStratum () {
     recipe = randint(1, 4)
     scene.setBackgroundColor(15)
     tiles.setCurrentTilemap(tilemap`site`)
+    rig.setPosition(randint(4, 19) * 16 + 8, 40)
     paintSoil()
-    spawnMoles(Math.min(8, 2 + stratum))
+    buildLedges()
+    spawnMoles(Math.min(6, stratum))
     fuel = tankSize()
     digColumn = -1
-    rig.setPosition(randint(4, 19) * 16 + 8, 40)
+    surgeSteps = SURGE_SECONDS * 20
     stormBottom = -70
     showRig(true)
     scene.cameraFollowSprite(rig)
@@ -1492,11 +1612,35 @@ function nextStratum () {
 
 function updateStorm () {
     stormBottom += stormSpeed / 20
+    if (stratum > 1) {
+        updateSurge()
+    }
     // the storm never drops far behind
     stormBottom = Math.max(stormBottom, rig.y - 130)
     if (rig.y - 6 < stormBottom) {
         hurt("The storm! DIG!")
         stormBottom += -24
+        // one bite is enough
+        if (surgeSteps < 0) {
+            surgeSteps = SURGE_SECONDS * 20
+        }
+    }
+}
+
+// Now and then the storm rushes down, with a 2 second warning. It never trails by more
+// than 130 pixels, so a good lead always survives the 90 it gains.
+function updateSurge () {
+    surgeSteps += -1
+    if (surgeSteps == 40) {
+        talker.sayText("SURGE COMING!", 2000, false)
+        scene.cameraShake(3, 600)
+        shake(200)
+        music.play(music.melodyPlayable(music.wawawawaa), music.PlaybackMode.InBackground)
+    } else if (surgeSteps < 0) {
+        stormBottom += 2.25
+        if (surgeSteps <= -40) {
+            surgeSteps = SURGE_SECONDS * 20
+        }
     }
 }
 
@@ -1511,19 +1655,26 @@ function depth (): number {
 function stratumCleared () {
     jingle("C5 E5 G5 C6 ", 300)
     let prize = -1
+    let bitOption = "BETTER BIT"
+    if (bitLevel >= 3) {
+        bitOption = "100 POINTS"
+    }
     while (prize < 0) {
         sayUntilCleared("LAYER " + stratum + " CLEARED! Pick one:")
-        prize = chooseOption(["BETTER BIT", "BIGGER TANK", "EXTRA HEART"], 34)
+        prize = chooseOption([bitOption, "BIGGER TANK", "EXTRA HEART"], 34)
     }
-    if (prize == 0) {
+    if (prize == 0 && bitLevel >= 3) {
+        stormPoints += 100
+    } else if (prize == 0) {
         bitLevel += 1
     } else if (prize == 1) {
         tankLevel += 1
     } else {
         maxHearts = Math.min(5, maxHearts + 1)
-        hearts = maxHearts
     }
-    stormSpeed += 3
+    // every cleared layer patches up the rig
+    hearts = maxHearts
+    stormSpeed += STORM_GAIN
     nextStratum()
 }
 
